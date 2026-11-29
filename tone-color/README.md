@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-11-29](papers/2026-11-29.md) - 1 papers
 - [2026-11-27](papers/2026-11-27.md) - 2 papers
 - [2026-11-25](papers/2026-11-25.md) - 2 papers
 - [2026-11-24](papers/2026-11-24.md) - 2 papers
@@ -132,6 +133,34 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-11-29 (1 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-11-29
+
+**Paper Count**: 1
+
+---
+
+## 1. Rate-Quality-Energy Convex Hull for High Dynamic Range Adaptive Video Streaming / 用于高动态范围自适应视频流的速率-质量-能量凸包
+
+**Date**: 2026-11-21 | **arXiv**: [2611.28817v1](http://arxiv.org/abs/2611.28817v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.28817v1)
+
+**Categories**: eess.IV, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+High Dynamic Range (HDR) video introduces substantially higher decoding complexity and energy consumption than Standard Dynamic Range (SDR), yet most adaptive streaming pipelines still rely on bitrate ladders optimized using SDR-oriented metrics such as VMAF. These ladders fail to capture HDR-specific perceptual behavior and ignore decoder-side energy, resulting in energetically inefficient operating points. This work proposes a rate-quality-energy convex-hull optimization framework that jointly considers bitrate, HDR-aware perceptual quality (HDRVMAF), and client-side processing energy, including decoding and upscaling. Experiments on twelve 4K HDR sequences from the LIVE HDR Video Quality Assessment Database evaluate 72 representations per clip and demonstrate that traditional VMAF-optimized ladders frequently select high-resolution encodes that become dominated once energy is accounted for. Compared to the Default HLS ladder, our HDR-aware method achieves substantial bitrate savings of up to 54.34% at equal HDRVMAF, while yielding relative client-side energy reductions of up to 43.10% under higher energy weighting. These results demonstrate the effectiveness of the proposed framework as a practical foundation for constructing HDR bitrate ladders that explicitly expose and control perceptual quality-energy trade-offs.
+
+与标准动态范围 (SDR) 相比，高动态范围 (HDR) 视频的解码复杂度和能耗要高得多，但大多数自适应流媒体管道仍然依赖于使用 VMAF 等面向 SDR 的指标进行优化的比特率阶梯。这些梯子无法捕获 HDR 特定的感知行为并忽略解码器端能量，导致工作点能量效率低下。这项工作提出了一种速率-质量-能量凸包优化框架，该框架联合考虑比特率、HDR感知感知质量（HDRVMAF）和客户端处理能量，包括解码和升级。对 LIVE HDR 视频质量评估数据库中的 12 个 4K HDR 序列进行的实验评估了每个剪辑的 72 个表示，并证明传统 VMAF 优化的梯子经常选择高分辨率编码，一旦考虑到能量，这些编码就会成为主导。与默认 HLS 阶梯相比，我们的 HDR 感知方法在相同 HDRVMAF 下可实现高达 54.34% 的比特率大幅节省，同时在较高能量权重下相对客户端能量降低高达 43.10%。这些结果证明了所提出的框架作为构建 HDR 比特率阶梯的实用基础的有效性，该阶梯明确地暴露和控制感知质量-能量权衡。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-11-27 (2 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-11-27
