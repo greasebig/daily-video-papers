@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-11-30](papers/2026-11-30.md) - 1 papers
 - [2026-11-29](papers/2026-11-29.md) - 1 papers
 - [2026-11-27](papers/2026-11-27.md) - 2 papers
 - [2026-11-25](papers/2026-11-25.md) - 2 papers
@@ -133,6 +134,36 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-11-30 (1 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-11-30
+
+**Paper Count**: 1
+
+---
+
+## 1. EID-Net: Endoscopic Illumination-aware Degradation Correction Network / EID-Net：内镜照明感知降质校正网络
+
+**Date**: 2026-11-20 | **arXiv**: [2611.28198v1](http://arxiv.org/abs/2611.28198v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.28198v1)
+
+**Categories**: eess.IV, cs.CV
+
+**Code**: https://github.com/JUNZHIlius/EID-Net.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Endoscopic images captured under complex illumination conditions often suffer from spatially non-uniform exposure degradation, including local under-exposure, over-exposure, and illumination-induced color variation. These degradations are usually entangled with tissue structures, making it challenging for general-purpose low-light enhancement and image restoration methods to improve visibility while preserving local structural and chromatic cues. In this paper, we propose EID-Net, an endoscopic illumination-aware degradation correction network for structure-preserving endoscopic illumination correction. Rather than treating illumination correction as a global intensity adjustment, EID-Net explicitly extracts an endoscopy-oriented degradation prior from the input image to characterize illumination-related variations in a unified representation. This prior is then introduced into the decoder through an illumination-modulated transposed attention mechanism, where it adaptively guides feature aggregation by modulating the key-value feature subspace. Extensive experiments on CEC, Endo4IE, EndoVis17, and EndoVis18 datasets demonstrate that EID-Net performs favorably against recent endoscopic enhancement and general image restoration methods. The code is available at https://github.com/JUNZHIlius/EID-Net.
+
+在复杂照明条件下采集的内窥镜图像通常存在空间不均匀的曝光退化问题，包括局部欠曝、过曝以及照明引起的色彩变化。这些退化通常与组织结构交织在一起，因此，通用低光增强和图像修复方法在改善可见性的同时，很难保留局部结构和色彩特征。本文提出了EID-Net，这是一个内镜照明感知退化校正网络，用于实现结构保持的内镜照明校正。EID-Net 并不将照明校正视为全局强度调整，而是从输入图像中显式提取一个面向内镜的退化先验，以统一表示形式表征与照明相关的变化。然后，通过照明调制转置注意力机制将该先验引入解码器，其中该先验通过调制键值特征子空间来自适应地引导特征聚合。对CEC、Endo4IE、EndoVis17和EndoVis18数据集进行的广泛实验表明，与近期的内窥镜增强和通用图像恢复方法相比，EID-Net的表现更胜一筹。代码可在 https://github.com/JUNZHIlius/EID-Net 获取。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-11-29 (1 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-11-29
