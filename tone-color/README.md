@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-01](papers/2026-12-01.md) - 3 papers
 - [2026-11-30](papers/2026-11-30.md) - 1 papers
 - [2026-11-29](papers/2026-11-29.md) - 1 papers
 - [2026-11-27](papers/2026-11-27.md) - 2 papers
@@ -134,6 +135,68 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-01 (3 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-01
+
+**Paper Count**: 3
+
+---
+
+## 1. Dark-Zero: Learning to Illuminate via Evolving Degradations for Zero-Shot Low-Light Enhancement / 暗零：学习通过进化退化进行照明以实现零射击低光增强
+
+**Date**: 2026-11-30 | **arXiv**: [2611.41583v1](http://arxiv.org/abs/2611.41583v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.41583v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG, eess.IV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Low-light image enhancement aims to improve visibility and perceptual quality in dark scenes. To avoid collecting low-light training data, normal-light-only training relies on transferable synthetic supervision for real low-light enhancement. However, existing approaches synthesize image pairs from fixed degradation distributions throughout training, failing to adapt as the restoration model improves. We therefore propose Dark-Zero, a Challenger-Solver framework that dynamically adapts synthetic supervision according to the Solver's measured learning progress. Specifically, the Challenger network generates synthetic low-light inputs through a learned physical degradation policy, while the Solver network learns to reconstruct the normal-light references. The Solver's relative PSNR improvement on each generated pair after its updates serves as a learning-progress reward for training the Challenger via proximal policy optimization. Both networks are trained from random initialization using only normal-light images from COCO, without any real low-light data. Evaluated across five Solver architectures, Dark-Zero with DarkIR achieves a mean PSNR of 22.84 dB on LOL, a state-of-the-art score among zero-shot LLIE methods. On the Unpaired benchmark, it also outperforms MR.Illuminate, the existing state-of-the-art zero-shot method, across most no-reference metrics. At inference, Dark-Zero requires only a single forward pass through the fixed Solver, using approximately $1/1{,}100$ of the inference FLOPs reported for MR.Illuminate.
+
+低光图像增强旨在提高黑暗场景中的可见度和感知质量。为了避免收集低光训练数据，仅正常光训练依赖于可转移的合成监督来实现真正的低光增强。然而，现有的方法在整个训练过程中从固定的退化分布合成图像对，无法随着恢复模型的改进而适应。因此，我们提出了 Dark-Zero，这是一种挑战者-求解器框架，可根据求解器测量的学习进度动态调整综合监督。具体来说，Challenger 网络通过学习的物理退化策略生成合成的低光输入，而 Solver 网络则学习重建正常光参考。更新后，求解器在每个生成对上的相对 PSNR 改进可作为通过近端策略优化训练挑战者的学习进度奖励。两个网络均仅使用 COCO 的正常光图像进行随机初始化训练，没有任何真实的低光数据。经过五种求解器架构的评估，Dark-Zero with DarkIR 在 LOL 上实现了 22.84 dB 的平均 PSNR，这是零样本 LLIE 方法中最先进的分数。在 Unpaired 基准测试中，它在大多数无参考指标中也优于现有最先进的零样本方法 MR.Illuminate。在推理时，Dark-Zero 只需要通过固定求解器进行一次前向传递，使用 MR.Illuminate 报告的推理 FLOP 的大约 $1/1{,}100$。
+
+</details>
+
+---
+
+## 2. Film Look Transfer / 胶片外观转移
+
+**Date**: 2026-11-27 | **arXiv**: [2611.37237v1](http://arxiv.org/abs/2611.37237v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.37237v1)
+
+**Categories**: cs.CV, cs.GR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A film's look is authored in the grading suite, where a colourist times every shot to a consistent visual signature, i.e., palette, tonality and texture. Matching new footage to that look remains a largely manual, time-consuming process. We study the still-image form of this step, which we term film look transfer (FLT): given a reel, a set of reference frames sampled from one film, transfer the film's shared look to a target frame while preserving its content and composition. Existing approaches, from colour transfer to single- and multi-reference diffusion and instruction-based editing, fall short in this task: none reads the look from a reel, carries it beyond colour and keeps the content intact at a practical per-shot cost. We introduce AnswerPrint, a training-free method built on a frozen diffusion model that follows the colourist's two-pass workflow: a primary grade transfers the global look, and a secondary pass reinstates the content's own attention inside a sparse structural matte, so that fine detail survives the grade. To evaluate FLT, we build Reel-30, a benchmark of thirty films in eight categories with metrics for film identity and local structure. On Reel-30, AnswerPrint achieves the best trade-off, and human studies with trained colourists and a video diagnostic show its practical value as an assistive tool for film post-production.
+
+电影的外观是在调色套件中创作的，调色师将每个镜头调整为一致的视觉特征，即调色板、色调和纹理。将新素材与该外观相匹配仍然是一个很大程度上手动且耗时的过程。我们研究此步骤的静态图像形式，我们将其称为电影外观转移（FLT）：给定一个卷轴，从一部影片中采样的一组参考帧，将电影的共享外观转移到目标帧，同时保留其内容和构图。现有的方法，从颜色转移到单参考和多参考扩散以及基于指令的编辑，都无法完成这项任务：没有一种方法可以从卷轴上读取外观，将其带到颜色之外，并以实际的每次拍摄成本保持内容完整。我们引入了 AnswerPrint，这是一种基于冻结扩散模型的免训练方法，遵循调色师的两遍工作流程：初级等级传输全局外观，二级通道在稀疏的结构遮罩内恢复内容自身的注意力，以便精细的细节在等级中得以保留。为了评估 FLT，我们构建了 Reel-30，这是一个包含 8 个类别的 30 部电影的基准，其中包含电影身份和局部结构的指标。在 Reel-30 上，AnswerPrint 实现了最佳权衡，经过训练的调色师和视频诊断的人体研究显示了其作为电影后期制作辅助工具的实用价值。
+
+</details>
+
+---
+
+## 3. Learning Video Exposure Correction:Large-Scale Real-World Dataset and Method / 学习视频曝光校正：大规模真实世界数据集和方法
+
+**Date**: 2026-11-27 | **arXiv**: [2611.36853v1](http://arxiv.org/abs/2611.36853v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.36853v1)
+
+**Categories**: cs.CV, eess.IV
+
+**Code**: https://github.com/zhangisland/VECNetPlus/.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Exposure correction aims to enhance visual data degraded by improper exposures, thereby improving perceptual quality. While substantial progress has been achieved in single-image exposure correction, its extension to videos remains largely underexplored. Applying frame-wise correction methods to videos often results in flickering artifacts and degraded visual coherence. Progress in video exposure correction has also been hindered by the lack of a large-scale paired benchmark. To address this limitation, we introduce a real-world paired video exposure correction dataset that covers both underexposed and overexposed dynamic scenes. The dataset comprises 36K spatially aligned frame pairs acquired using a dual-camera acquisition system equipped with a beam splitter, which enables synchronized recording of ill-exposed and well-exposed videos. Based on this dataset, we develop an end-to-end dual-stream Retinex framework that jointly handles underexposure and overexposure through exposure-aware temporal modeling. To mitigate exposure-induced interference during temporal alignment, our framework aggregates the amplitude spectra of neighboring frames into a shared exposure representation while retaining phase-derived structural information for cross-frame correspondence. The framework further reinterprets residual inter-frame discrepancies as pseudo-gradient cues for inverted attention, enabling temporal fusion to preserve complementary information while suppressing unreliable content. Finally, a learned restoration module combines the disentangled reflectance and dual-stream illumination components to produce temporally consistent exposure-corrected frames. The extensive experiments based on various evaluations and user studies demonstrate the significance of our dataset and the effectiveness of our method. Our dataset and code are available at https://github.com/zhangisland/VECNetPlus/.
+
+曝光校正旨在增强因曝光不当而降低的视觉数据，从而提高感知质量。虽然单图像曝光校正已经取得了实质性进展，但其对视频的扩展仍然很大程度上尚未得到充分探索。对视频应用逐帧校正方法通常会导致闪烁伪影和视觉连贯性下降。由于缺乏大规模配对基准，视频曝光校正的进展也受到阻碍。为了解决这个限制，我们引入了一个现实世界的配对视频曝光校正数据集，该数据集涵盖曝光不足和曝光过度的动态场景。该数据集包含 36K 空间对齐的帧对，这些帧对是使用配备分束器的双摄像头采集系统采集的，可同步记录曝光不良和曝光良好的视频。基于该数据集，我们开发了一个端到端双流 Retinex 框架，通过曝光感知时间建模联合处理曝光不足和过度曝光。为了减轻时间对齐期间曝光引起的干扰，我们的框架将相邻帧的幅度谱聚合成共享的曝光表示，同时保留相位导出的结构信息以进行跨帧对应。该框架进一步将残留的帧间差异重新解释为反向注意力的伪梯度线索，使时间融合能够保留补充信息，同时抑制不可靠的内容。最后，学习恢复模块将解开的反射率和双流照明组件结合起来，以生成时间一致的曝光校正帧。基于各种评估和用户研究的广泛实验证明了我们数据集的重要性和我们方法的有效性。我们的数据集和代码可在 https://github.com/zhangisland/VECNetPlus/ 获取。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-11-30 (1 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-11-30
