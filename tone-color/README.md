@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-03](papers/2026-12-03.md) - 2 papers
 - [2026-12-01](papers/2026-12-01.md) - 3 papers
 - [2026-11-30](papers/2026-11-30.md) - 1 papers
 - [2026-11-29](papers/2026-11-29.md) - 1 papers
@@ -135,6 +136,50 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-03 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-03
+
+**Paper Count**: 2
+
+---
+
+## 1. From Words to Hues: How LLM Representations Align with Human Colour-Naming Geometry / 从词语到色调：LLM 表示如何与人类色彩命名几何学相一致
+
+**Date**: 2026-12-01 | **arXiv**: [2612.01703v1](http://arxiv.org/abs/2612.01703v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.01703v1)
+
+**Categories**: cs.AI, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Colour provides a controlled domain for testing whether text-only language models recover structure derived from human colour perception without direct visual grounding. Colour naming data mapped onto a well-characterised perceptual space provide empirical estimates of colour-category similarity. We ask whether language models encode not only direct colour-word associations but also human colour-naming geometry. We study compact colour lexicons for British English (32 terms), Spanish (31), and French (27), extracting layer-wise hidden states from instruction-tuned Llama-3.1 and Qwen-2.5 models at 7-8B and 70-72B scales. For each term, models generate five related colour names (lexical neighbours), whose token-level hidden states are averaged into a lexical-neighbourhood centroid. Representational Similarity Analysis against human-derived similarity matrices shows consistent upper-layer alignment. Label-permutation and cross-colour scrambling controls show that this alignment depends on the correct colour-term correspondence. Multidimensional scaling and Procrustes alignment show partial recovery of hue-circle geometry. Basic colour terms show stronger global alignment and more stable circular ordering, while non-basic terms retain weaker but structured hue relations. Hue-sorting probes provide complementary evidence that the recovered structure is partly accessible in model outputs. Overall, the hidden-state geometry of model-generated lexical neighbourhoods partially recovers human colour-naming geometry, which is itself grounded in perceptual colour space.
+
+颜色提供了一个受控的领域，用于测试纯文本语言模型是否能够在没有直接视觉基础的情况下重现源自人类颜色感知的结构。将颜色命名数据映射到特征明确的感知空间，可以提供颜色类别相似性的经验估计。我们探究语言模型是否不仅编码直接的颜色-词汇关联，还编码人类的颜色命名几何结构。我们研究了英式英语（32个术语）、西班牙语（31个术语）和法语（27个术语）的精简颜色词汇表，从7-8B和70-72B规模的指令微调Llama-3.1和Qwen-2.5模型中提取逐层隐藏状态。对于每个术语，模型会生成五个相关的颜色名称（词汇邻近词），将它们的标记级隐藏状态取平均值，得到一个词汇邻近词质心。与人类得出的相似性矩阵进行表征相似性分析，结果显示上层具有一致的对齐性。标签置换和跨颜色扰动对照表明，这种对齐取决于正确的颜色术语对应关系。多维标度和普罗克拉斯特对齐显示出色相环几何形状的部分恢复。基本色词表现出更强的全局对齐和更稳定的环形排序，而非基本色词则保留了较弱但有结构的色相关系。色调排序探查提供了补充证据，表明在模型输出中可以部分访问到恢复的结构。总体而言，模型生成的词汇邻域的隐藏状态几何结构部分地
+
+</details>
+
+---
+
+## 2. Streaming across viewing conditions - The effect of viewing distance and display luminance on video quality / 跨观看条件流媒体播放——观看距离和显示亮度对视频质量的影响
+
+**Date**: 2026-11-15 | **arXiv**: [2611.20226v1](http://arxiv.org/abs/2611.20226v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.20226v1)
+
+**Categories**: eess.IV, cs.CV, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The visibility of streamed video distortions is affected by the user's display and viewing conditions, such as their display's luminance or the viewing distance. Distortions become less visible at lower luminance levels or farther viewing distances. However, most image and video quality metrics assume fixed optimal display and viewing conditions, making them insensitive to the viewing conditions. In this work, we demonstrate how existing metrics can be adapted to account for both factors and compare such an adaptation with the metrics that natively model viewing conditions. First, we collected a new video quality dataset, HDR-VDC, which contains streaming distortions in 4K HDR videos. The dataset consists of 12 4K and 4 FHD HDR source video content, each distorted with AV1 encoding and Lanczos upscaling from a lower resolution. The quality loss due to the distortions was measured at two viewing distances, corresponding to 60 and 120 pixels per visual degree, and two display mean luminance levels, varying by a factor of 8 in terms of luminance. Next, we developed a pre-processing framework that lets us adapt many quality metrics so that they can evaluate content across the viewing distances and luminance levels. The framework employs a display model and perceptually uniform encoding, PU21, to account for the effect of display luminance, and perspective projection scaling (PPS) to account for the effect of viewing distance. We used the framework to compare the performance of 35 state-of-the-art metrics. This allowed us to identify a selection of existing quality metrics that can be effectively adapted to account for the viewing conditions.
+
+流媒体视频失真的可见性受到用户显示器和观看条件的影响，例如显示器的亮度或观看距离。在较低的亮度水平或较远的观看距离下，失真变得不那么明显。然而，大多数图像和视频质量指标都假定存在固定的最佳显示和观看条件，因此对观看条件不敏感。在本文中，我们展示了如何调整现有指标以同时考虑这两个因素，并将这种调整与原生建模观看条件的指标进行比较。首先，我们收集了一个新的视频质量数据集HDR-VDC，其中包含4K HDR视频中的流式传输失真。该数据集包含 12 个 4K 和 4 个 FHD HDR 源视频内容，每个内容都经过 AV1 编码和从较低分辨率的 Lanczos 升频处理，从而产生失真。在两个观看距离（分别对应于每视觉度 60 和 120 个像素）和两个显示器平均亮度水平（亮度相差 8 倍）下测量了由失真导致的质量损失。接下来，我们开发了一个预处理框架，使我们能够调整许多质量指标，以便它们能够评估不同观看距离和亮度水平下的内容。该框架采用显示模型和感知均匀编码 PU21 来考虑显示亮度的影响，并采用透视投影缩放 (PPS) 来考虑观看距离的影响。我们使用该框架比较了
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-01 (3 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-01
