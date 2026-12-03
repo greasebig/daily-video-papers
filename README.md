@@ -27,6 +27,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-04](papers/2026-12-04.md) - 4 papers
 - [2026-12-03](papers/2026-12-03.md) - 38 papers
 - [2026-12-01](papers/2026-12-01.md) - 28 papers
 - [2026-11-26](papers/2026-11-26.md) - 33 papers
@@ -229,6 +230,82 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-04 (4 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-04
+
+**Paper Count**: 4
+
+---
+
+## 1. DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models / DiffusionPOND：用于少步扩散模型的可扩展在线强化学习
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03900v1](http://arxiv.org/abs/2612.03900v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03900v1)
+
+**Categories**: cs.LG, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond
+
+直接在少步生成器上进行强化学习 (RL) 可以降低部署成本，并避免在多步 RL 之后进行蒸馏时导致的奖励下降。然而，现有的少步强化学习方法仍然依赖于预先训练的教师、复合训练目标、奖励梯度或学习代理，或明确的政策可能性。为了消除这些依赖性，我们引入了 DiffusionPOND，这是一种在线 RL 框架，用于仅基于不断发展的策略中的部署的分布匹配的几个步骤生成器。使用黑盒奖励，DiffusionPOND 将推出排序为正分布和负分布，并将在线分布和负分布的混合与正目标相匹配，将生成器拉向高奖励输出，同时将其推离低奖励输出。在 SD3.5-M-Turbo 上的四项功能评估 (NFE = 4) 的文本到图像 RL 中，DiffusionPOND 在七个指标中的六个指标上领先于几步基线，并且在与 40 步 RL 基线相比的七个指标中的五个指标上名列前两种方法。在 Wan2.1 上 NFE = 4 的文本到视频 RL 中，DiffusionPOND 在 1.3B 上优于多步和少步基线，VBench 得分为 84.25，并扩展到 14B，将 Gemini 判断的测试集视频质量比四步初始化提高了 20.1%，比 50 步基本模型提高了 10.9%。 DiffusionPOND 在 NFE = 6 时进一步扩展到 33B MiniMax-H3，用于联合音视频 RL，有效地增强了 Pika 初始化，并在开源少步 H3 模型中实现了具有竞争力的性能。除了双向生成器之外，DiffusionPOND 还直接增强了自回归视频模型，提供了跨步骤生成范式的简单且可扩展的 RL 框架。项目页面：https://zhenglin- Cheng.com/diffusion_pond
+
+</details>
+
+---
+
+## 2. MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos / MedInstructBench：医疗教学视频中程序步骤分割和字幕的视觉-音频-语言基准
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03656v1](http://arxiv.org/abs/2612.03656v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03656v1)
+
+**Categories**: cs.CV, cs.CL, cs.LG, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Medical instructional videos are one of the main ways to learn health-related procedures. Yet, understanding them requires more than recognizing what is shown: a procedure unfolds as a sequence of steps that may be demonstrated on screen, spoken in narration, or shown as on-screen text, each at a precise moment in time. Existing medical video benchmarks focus on answer localization or vision-only captioning, and lack both a precise, modality-aware definition of a procedural step and training data at scale. To bridge this gap, we present MedInstructBench, a vision-audio-language benchmark for dense procedural video captioning. We define an explicit omni-modal step protocol, covering atomic instructions, a step's onset at its first appearance in any modality, and strict temporal continuity. Under this protocol, we build a test set of 1,974 question-clip pairs from 737 videos through a human-anchored pipeline, in which up to three human annotations per clip are fused with automatic boundary signals by an LLM, checked by an LLM judge and verified by human annotators. We further build a training corpus of 10.4K question-clip pairs, named MedInstruct10K. To provide a robust evaluation for our benchmark, we define a comprehensive framework with evaluation metrics measuring temporal grounding, annotation granularity and captioning quality of the models. We evaluate baseline models based on the Qwen2.5-Omni family, leveraging our corpus for supervised fine-tuning followed by GRPO with temporal, semantic, and granularity rewards. Comparative experiments show the importance of a holistic evaluation of the models' generated outputs, and that state-of-the-art open-source omni LLMs are outperformed by our fine-tuned ones.
+
+医疗教学视频是学习健康相关程序的主要方式之一。然而，理解它们需要的不仅仅是识别所显示的内容：一个过程以一系列步骤展开，这些步骤可以在屏幕上演示、在旁白中朗读或显示为屏幕上的文本，每个步骤都在精确的时间点进行。现有的医疗视频基准侧重于答案本地化或纯视觉字幕，缺乏对程序步骤的精确、模态感知的定义和大规模的训练数据。为了弥补这一差距，我们推出了 MedInstructBench，这是一种用于密集程序视频字幕的视觉音频语言基准。我们定义了一个明确的全模式步骤协议，涵盖原子指令、任何模式中首次出现的步骤开始以及严格的时间连续性。根据该协议，我们通过人工锚定管道构建了来自 737 个视频的 1,974 个问题剪辑对的测试集，其中每个剪辑最多三个人工注释与法学硕士的自动边界信号融合，由法学硕士法官检查并由人工注释者验证。我们进一步构建了一个包含 10.4K 个问题剪辑对的训练语料库，名为 MedInstruct10K。为了为我们的基准提供可靠的评估，我们定义了一个全面的框架，其中包含衡量模型的时间基础、注释粒度和字幕质量的评估指标。我们评估基于 Qwen2.5-Omni 系列的基线模型，利用我们的语料库进行监督微调，然后使用具有时间、语义和粒度奖励的 GRPO。比较实验表明对模型生成的输出进行整体评估的重要性，并且最先进的开源全能法学硕士的表现优于我们经过微调的法学硕士。
+
+</details>
+
+---
+
+## 3. Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation / 策略强制：学习用于 AR 视频生成的 KV 缓存屏蔽策略
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03240v1](http://arxiv.org/abs/2612.03240v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03240v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and propagate errors under prompt changes. These limitations arise from failing to distinguish useful from conflicting history and account for its varying utility across denoising steps and prompt changes. To address these limitations, here we present a framework, Policy Forcing, which learns a lightweight policy that selectively masks cached frames from a frozen generator's attention at each denoising step. Since each cache entry's utility depends on which others remain, a single video-level reward provides insufficient supervision for individual masking decisions. We thus formulate cache masking as a Markov decision process (MDP) that sequentially drops cached frames using counterfactual comparisons under shared conditions. We show that our policy improves temporal consistency and visual quality in minute-long videos, transfers to other generators without retraining, and composes with a separate task-specific policy for multi-prompt generation.
+
+现有的强制策略通过保留选定的历史键值 (KV) 缓存条目来减轻自回归视频扩散模型中的漂移。然而，这种基于规则的保留可能会限制动态场景的演变，引入视觉伪影，并在迅速变化的情况下传播错误。这些限制源于未能区分有用的历史和冲突的历史，并解释了其在去噪步骤和提示更改中的不同效用。为了解决这些限制，我们在这里提出了一个框架，策略强制，它学习一种轻量级策略，在每个去噪步骤中选择性地屏蔽缓存的帧，使其免受冻结生成器的关注。由于每个缓存条目的效用取决于其他缓存条目的剩余，因此单个视频级奖励无法对单个屏蔽决策提供足够的监督。因此，我们将缓存屏蔽制定为马尔可夫决策过程（MDP），该过程在共享条件下使用反事实比较顺序删除缓存的帧。我们表明，我们的策略提高了一分钟长视频的时间一致性和视觉质量，无需重新训练即可转移到其他生成器，并与单独的特定于任务的策略组合用于多提示生成。
+
+</details>
+
+---
+
+## 4. VideoSTORM: Spatio-Temporal Overarching Retro-active Modulation for Action Recognition / VideoSTORM：用于动作识别的时空总体追溯调制
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03139v1](http://arxiv.org/abs/2612.03139v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03139v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Current video recognition architectures rely mostly on bottom-up (feedforward), stimulus-driven processing, which extracts all local dynamics of a scene uniformly. This is essential for capturing fine-grained motion cues, but global context, whether obtained through attention or pooling, is rarely used to revisit the intermediate features that produced it, so local dynamics cannot be re-weighted once the action is understood. To address this, we present VideoSTORM, a hybrid architecture that draws on the strengths of both bottom-up (feedforward) and top-down (feedback) mechanisms. Rather than applying top-down guidance in the early layers, it first builds a rich spatio-temporal representation through robust bottom-up processing, using parallel temporal modeling that preserves the integrity of spatial features. It then applies a feedback modulation mechanism: a global spatio-temporal summary of the action is extracted and fed back to modulate, from the top down, the local representations it was computed from. This targeted interaction lets attention concentrate dynamically on the most relevant trajectories. VideoSTORM achieves state-of-the-art performance on six video recognition benchmarks: Kinetics-600, Kinetics-400, Diving48, HMDB51, UCF101, and EGTEA Gaze+. To the best of our knowledge, it is the first model to reach $91.52\%$ top-$1$ accuracy on Diving48, and the first to reach $89.7\%$ top-$1$ accuracy on Kinetics-600 with less than $10$ TFLOPs (only $6.19$ TFLOPs). Extensive ablations confirm our design choices and show consistent temporal scalability. Our code is included in the supplementary material and will be made publicly available.
+
+当前的视频识别架构主要依赖于自下而上（前馈）、刺激驱动的处理，它统一提取场景的所有局部动态。这对于捕获细粒度的运动线索至关重要，但全局上下文，无论是通过注意力还是池化获得，很少用于重新访问产生它的中间特征，因此一旦理解了动作，就无法重新加权局部动态。为了解决这个问题，我们提出了 VideoSTORM，这是一种混合架构，它利用了自下而上（前馈）和自上而下（反馈）机制的优势。它不是在早期层中应用自上而下的指导，而是首先通过强大的自下而上处理构建丰富的时空表示，使用并行时间建模来保留空间特征的完整性。然后，它应用反馈调制机制：提取动作的全局时空摘要并反馈以从上到下调制其计算所得的局部表示。这种有针对性的互动让注意力动态地集中在最相关的轨迹上。 VideoSTORM 在六个视频识别基准测试中实现了最先进的性能：Kinetics-600、Kinetics-400、Diving48、HMDB51、UCF101 和 EGTEA Gaze+。据我们所知，它是第一个在 Diving48 上达到 $91.52\%$ top-$1$ 准确度的模型，也是第一个在 Kinetics-600 上达到 $89.7\%$ top-$1$ 准确度且少于 $10$ TFLOP（仅 $6.19$ TFLOP）的模型。广泛的消融证实了我们的设计选择，并显示出一致的时间可扩展性。我们的代码包含在补充材料中并将公开发布。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-03 (38 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-03
