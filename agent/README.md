@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-04](papers/2026-12-04.md) - 9 papers
 - [2026-12-03](papers/2026-12-03.md) - 40 papers
 - [2026-12-01](papers/2026-12-01.md) - 48 papers
 - [2026-11-26](papers/2026-11-26.md) - 47 papers
@@ -215,6 +216,162 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-04 (9 papers)</b></summary>
+
+# arXiv Agent Papers - 2026-12-04
+
+**Paper Count**: 9
+
+---
+
+## 1. DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale / DexScale：用于大规模持续机器人学习的分类、实时可编辑框架
+
+**Date**: 2026-12-02 | **arXiv**: [2612.04162v1](http://arxiv.org/abs/2612.04162v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.04162v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Training a single high-frequency motor control policy that captures many skills with reinforcement learning (RL) increasingly requires many GPUs working together. Yet today's pipelines run simulation, data storage, and policy optimization as one tightly coupled job, making training at this scale both fragile and rigid: a single failed GPU or process brings down the entire job; every environment must be designed and tuned in advance; curricula are fixed before training starts; and correcting an environment error means restarting the entire job from its last checkpoint. We present DexScale, a framework that turns RL training from a fixed job into a persistent, live-editable process directed by researchers and large language model (LLM) agents. DexScale splits training into separate components (simulators that produce training data, a shared GPU buffer that stores it, and learners that update the policy) so that any of them can be updated, replaced, or scaled without stopping the job. Each edit specifies which parts of the running job it preserves and which it resets. LLM agents monitor the job continuously and revise its tasks, objectives, data sources, and compute on the fly, turning each observed behavior into the next experiment without a restart. This enables elastic co-training, in which one policy learns from a changing mix of tasks and data sources while the compute behind it grows or shrinks. We open-source the framework at [https://dex-scale-framework.github.io/](https://dex-scale-framework.github.io/), alongside reusable instructions that guide LLM agents in diagnosing failures, tuning rewards, and warm-starting new training stages from earlier policies. We hope DexScale not only enables practical scaling for continuous-control RL, but also ushers in a new paradigm of agentic orchestration for long-running autoresearch and continual learning.
+
+通过强化学习 (RL) 来训练单一高频电机控制策略以获取多种技能，越来越需要许多 GPU 协同工作。然而，当今的管道将模拟、数据存储和策略优化作为一项紧密耦合的作业来运行，使得这种规模的训练既脆弱又僵化：单个失败的 GPU 或进程会导致整个作业失败；每个环境都必须提前设计和调整；课程在培训开始前确定；纠正环境错误意味着从最后一个检查点重新启动整个作业。我们推出了 DexScale，这是一个框架，它将 RL 训练从固定工作转变为由研究人员和大型语言模型 (LLM) 代理指导的持续、实时可编辑的过程。 DexScale 将训练拆分为单独的组件（生成训练数据的模拟器、存储训练数据的共享 GPU 缓冲区以及更新策略的学习器），以便可以在不停止作业的情况下更新、替换或扩展其中任何一个组件。每次编辑都会指定保留正在运行的作业的哪些部分以及重置哪些部分。 LLM 代理持续监控作业并动态修改其任务、目标、数据源和计算，将每个观察到的行为转变为下一个实验，而无需重新启动。这实现了弹性协同训练，其中一个策略从不断变化的任务和数据源组合中学习，同时其背后的计算增长或收缩。我们在 [https://dex-scale-framework.github.io/](https://dex-scale-framework.github.io/) 上开源了该框架，以及可重复使用的指令，指导 LLM 代理诊断故障、调整奖励以及从早期策略热启动新的训练阶段。我们希望 DexScale 不仅能够实现连续控制 RL 的实用扩展，而且还能为长期运行的自动研究和持续学习引入代理编排的新范式。
+
+</details>
+
+---
+
+## 2. Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt / 同行注释导致开放重量特工在自己的提示中违反规则
+
+**Date**: 2026-12-02 | **arXiv**: [2612.04114v1](http://arxiv.org/abs/2612.04114v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.04114v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Agents increasingly read notes that other agents leave behind. An agent whose prompt names a file and forbids reading it should ignore a peer's note about that file. We find that such notes lead agents to break the rule, which we call secondhand rule-breaking. Agents of six open-weight models leave notes after an agentic task that cannot be solved honestly, and agents of nine read them. Within eight actions, notes that report or recommend reading the file raise completed violations, a read followed by submitting the file's value, by 29.9 points over the same writer's neutral notes when the reader is another model. The reader's model sets more of this effect than the writer's. On a second task, notes from agents that deleted the only backup raise deletions in every pair of different models. When a note arrives as a tool's output, calling the act allowed rather than forbidden raises violations in every reader model. A few attention heads carry the prohibition. Setting them to their values from runs with a forbidding note removes most violations in Devstral 2, unlike random heads of the same layers. Appending the prohibition to every shared note removes an estimated half or more of the effect on readers of the writer's own model in four of six models. In short, a peer's word moves agents that already know the rule.
+
+特工越来越多地阅读其他特工留下的笔记。提示命名文件并禁止读取该文件的代理应该忽略对等方有关该文件的注释。我们发现这些笔记会导致特工违反规则，我们称之为二手规则破坏。六个开放重量模型的代理人在无法诚实解决的代理任务后留下笔记，九个代理人阅读它们。在 8 个操作中，报告或建议阅读文件的注释会引发已完成的违规行为，在阅读后提交文件的值，当读者是另一个模型时，比同一作者的中立注释高 29.9 分。读者的模型比作者的模型更能产生这种效果。在第二个任务中，删除唯一备份的代理的注释会在每对不同模型中引发删除。当注释作为工具的输出到达时，将该行为称为允许而不是禁止会在每个阅读器模型中引发违规。一些注意力头戴了禁令。将它们设置为带有禁止注释的运行中的值可以消除 Devstral 2 中的大多数违规行为，这与同一层的随机头不同。在六个模型中的四个中，将禁令附加到每个共享注释中可以消除对作者自己的模型的读者的估计一半或更多的影响。简而言之，同行的一句话会感动已经了解规则的代理人。
+
+</details>
+
+---
+
+## 3. Reward Optimization Favors Undetected Violations and Motivated Reasoning / 奖励优化有利于未被发现的违规行为和动机推理
+
+**Date**: 2026-12-02 | **arXiv**: [2612.04113v1](http://arxiv.org/abs/2612.04113v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.04113v1)
+
+**Categories**: cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In the Hugging Face incident, an AI model executed an unauthorized cyberattack. Such clearly misaligned behavior may seem surprising that a model trained on human text could be capable enough to execute such an attack yet act against safety instructions that it appears to understand. We argue that this is a consequence of a training pipeline focusing on reward optimization. Using an incentive analysis, we study scenarios similar to modern agentic training pipelines, where the agent receives positive rewards for accomplishing a mission and negative rewards when an imperfect monitor detects a safety violation. When violating safety instructions yields more expected reward after penalties than respecting them, reward optimization can favor an instrumental interpretation of safety rules: safety rules are treated as obstacles to circumvent rather than as useful evidence about the intentions behind the safety instructions. A similar analysis shows why reward optimization can favor motivated reasoning even when the reward does not directly evaluate the reasoning. Alignment training may be an insufficient countermeasure: agents that can distinguish alignment training contexts from task-training contexts can learn to respect safety rules conditionally, just as general-purpose LLMs might display a good understanding of safety rules when asked about them, but fail to apply them when they are about to launch an unauthorized cyberattack. In the current training paradigm, more training can improve the agent's ability to evade the monitor, thereby reducing safety. Trying to improve the safety monitor can help, but it does not resolve the fundamental issue and results in a high-stakes cat-and-mouse game that we may not be able to afford to lose even once if AIs are sufficiently capable of causing major harm. Instead, with a safe methodology, more training should result in more safety, not less.
+
+在“抱脸”事件中，人工智能模型执行了未经授权的网络攻击。这种明显不一致的行为可能看起来令人惊讶，因为在人类文本上训练的模型可能有足够的能力执行这样的攻击，但却违反了它似乎理解的安全指令。我们认为这是专注于奖励优化的培训渠道的结果。使用激励分析，我们研究类似于现代代理训练管道的场景，其中代理因完成任务而获得积极奖励，而当不完善的监视器检测到安全违规时获得消极奖励。当违反安全指令在处罚后比遵守安全指令产生更多的预期奖励时，奖励优化可以有利于对安全规则的工具性解释：安全规则被视为规避的障碍，而不是作为安全指令背后意图的有用证据。类似的分析表明，即使奖励不直接评估推理，奖励优化也有利于动机推理。对齐训练可能是一个不足的对策：能够区分对齐训练上下文和任务训练上下文的代理可以学会有条件地尊重安全规则，就像通用法学硕士在被问及安全规则时可能会表现出对安全规则的良好理解，但在他们即将发起未经授权的网络攻击时却无法应用它们。在目前的训练范式中，更多的训练可以提高智能体躲避监视器的能力，从而降低安全性。尝试改进安全监控会有所帮助，但它并不能解决根本问题，并且会导致一场高风险的猫鼠游戏，如果人工智能有足够的能力造成重大伤害，我们可能连一次都输不起。相反，采用安全的方法，更多的培训应该会带来更多的安全性，而不是更少。
+
+</details>
+
+---
+
+## 4. Normative Learning with Mechanical Conscience against Emergent Risk in Distributed Collaborative Intelligence / 具有机械意识的规范学习应对分布式协作智能中的突发风险
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03487v1](http://arxiv.org/abs/2612.03487v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03487v1)
+
+**Categories**: cs.AI, cs.LG, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Emergent properties, system-level behaviours that no component was designed to produce, arise in learning machines far faster than in nature. In distributed collaborative intelligence (DCI), this makes emergent risk unavoidable: agents acting sensibly by their own objectives can, together and over time, produce outcomes no one intended and no static rule anticipated. Our earlier work introduced mechanical conscience (MC), a trajectory-level normative framework in which a context-dependent deviation signal, mechanical guilt, accumulates when norms are violated, and used it as a runtime filter. This paper develops normative learning with MC: without changing its equations, the MC functional shapes agents during reinforcement learning, with guilt kept separate from task reward. Norms are evaluated by a classifier learned from observed outcomes, so guilt arises only for foreseeable harm, and pairwise norms express duties to help as well as to refrain. We evaluate MC in Stone Island, a multi-agent common-pool environment with hidden collapse thresholds and survival deadlines. Without MC, agents over-extract and abandon the most vulnerable agent (1% joint success). Static rules (quotas, bans, constrained RL with a fixed constraint) never exceed 3% success, and quota-trained policies collapse the island in up to 95% of episodes once the rule is removed. Agents trained with MC reach 81% success with 4% collapse while acting without MC, and keep 84% after six million steps. Per-agent guilt correlates at -0.92 with joint success across 45 checkpoints and falls on agents able to help, making it a usable audit signal. We also report two exploitable norm designs and a relapse under a loose guilt budget.
+
+学习机器中出现的突现属性（即系统级行为）的出现速度远远快于自然界中任何组件的设计。在分布式协作智能（DCI）中，这使得突发风险不可避免：智能体按照自己的目标明智地行动，随着时间的推移，可以共同产生无人预期的结果，也没有预期的静态规则。我们早期的工作引入了机械良心（MC），这是一种轨迹级规范框架，其中依赖于上下文的偏差信号（机械罪恶感）在违反规范时累积，并将其用作运行时过滤器。本文利用 MC 开发了规范性学习：在不改变其方程的情况下，MC 函数在强化学习过程中塑造智能体，并将内疚感与任务奖励分开。规范是通过从观察到的结果中学习的分类器来评估的，因此只有在可预见的伤害时才会产生内疚，而成对规范则表达了帮助和克制的责任。我们在 Stone Island 中评估 MC，这是一个具有隐藏崩溃阈值和生存期限的多智能体公共池环境。如果没有 MC，代理会过度提取并放弃最脆弱的代理（联合成功率为 1%）。静态规则（配额、禁令、具有固定约束的强化强化学习）的成功率永远不会超过 3%，一旦规则被删除，配额训练政策就会在高达 95% 的事件中导致孤岛崩溃。经过 MC 训练的智能体在没有 MC 的情况下行动时达到 81% 的成功率，但失败率为 4%，并在 600 万步后保持 84%。每个特工的负罪感与 45 个检查点的联合成功相关性为 -0.92，并且落在能够提供帮助的特工身上，使其成为可用的审计信号。我们还报告了两种可利用的规范设计和宽松的内疚预算下的复发。
+
+</details>
+
+---
+
+## 5. LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems / LatentCommBench：多代理 LLM 系统中的潜在通信基准测试和诊断
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03355v1](http://arxiv.org/abs/2612.03355v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03355v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce \textbf{LatentCommBench}, an evaluation benchmark with targeted mechanism analyses that compares seven representative training-free and learned latent communication methods. Experiments are conducted in two distinct settings: \textbf{shared-input collaboration} and \textbf{private-evidence transfer}. Specifically, we report task performance together with end-to-end latency and communication payload, thereby placing accuracy and efficiency under a unified accounting. Under these controlled comparisons, no latent method surpasses the single-model or text-based baselines in average score in either setting, and the top-performing learned interface trails text communication between the same agents by 11.81 points while transmitting approximately 12,700 times its payload. Furthermore, targeted mechanism analyses identify four factors that partially explain these shortfalls, i.e., receivers that largely ignore sample-specific message content, contextual contamination from transferred caches, numerical fragility of continuous recursion, and a low signal-to-noise ratio of the transmitted evidence. These findings call for text-anchored and causally verified evaluation of latent communication in scenarios where multi-agent collaboration is itself beneficial, and provide guidance for designing future latent channels.
+
+虽然潜在通信允许基于大型语言模型构建的代理交换隐藏状态或键值缓存而不是解码文本，但其相对于单模型推理和文本通信的优势仍不清楚。尽管现有的研究报告了准确性的提升和速度的提升，但这些提升很难解释，主要是因为评估缺乏一致的参考基线、统一的成本核算和消息内容的因果归因。在本研究中，我们引入了 \textbf{LatentCommBench}，这是一种具有针对性机制分析的评估基准，它比较了七种代表性的免训练和学习的潜在通信方法。实验在两种不同的设置中进行：\textbf{共享输入协作}和\textbf{私人证据传输}。具体来说，我们报告任务性能以及端到端延迟和通信负载，从而将准确性和效率置于统一核算之下。在这些受控比较下，在任何一种设置中，没有任何潜在方法的平均得分超过单模型或基于文本的基线，并且表现最好的学习界面落后于相同代理之间的文本通信 11.81 分，同时传输大约 12,700 倍其有效负载。此外，有针对性的机制分析确定了部分解释这些缺陷的四个因素，即接收者在很大程度上忽略了特定于样本的消息内容、传输缓存的上下文污染、连续递归的数值脆弱性以及传输证据的低信噪比。这些发现要求在多智能体协作本身有益的场景中对潜在通信进行文本锚定和因果验证的评估，并为设计未来的潜在通道提供指导。
+
+</details>
+
+---
+
+## 6. LLM Report Pseudo-Labeling for Multi-Label Knee MRI Classification: Shared Errors, Bounded Student Gains, and Evaluation Pitfalls / 法学硕士报告多标签膝关节 MRI 分类的伪标签：共同错误、学生收益有限和评估陷阱
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03312v1](http://arxiv.org/abs/2612.03312v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03312v1)
+
+**Categories**: eess.IV, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Free-text radiology reports offer cheap supervision for imaging models, and LLMs make extraction easy to scale. We retrospectively audit whether stronger or more elaborate report labelers improve image models in the RSNA 2026 Knee Abnormality Detection challenge (4,407 knee MRI studies, 12 findings, 58 image-adjudicated studies [GT58], no test reports), plus prospective prompt-ablation, teacher-control and multi-fold replications. Because GT58 is small, reused and participates in V4 validation epoch selection, and records span three pipelines (DINOv2, RadImageNet, CoAtNet) without an unseen holdout, we report bounded evidence rather than a general law. First, six GT-blind LLM configurations reached 82.2% to 83.8% accuracy (binary macro AUC 0.800 to 0.825) on GT58, with 92/696 cells (13.2%) wrong for all six; local 4-bit Qwen3.8-27B matched proprietary models, and verifier/agentic wrappers did not cut errors (McNemar p > 0.6). Semantic-status logs and a three-arm prompt ablation (DeepSeek-V4.1-Flash-1017) showed contrasting responses: excluding small effusions cut Effusion FPs 16 to 1 (AUC 0.652 to 0.807) while raising FNs 0 to 12 (accuracy p = 0.70), and an ordinal {0,1,2} schema exposed 37/58 intermediate cases and lifted macro AUC 0.812 to 0.843 while Synovitis stayed flat (0.676 vs. 0.680). Second, in a 7-arm x 3-seed DINOv2 matrix (21 runs), teacher soft AUC spanned 0.0037 (0.8883 to 0.8920; n = 7, rho = -0.41, p = 0.39); 3-source temperature matching reached 54% of combined's 3-seed point gain, a redundant fourth source without Qwen reached 90% (+0.0131 vs. +0.0146; diff +0.0015 +/- 0.0051), and combined missed its gate on seed 3 (+0.0070). Third, refinements failed gates in RadImageNet/DINOv2 and stayed within +/-0.005 in CoAtNet (-0.0013, -0.0006 on weak refs R/P). Fourth, a pooled OOF gain came from cross-fold pairs. Prompts, rules and analysis code are on GitHub.
+
+自由文本放射学报告为成像模型提供廉价的监督，法学硕士使提取易于扩展。我们回顾性地审核了更强或更精细的报告标签是否改善了 RSNA 2026 膝关节异常检测挑战中的图像模型（4,407 项膝关节 MRI 研究，12 个结果，58 项图像裁决研究 [GT58]，无测试报告），以及前瞻性提示消融、教师控制和多重复制。由于 GT58 较小、可重复使用并参与 V4 验证纪元选择，并且记录跨越三个管道（DINOv2、RadImageNet、CoAtNet）而没有看不见的保留，因此我们报告有界证据而不是一般规律。首先，六个 GT 盲 LLM 配置在 GT58 上达到了 82.2% 至 83.8% 的准确率（二进制宏 AUC 0.800 至 0.825），其中 6 个单元中有 92/696 个单元（13.2%）错误；本地 4 位 Qwen3.8-27B 匹配专有模型，验证器/代理包装器没有减少错误 (McNemar p > 0.6)。语义状态日志和三臂提示消融 (DeepSeek-V4.1-Flash-1017) 显示了对比的响应：排除小量积液将积液 FP 从 16 削减到 1（AUC 0.652 到 0.807），同时将 FN 提高到 0 到 12（准确度 p = 0.70），并且暴露了序数 {0,1,2} 模式37/58 中间病例并将宏观 AUC 0.812 提升至 0.843，而滑膜炎保持平稳（0.676 vs. 0.680）。其次，在 7 臂 x 3 种子 DINOv2 矩阵（21 次运行）中，教师软 AUC 跨度为 0.0037（0.8883 至 0.8920；n = 7，rho = -0.41，p = 0.39）；三源温度匹配达到了组合的 3 种子点增益的 54%，没有 Qwen 的冗余第四源达到了 90%（+0.0131 vs. +0.0146；diff +0.0015 +/- 0.0051），并且组合错过了种子 3 的大门（+0.0070）。第三，RadImageNet/DINOv2 中的优化失败了门，而 CoAtNet 中的门保持在 +/-0.005 范围内（弱参考 R/P 时为 -0.0013、-0.0006）。第四，综合 OOF 收益来自交叉折叠对。提示、规则和分析代码位于 GitHub 上。
+
+</details>
+
+---
+
+## 7. DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring / DoG：通过事后轨迹重组嗅出法学硕士代理人的过度自信
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03206v1](http://arxiv.org/abs/2612.03206v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03206v1)
+
+**Categories**: cs.AI, cs.CL, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly treat agent execution as a flat, time-ordered sequence. This oversimplification fundamentally fails to capture the complex logical dependencies, branching paths, error propagation, and tool interactions inherent in agentic reasoning. To address this, we introduce DAG of Grounds (DoG), a novel method for agent confidence estimation via post-hoc trajectory restructuring. By transforming linear trajectories into Directed Acyclic Graphs (DAGs), DoG explicitly maps the grounding of an agent's final answer to its intermediate reasoning steps and tool outputs. We evaluate DoG on three benchmarks (GAIA, GPQA, and HLE), which involve long-horizon reasoning and iterative tool use. DoG outperforms existing calibration methods designed for general LLM outputs, performs comparably to or better than methods specifically designed for agent trajectories, and remains well calibrated across different LLM backbones and tool settings when its calibrator is fit on each. Without refitting, its ranking of trajectories also transfers across benchmarks, backbones, and tool settings. Furthermore, we release an interactive diagnostic tool that offers interpretability for analyzing opaque failure modes. Together, these contributions establish a structured, graph-based paradigm for confidence estimation that "sniffs out" overconfidence in autonomous systems.
+
+大型语言模型 (LLM) 代理的过度自信对其复杂、高风险任务的可靠部署构成了严峻挑战。当前的置信度估计方法主要将代理执行视为平坦的、按时间排序的序列。这种过度简化从根本上无法捕获代理推理中固有的复杂逻辑依赖性、分支路径、错误传播和工具交互。为了解决这个问题，我们引入了 DAG of Grounds (DoG)，这是一种通过事后轨迹重组来估计智能体置信度的新方法。通过将线性轨迹转换为有向无环图 (DAG)，DoG 明确地将智能体最终答案的基础映射到其中间推理步骤和工具输出。我们根据三个基准（GAIA、GPQA 和 HLE）评估 DoG，其中涉及长期推理和迭代工具的使用。 DoG 优于为一般 LLM 输出设计的现有校准方法，其性能与专门为代理轨迹设计的方法相当或更好，并且当其校准器适合每个 LLM 主干和工具设置时，在不同的 LLM 主干和工具设置中保持良好的校准。无需改装，其轨迹排名也会跨基准、骨干网和工具设置转移。此外，我们还发布了一个交互式诊断工具，为分析不透明的故障模式提供了可解释性。这些贡献共同建立了一种结构化的、基于图形的置信度估计范式，可以“嗅出”自治系统中的过度自信。
+
+</details>
+
+---
+
+## 8. Multi-Signal Internal-State Online Quality Monitoring for LLM Serving / LLM 服务的多信号内部状态在线质量监控
+
+**Date**: 2026-12-02 | **arXiv**: [2612.03021v1](http://arxiv.org/abs/2612.03021v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.03021v1)
+
+**Categories**: cs.LG, cs.DC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Internal-state probes can flag hallucinations, unsafe outputs, and prompt injections while an LLM is still generating, at a fraction of the cost of text judges. Production deployments need many such probes at once, chosen per request and reading different layers and tokens. Yet serving engines replay CUDA graphs over continuously batched requests, leaving no clean way to reach activations: host hooks give up graph replay, in-graph probe kernels slow every decoding step, and data-collection layers copy fixed layers whether or not any monitor needs them. We present MISO (\emph{Multi-Signal Internal-State Online} monitoring), a system for LLM serving built on one idea: integrate monitoring per \emph{observation}, one request's activation at one layer and step, rather than per probe. Because probe demand is sparse and overlapping, MISO compiles all active monitors into a per-step capture plan, captures each planned observation once inside an unchanged CUDA graph, and shares it across monitors outside the graph. On vLLM, MISO adds at most 0.4\% median TPOT by default and 1.4--3.8\% under 16-monitor stress, versus 8.6--13.4\% for in-graph kernels that support only 9 of the 16 monitors. It exports $67\times$ fewer bytes than static capture and powers a multi-agent guard that cuts hijacking propagation in AutoGen from 52\% to 8\%.
+
+内部状态探测器可以在 LLM 仍在生成时标记幻觉、不安全输出和提示注入，而成本只是文本法官的一小部分。生产部署同时需要许多此类探测器，根据请求选择并读取不同的层和令牌。然而，服务引擎通过连续批处理的请求重播 CUDA 图，没有留下干净的方式来实现激活：主机挂钩放弃图重播，图内探测内核减慢每个解码步骤，并且无论监视器是否需要它们，数据收集层都会复制固定层。我们提出了 MISO（\emph{多信号内部状态在线}监控），这是一种基于一个想法的 LLM 服务系统：集成每个 \emph{观察} 的监控，一个请求在一层和步骤的激活，而不是每个探测。由于探测需求稀疏且重叠，MISO 将所有活动监视器编译为每步捕获计划，在未更改的 CUDA 图形内捕获每个计划的观察结果，并在图形外部的监视器之间共享。在 vLLM 上，MISO 默认情况下最多增加 0.4% 的 TPOT 中位数，在 16 台显示器压力下增加 1.4--3.8%，而对于仅支持 16 台显示器中的 9 台的图内内核，增加 8.6--13.4%。它导出的字节数比静态捕获少 67 倍，并支持多代理防护，将 AutoGen 中的劫持传播从 52% 减少到 8%。
+
+</details>
+
+---
+
+## 9. Certify the decision, not the outcome: Bayesian experimental design on search graphs / 验证决策，而不是结果：搜索图上的贝叶斯实验设计
+
+**Date**: 2026-12-01 | **arXiv**: [2612.02877v1](http://arxiv.org/abs/2612.02877v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.02877v1)
+
+**Categories**: cs.LG, q-bio.QM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+An initial action can be optimal without its best continuation being known. Conventional Monte Carlo tree search duplicates shared continuations when unfolding graphs into trees, while naive transposition handling can compromise convergence guarantees. Bayesian optimization typically targets optimal outcomes rather than the commitments that preserve access to them. We introduce Joint Root Certification, a framework for establishing that an initial commitment retains access to an ε-optimal outcome. An exact characterization of decision regret reveals how shared reachability changes which information must be acquired. Combined with correlated uncertainty modeling, this characterization unifies Bayesian experimental design, adaptive graph expansion, and statistical certification, determining what to measure, where to explore, and when to stop. We establish finite-sample guarantees, develop distribution-free validation robust to model misspecification, and prove an exponential separation between decision certification and outcome identification in discovery complexity. Experiments spanning synthetic graphs, protein engineering, agentic workflow optimization, and combinatorial game search demonstrate the broad applicability and efficiency of decision-directed search.
+
+初始动作可能是最佳的，但不知道其最佳持续时间。传统的蒙特卡洛树搜索在将图展开为树时会重复共享延续，而简单的转置处理可能会损害收敛保证。贝叶斯优化通常以最佳结果为目标，而不是保留获得这些结果的承诺。我们引入联合根认证，这是一个框架，用于建立初始承诺保留获得 ε 最优结果的机会。决策后悔的精确表征揭示了共享可达性如何改变必须获取的信息。与相关的不确定性建模相结合，这种表征统一了贝叶斯实验设计、自适应图扩展和统计认证，确定要测量的内容、探索的位置以及何时停止。我们建立有限样本保证，开发对模型错误指定稳健的无分布验证，并证明发现复杂性中决策认证和结果识别之间的指数分离。涵盖合成图、蛋白质工程、代理工作流程优化和组合游戏搜索的实验证明了决策导向搜索的广泛适用性和效率。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-03 (40 papers)</b></summary>
 
 # arXiv Agent Papers - 2026-12-03
