@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-05](papers/2026-12-05.md) - 2 papers
 - [2026-12-04](papers/2026-12-04.md) - 1 papers
 - [2026-12-03](papers/2026-12-03.md) - 2 papers
 - [2026-12-01](papers/2026-12-01.md) - 3 papers
@@ -137,6 +138,52 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-05 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-05
+
+**Paper Count**: 2
+
+---
+
+## 1. Multi-Camera for Multi-Illuminant White Balance / 多摄像头多光源白平衡
+
+**Date**: 2026-12-03 | **arXiv**: [2612.05766v1](http://arxiv.org/abs/2612.05766v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.05766v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-illuminant white balance from a single image remains challenging because recovering per-pixel illumination is highly ill-posed. The rear cameras on most smartphones offer an opportunity to address the problem with multiple images of the same scene. The extra views provide two complementary cues: wider fields of view that reveal light sources outside the primary view, and different spectral sensitivities that yield distinct responses to the same surface under the same light. We introduce a multi-view transformer that fuses all views with one joint attention block and performs per-pixel white balance of a designated primary view. The model needs no registration and handles any number of views at a fixed parameter count of just 164K, independent of the number of input views. Lacking multi-camera data with per-pixel ground truth, we simulate such data from an existing mixed-illuminant dataset. On simulated and real multi-illuminant camera pairs, our method reduces mean angular error by 25--35\% over the best multi-camera baseline. Code and data will be released upon acceptance.
+
+从单张图像中实现多光源白平衡仍然具有挑战性，因为恢复每个像素的亮度是一个高度病态的问题。大多数智能手机的后置摄像头提供了通过同一场景的多张图像来解决该问题的机会。额外的视图提供了两个互补的线索：更宽的视野，揭示了主视图之外的光源；不同的光谱灵敏度，使同一表面在同一光线下产生不同的响应。我们引入了一种多视图变换器，它使用一个联合注意力块融合所有视图，并对指定的主视图执行逐像素白平衡。该模型无需配准，并且可以在参数数量仅为 164K 的情况下处理任意数量的视图，且不受输入视图数量的影响。由于缺乏具有逐像素真实值的多摄像头数据，我们从现有的混合光源数据集中模拟此类数据。在模拟和真实的多光源摄像头对上，与最佳的多摄像头基准相比，我们的方法将平均角度误差降低了25%–35%。代码和数据将在论文被接受后发布。
+
+</details>
+
+---
+
+## 2. EID-Net: Endoscopic Illumination-aware Degradation Correction Network / EID-Net：内镜照明感知降质校正网络
+
+**Date**: 2026-11-20 | **arXiv**: [2611.28198v1](http://arxiv.org/abs/2611.28198v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.28198v1)
+
+**Categories**: eess.IV, cs.CV
+
+**Code**: https://github.com/JUNZHIlius/EID-Net.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Endoscopic images captured under complex illumination conditions often suffer from spatially non-uniform exposure degradation, including local under-exposure, over-exposure, and illumination-induced color variation. These degradations are usually entangled with tissue structures, making it challenging for general-purpose low-light enhancement and image restoration methods to improve visibility while preserving local structural and chromatic cues. In this paper, we propose EID-Net, an endoscopic illumination-aware degradation correction network for structure-preserving endoscopic illumination correction. Rather than treating illumination correction as a global intensity adjustment, EID-Net explicitly extracts an endoscopy-oriented degradation prior from the input image to characterize illumination-related variations in a unified representation. This prior is then introduced into the decoder through an illumination-modulated transposed attention mechanism, where it adaptively guides feature aggregation by modulating the key-value feature subspace. Extensive experiments on CEC, Endo4IE, EndoVis17, and EndoVis18 datasets demonstrate that EID-Net performs favorably against recent endoscopic enhancement and general image restoration methods. The code is available at https://github.com/JUNZHIlius/EID-Net.
+
+在复杂照明条件下采集的内窥镜图像通常会受到空间不均匀曝光退化的影响，包括局部欠曝、过曝和照明引起的色彩变化。这些退化通常与组织结构交织在一起，因此，通用低光增强和图像修复方法在改善可见性的同时保留局部结构和色彩线索具有挑战性。本文提出了一种内镜照明感知退化校正网络EID-Net，用于实现保留结构的内镜照明校正。EID-Net 并不将照明校正视为全局强度调整，而是从输入图像中显式提取面向内镜的退化先验，以统一表示形式表征与照明相关的变化。然后，通过照明调制转置注意力机制将该先验引入解码器，其中该先验通过调制键值特征子空间来自适应地引导特征聚合。对 CEC、Endo4IE、EndoVis17 和 EndoVis18 数据集进行的广泛实验表明，EID-Net 的表现优于近期的内镜增强和通用图像恢复方法。代码可在 https://github.com/JUNZHIlius/EID-Net 获取。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-04 (1 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-04
