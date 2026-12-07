@@ -27,6 +27,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-07](papers/2026-12-07.md) - 6 papers
 - [2026-12-05](papers/2026-12-05.md) - 42 papers
 - [2026-12-04](papers/2026-12-04.md) - 4 papers
 - [2026-12-03](papers/2026-12-03.md) - 38 papers
@@ -231,6 +232,116 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-07 (6 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-07
+
+**Paper Count**: 6
+
+---
+
+## 1. PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding / PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07981v1](http://arxiv.org/abs/2612.07981v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07981v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/AlfredLyu/PIVOT.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.
+
+Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded shared memory, deciding whether each active question is already answerable or should remain open for future evidence. To evaluate this formulation, we propose Ref2Stream (Reference-to-Stream), a general benchmark-conversion protocol that turns temporally grounded offline video QA benchmarks into streaming QA benchmarks. Instantiated on LVBench, Ref2Stream yields LVBench-Ref2Stream, which mixes past, present, and future questions under strict sequential access and evaluates both answer accuracy and answer latency. Existing streaming video methods typically improve efficiency or response timing through predefined compression, retrieval, or response policies, while offline video agents perform adaptive evidence gathering but assume access to the full video and target question. We introduce PIVOT (Planning over Incremental Video Observations for Timely Answering), a unified agentic framework that incrementally updates bounded memory from the observed stream and uses a planner-controlled action loop to retrieve relevant memory, analyze current evidence, reflect on candidate answers, and decide whether to answer or defer. Our work suggests that agentic reasoning is a promising direction for building streaming long-video systems that can adaptively gather evidence and answer only when sufficient information has been observed. We release our code and benchmark at: https://github.com/AlfredLyu/PIVOT.
+
+</details>
+
+---
+
+## 2. Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory / Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07918v1](http://arxiv.org/abs/2612.07918v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07918v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Tracking objects in egocentric video provides rich information for downstream tasks like studying human behavior and training autonomous agents, however, the setting proves difficult for current appearance-based trackers. Existing methods focus on maintaining rich, high-dimensional short term memory to track appearance and spatial continuity. As such these methods underperform when scenes rapidly change in the face of sudden camera motion, motion blur, or occlusion. In this paper, we introduce a simple pipeline for object tracking that builds cheap, long-term memory by way of language that we name Tracking-by-text. By supplementing the appearance signals from base trackers with textual memory, we improve the ability to recover object tracks lost in complex egocentric scenes. Our pipeline is training-free, building on base trackers and acting only when they lose track. We show that this joint tracking improves performance by nearly 7 points in tracking success.
+
+Tracking objects in egocentric video provides rich information for downstream tasks like studying human behavior and training autonomous agents, however, the setting proves difficult for current appearance-based trackers. Existing methods focus on maintaining rich, high-dimensional short term memory to track appearance and spatial continuity. As such these methods underperform when scenes rapidly change in the face of sudden camera motion, motion blur, or occlusion. In this paper, we introduce a simple pipeline for object tracking that builds cheap, long-term memory by way of language that we name Tracking-by-text. By supplementing the appearance signals from base trackers with textual memory, we improve the ability to recover object tracks lost in complex egocentric scenes. Our pipeline is training-free, building on base trackers and acting only when they lose track. We show that this joint tracking improves performance by nearly 7 points in tracking success.
+
+</details>
+
+---
+
+## 3. CodeV: Taming Video Generation via Agentic Coding / CodeV: Taming Video Generation via Agentic Coding
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07890v1](http://arxiv.org/abs/2612.07890v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07890v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.
+
+Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.
+
+</details>
+
+---
+
+## 4. Beyond Pixels: Grounding Video World Models with State-Centric Information / Beyond Pixels: Grounding Video World Models with State-Centric Information
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07837v1](http://arxiv.org/abs/2612.07837v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07837v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model's in-game physics understanding, and confirm our main findings on a second game, ViZDoom.
+
+Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model's in-game physics understanding, and confirm our main findings on a second game, ViZDoom.
+
+</details>
+
+---
+
+## 5. Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration / Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07646v1](http://arxiv.org/abs/2612.07646v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07646v1)
+
+**Categories**: eess.IV, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Single-photon sensors enable low-light video sensing without conventional read-noise accumulation, but reconstructing quanta video requires temporal alignment from measurements with uneven displacement evidence. Under an accumulated-Bernoulli measurement model, we derive a Cramér-Rao bound on normal displacement variance and use its squared-SNR form to define an alignment detectability diagnostic. We connect this analysis to learned restoration: in photon-starved simulations with seven sub-exposures and 3.25 photons per pixel per frame, reconstruction-trained deformable offsets track alignment detectability (Spearman rho = 0.48, versus 0.00 for a spatially shuffled control). Contrast and displacement together account for most of this tracking, with the bound's photon term further concentrating offsets in the highest-detectability regions. We also formulate a heuristic variance-coherence model motivating intermediate-scale alignment. Empirically, intermediate feature-map resolutions (4-8x downsampling) show the strongest offset concentration in high-detectability regions. With a single deformable stage at 8x downsampling, our compact restorer achieves 37.14 dB on I2-2000FPS and 36.89 dB zero-shot on X4K1000FPS, using 30x fewer parameters and 248x fewer FLOPs than protocol-matched QUIVER. Flow-guided variants show no consistent improvement over the best direct aligner despite higher FLOPs. Finally, adding an RGGB filter to SPAD reduces achromatic PSNR by 1.76 dB at matched exposure. To preserve structural detail for color sensing, pairing a broadband SPAD with a full-flux CMOS color guide in simulation improves PSNR, SSIM, and LPIPS over RGGB-SPAD (34.33 vs. 33.72 dB, 0.911 vs. 0.868, and 0.190 vs. 0.244).
+
+Single-photon sensors enable low-light video sensing without conventional read-noise accumulation, but reconstructing quanta video requires temporal alignment from measurements with uneven displacement evidence. Under an accumulated-Bernoulli measurement model, we derive a Cramér-Rao bound on normal displacement variance and use its squared-SNR form to define an alignment detectability diagnostic. We connect this analysis to learned restoration: in photon-starved simulations with seven sub-exposures and 3.25 photons per pixel per frame, reconstruction-trained deformable offsets track alignment detectability (Spearman rho = 0.48, versus 0.00 for a spatially shuffled control). Contrast and displacement together account for most of this tracking, with the bound's photon term further concentrating offsets in the highest-detectability regions. We also formulate a heuristic variance-coherence model motivating intermediate-scale alignment. Empirically, intermediate feature-map resolutions (4-8x downsampling) show the strongest offset concentration in high-detectability regions. With a single deformable stage at 8x downsampling, our compact restorer achieves 37.14 dB on I2-2000FPS and 36.89 dB zero-shot on X4K1000FPS, using 30x fewer parameters and 248x fewer FLOPs than protocol-matched QUIVER. Flow-guided variants show no consistent improvement over the best direct aligner despite higher FLOPs. Finally, adding an RGGB filter to SPAD reduces achromatic PSNR by 1.76 dB at matched exposure. To preserve structural detail for color sensing, pairing a broadband SPAD with a full-flux CMOS color guide in simulation improves PSNR, SSIM, and LPIPS over RGGB-SPAD (34.33 vs. 33.72 dB, 0.911 vs. 0.868, and 0.190 vs. 0.244).
+
+</details>
+
+---
+
+## 6. DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze / DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07516v1](http://arxiv.org/abs/2612.07516v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07516v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural conversation. While recent studio datasets offer rich geometric supervision, they commonly rely on script-reading protocols that artificially constrain head motion and fixate gaze on screens. We introduce the Dynamic Talking Head (DYNAMITE) dataset, a calibrated multi-view dataset recorded during unscripted face-to-face conversations, providing synchronized high-resolution video and audio together with 3D facial landmarks, head pose, and gaze direction annotations, capturing broader head pose and gaze distributions than scripted datasets. We establish an initial person specific benchmark using representative 2D and 3D Gaussian Splatting (3DGS) paradigms, demonstrating the utility of our multi-modal supervision annotations. Furthermore, because head pose generation is inherently one-to-many, conventional Landmark Distance severely penalizes plausible head movements by forcing a deterministic match to a single ground-truth pose. We therefore introduce Pose-Invariant Landmark Distance (PI-LMD), which isolates non-rigid facial deformation by factoring out global rigid alignment. Controlled experiments demonstrate its pose invariance and sensitivity to non-rigid deformation.
+
+Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural conversation. While recent studio datasets offer rich geometric supervision, they commonly rely on script-reading protocols that artificially constrain head motion and fixate gaze on screens. We introduce the Dynamic Talking Head (DYNAMITE) dataset, a calibrated multi-view dataset recorded during unscripted face-to-face conversations, providing synchronized high-resolution video and audio together with 3D facial landmarks, head pose, and gaze direction annotations, capturing broader head pose and gaze distributions than scripted datasets. We establish an initial person specific benchmark using representative 2D and 3D Gaussian Splatting (3DGS) paradigms, demonstrating the utility of our multi-modal supervision annotations. Furthermore, because head pose generation is inherently one-to-many, conventional Landmark Distance severely penalizes plausible head movements by forcing a deterministic match to a single ground-truth pose. We therefore introduce Pose-Invariant Landmark Distance (PI-LMD), which isolates non-rigid facial deformation by factoring out global rigid alignment. Controlled experiments demonstrate its pose invariance and sensitivity to non-rigid deformation.
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-05 (42 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-05
