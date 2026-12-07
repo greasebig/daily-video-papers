@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-07](papers/2026-12-07.md) - 2 papers
 - [2026-12-06](papers/2026-12-06.md) - 3 papers
 - [2026-12-05](papers/2026-12-05.md) - 2 papers
 - [2026-12-04](papers/2026-12-04.md) - 1 papers
@@ -139,6 +140,52 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-07 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-07
+
+**Paper Count**: 2
+
+---
+
+## 1. High Dynamic Range Video Quality Assessment: A Large Scale Benchmark Dataset and a Full-reference Method / 高动态范围视频质量评估：大规模基准数据集和全参考方法
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07663v1](http://arxiv.org/abs/2612.07663v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07663v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/sdkinda/HDRVQD
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Existing HDR VQA datasets suffer from limited scale and incomplete distortion coverage, as they mainly focus on distribution-stage degradations while neglecting acquisition distortions caused by camera-specific log transfer characteristics and reconstruction artifacts introduced by SDR-to-HDR conversion, thereby limiting the development of robust and generalizable HDR VQA models. To address this gap, we construct a large-scale and high-quality HDR video quality assessment dataset that covers multiple realistic distortion sources. Specifically, the dataset contains 300 pristine HDR videos and 1,800 distorted videos, spanning distribution distortions caused by compression and resolution reduction, acquisition distortions arising from camera-specific imaging capabilities, and reconstruction distortions introduced by SDR-to-HDR reconstruction. Furthermore, we propose a full-reference end-to-end model for HDR-VQA, comprising a Patch-aware Spatio-Temporal Quality Module (PaS-QM) and a Global Spatio-Temporal Quality Module (GloST-QM). PaS-QM integrates a bidirectional Patch Attention-LSTM with spatial-temporal attention aggregation to characterize patch-level distortions arising from HDR reconstruction and compression. GloST-QM models spatio-temporal dependencies over a global patch grid and performs global quality aggregation to characterize global distortions arising from HDR reconstruction and resolution reduction. Extensive experiments demonstrate the superiority of both the proposed dataset and our method. Proposed dataset and code will be released in \href{https://github.com/sdkinda/HDRVQD_AAAI27}{https://github.com/sdkinda/HDRVQD}.
+
+现有的HDR VQA数据集存在规模有限和失真覆盖不全的问题，因为它们主要关注分发阶段的退化，而忽视了由特定相机的对数传输特性导致的采集失真以及由SDR到HDR转换引入的重建伪影，从而限制了稳健且具有普遍性的HDR VQA模型的开发。为了弥补这一缺憾，我们构建了一个大规模、高质量的HDR视频质量评估数据集，涵盖多种真实的失真来源。具体而言，该数据集包含300个原始HDR视频和1800个失真视频，涵盖了由压缩和分辨率降低导致的传输失真、由特定相机成像能力导致的采集失真，以及由SDR到HDR重建引入的重建失真。此外，我们还提出了一种用于 HDR-VQA 的全参考端到端模型，该模型包括一个感知补片的时空质量模块（PaS-QM）和一个全局时空质量模块（GloST-QM）。PaS-QM将双向块注意力-LSTM与时空注意力聚合相结合，以表征HDR重建和压缩导致的块级失真。GloST-QM对全局补片网格上的时空依赖关系进行建模，并执行全局质量聚合，以表征HDR重建和分辨率降低所导致的全局失真。大量实验表明，两者均具有优越性。
+
+</details>
+
+---
+
+## 2. The Hidden Gamma in SSIM: Contrasts and Contrast Thresholds behind a Pixel-Value Metric / SSIM 中的隐藏伽马：像素值度量背后的对比度和对比度阈值
+
+**Date**: 2026-12-04 | **arXiv**: [2612.06758v1](http://arxiv.org/abs/2612.06758v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06758v1)
+
+**Categories**: eess.IV, cs.CV, cs.HC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+SSIM is computed on the pixel values, as the product of a mean factor and a variance factor. This~paper shows what the two factors compute in terms of the luminance of a display. The~mean factor compares the logarithms of the mean luminances of the reference and distorted patches. The variance factor compares their luminance contrasts against a contrast threshold. The threshold is the constant $K_2$ of SSIM, multiplied by the gamma of the display and divided by the mean pixel value relative to white. The gamma is the slope of its transfer characteristic on logarithmic axes. The same constant therefore sets different thresholds on different displays. We propose formulas for the constants that set the same contrast thresholds on every display: those that the constants of the SSIM paper set on an SDR display with white at $100$ cd/m$^2$. The formulas cover SDR displays of any peak luminance and black level, the SMPTE ST 2084 quantizer (PQ) and hybrid log-gamma (HLG). For HDR content, these formulas make SSIM significantly more accurate. On a public set of subjectively rated HDR images, they raise its rank correlation with the subjective scores from $0.660$ to $0.745$ on PQ values and from $0.654$ to $0.720$ on HLG values.
+
+SSIM 是根据像素值计算的，是均值因子和方差因子的乘积。本文展示了这两个因子在显示器亮度方面的计算结果。均值因子比较参考块和失真块的平均亮度对数。方差因子将它们的亮度对比度与对比度阈值进行比较。阈值是 SSIM 的常数 $K_2$，乘以显示器的伽马值，再除以相对于白色的平均像素值。伽马是其在对数坐标轴上的传输特性的斜率。因此，相同的常数在不同的显示器上设置不同的阈值。我们提出了用于在每个显示器上设置相同对比度阈值的常数公式：即 SSIM 论文中的常数在白色为 $100$ cd/m$^2$ 的 SDR 显示器上设置的阈值。这些公式涵盖了具有任意峰值亮度值和黑色水平的 SDR 显示器、SMPTE ST 2084 量化器 (PQ) 和混合对数伽马 (HLG)。对于 HDR 内容，这些公式使 SSIM 的准确性显著提高。在一组公开的主观评分 HDR 图像上，它们将 SSIM 与主观评分的秩相关系数在 PQ 值上从 $0.660$ 提高到 $0.745$，在 HLG 值上从 $0.654$ 提高到 $0.720$。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-06 (3 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-06
