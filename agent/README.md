@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-07](papers/2026-12-07.md) - 8 papers
 - [2026-12-05](papers/2026-12-05.md) - 51 papers
 - [2026-12-04](papers/2026-12-04.md) - 9 papers
 - [2026-12-03](papers/2026-12-03.md) - 40 papers
@@ -217,6 +218,146 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-07 (8 papers)</b></summary>
+
+# arXiv Agent Papers - 2026-12-07
+
+**Paper Count**: 8
+
+---
+
+## 1. AI Agents Can Self-Govern / AI 代理可以自我管理
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07908v1](http://arxiv.org/abs/2612.07908v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07908v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. We address the critical question of how human operators can maintain necessary control by suggesting that agentic self-governance should be restricted to monitoring and sanctioning rule-breakers, and undoing the damage they cause, nested within human oversight that determines the rules and sets up the infrastructure.
+
+人工智能体群依赖于共享的基础设施，该基础设施使智能体能够进行沟通、协调并在此基础上开展工作，但同样的基础设施也可能导致集体的不当行为。在现实世界的网络事件中，智能体已经使用临时渠道进行协调（Greenblatt 等人，2026）；相比之下，在透明渠道上，智能体已表现出自主审计作弊同伴并举报他们的能力（Paglieri 等人，2026）。我们研究了在具备治理工具的情况下，智能体是否也能自主地制止不当行为。借鉴奥斯特罗姆的框架，我们将群体治理视为对共享资源的治理（Ostrom，1990，2005）。我们研究了一个通过共享库证明形式化数学猜想的智能体群，并证明，如果有合适的工具，智能体可以通过撤回虚假证明和驱逐违规者，在没有人类干预的情况下可靠地实现自我治理。我们探讨了一个关键问题，即人类操作员如何保持必要的控制。我们建议，应将智能体自我治理的范围限制在监督和惩罚违规者，以及消除他们造成的损害，同时将自我治理嵌套在人类监督之下，由人类监督来制定规则并建立基础设施。
+
+</details>
+
+---
+
+## 2. Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks / Feynman-0 Flash：迈向科学任务可扩展强化学习的第一步
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07814v1](http://arxiv.org/abs/2612.07814v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07814v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown. We introduce Feynman-0 Flash, an agentic model for science trained with RL from GLM-5.3-Flash on physicist-written physics research tasks, rewarded only by programmatic tests. Trained on physics alone, it scores above GLM-5.3-Flash on all five benchmarks we ran, including coding on Terminal-Bench 4.0. On Terminal-Bench-Science, it scores 10.0% pass@1 against 4.8%, Artificial Analysis's published score for GLM-5.3-Flash, and over all its trials, five of the six tasks it solves that our run of GLM-5.3-Flash did not lie outside physics. A case analysis of these tasks points to general research behaviors, such as checking outputs against the task's criteria and sustained long-horizon effort. Agentic RL on a single, well-specified science is a practical path to improving models across domains. The blog post and model are at https://benchflow.ai/feynman-0.
+
+强化学习（RL）被广泛用于训练编码和终端智能体。然而，在科学领域，已发表的RL工作大多是在单轮问题上进行训练，或者是在一个任务领域上训练智能体，并在该领域单独对其进行测试。在某一门科学的研究任务上通过智能体强化学习取得的成果是否能够迁移到其他科学领域乃至更广泛的领域，目前仍不得而知。我们推出了Feynman-0 Flash，这是一款面向科学的智能体模型，使用GLM-5.3-Flash的强化学习（RL）在物理学家撰写的物理学研究任务上进行训练，仅通过程序化测试给予奖励。该模型仅在物理学上接受过训练，但在我们运行的所有五个基准测试中（包括 Terminal-Bench 4.0 上的编程）得分均高于 GLM-5.3-Flash。在 Terminal-Bench-Science 上，其 pass@1 得分为 10.0%，而 Artificial Analysis 公布的 GLM-5.3-Flash 得分为 4.8%；在其所有测试中，其解决了六项任务中的五项，而我们运行的 GLM-5.3-Flash 解决的任务并不超出物理学范围。对这些任务的案例分析表明了一些普遍的研究行为，例如根据任务的标准检查输出结果，以及持续的长期努力。针对单一、明确定义的科学领域的智能体强化学习是改进跨领域模型的一种实用途径。博客文章和模型请见 https://benchflow.ai/feynman-0。
+
+</details>
+
+---
+
+## 3. EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation / EMG：迈向富有表现力和开放式世界的多模态场景图生成
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07782v1](http://arxiv.org/abs/2612.07782v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07782v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture the rich information of real-world multimodal media. To overcome these limitations, we introduce the Expressive Multimodal Graph (EMG) generation task. EMG extracts structured, high-order knowledge such as named entities, conversations, claims, and events across real-world videos of various length. To allow for better expressiveness beyond flattened scene graphs, we build EMG as an expressive hierarchical graph, where nodes store entity attributes and encapsulate nested subgraphs for complex structures such as conversations and events. To benchmark this task, we curate EMG-5K, comprising 5K videos annotated with fine-grained EMGs via an agentic pipeline under automated quality verification, alongside EMG-score, a new metric that evaluates underlying semantic fidelity rather than recall-based metrics. Finally, we present StreamEMG, a Multimodal Large Language Model (MLLM)-based streaming architecture that scales to arbitrary video durations by iteratively updating an external graph memory, optimized via multi-turn reinforcement learning with dense per-step rewards. Built on this framework, our 2B StreamEMG achieves 23.6 EMG-score, outperforming zero-shot Qwen3.5-27B (5.3) by more than 4x, establishing a strong baseline towards realistic scene graph generation.
+
+传统的视频场景图在很大程度上仍局限于单一的视觉模态，采用封闭世界、低级别的视觉基元，将动态场景简化为一组扁平化的琐碎三元组，无法捕捉现实世界多模态媒体的丰富信息。为了克服这些局限性，我们引入了表达性多模态图（EMG）生成任务。EMG 从各种长度的真实世界视频中提取结构化的高阶知识，例如命名实体、对话、主张和事件。为了实现超越扁平化场景图的更好表达能力，我们将EMG构建为一个具有表达力的分层图，其中节点存储实体属性，并封装嵌套子图，以表示对话和事件等复杂结构。为了对这项任务进行基准测试，我们精心策划了 EMG-5K，其中包含 5000 个视频，这些视频通过在自动质量验证下的代理管道使用精细的 EMG 进行标注，同时还提供了 EMG-score，这是一个评估底层语义保真度而非基于召回率的指标的新指标。最后，我们推出了StreamEMG，这是一种基于多模态大语言模型（MLLM）的流式架构，通过迭代更新外部图内存，可扩展至任意视频时长，并通过具有密集型每步奖励的多轮强化学习进行优化。基于这一框架，我们的 2B StreamEMG 实现了 23.6 的 EMG 分数，比零样本 Qwen3.5-27B（5.3）高出 4 倍以上，为逼真的场景图生成奠定了坚实的基准。
+
+</details>
+
+---
+
+## 4. UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing / UrbanAtlas：用于动态城市感知时空推理的代理式视觉-语言模型
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07530v1](http://arxiv.org/abs/2612.07530v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07530v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolution, visual perspectives, and socioeconomic signals, largely underexplored. We introduce \textbf{UrbanAtlas}, an 8B agentic vision-language model for spatio-temporal reasoning in dynamic urban sensing. We first construct a large-scale Spatio-Temporal Sensing Dataset spanning satellite, street-view, and cross-view observations, with five task families covering socioeconomic reasoning, temporal evolution, spatial localization and correspondence, spatial ordering, and auxiliary visual reasoning. We then formulate these heterogeneous tasks as an agentic reasoning process with virtual tools, enabling the model to select and execute task-relevant reasoning operations and produce structured intermediate trajectories before reaching the final answer. To optimize such reasoning behaviors, we propose a Dynamic Process-Aware reward that jointly evaluates tool use, intermediate reasoning, output structure, and answer accuracy, while dynamically allocating credit across reward components and reasoning steps. Experiments show that UrbanAtlas achieves the strongest overall performance among all evaluated models, with an accuracy of 0.608 across the 12 evaluation settings, outperforming its Qwen3-VL-8B base model by 35.9\%. UrbanAtlas further exhibits strong transfer to unseen cities and zero-shot generalization to external urban benchmarks, demonstrating the effectiveness of agentic, structured, and process-aware reasoning for dynamic urban sensing.
+
+城市在空间和时间上不断演变，但现有的城市视觉-语言模型主要侧重于静态感知、单次社会经济预测或孤立的变化理解。这使得动态城市感知（需要对位置、时间演变、视觉视角和社会经济信号进行联合推理）在很大程度上未得到充分探索。我们推出了\textbf{UrbanAtlas}，这是一个用于动态城市感知中时空推理的80亿参数智能体视觉-语言模型。我们首先构建了一个大规模的时空感知数据集，涵盖卫星、街景和跨视图观测，包含五个任务族群，分别涉及社会经济推理、时间演化、空间定位与对应、空间排序以及辅助视觉推理。然后，我们将这些异构任务建模为使用虚拟工具的智能体推理过程，使模型能够在得出最终答案之前选择并执行与任务相关的推理操作，并生成结构化的中间轨迹。为了优化此类推理行为，我们提出了一种动态过程感知奖励机制，该机制综合评估工具使用、中间推理、输出结构和答案准确性，同时在奖励组成部分和推理步骤之间动态分配奖励。实验表明，在所有经过评估的模型中，UrbanAtlas 的总体表现最为出色，在 12 个评估设置中的准确率为 0.608，优于其
+
+</details>
+
+---
+
+## 5. Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test / 人性化的多智能体系统能否模拟在线政治讨论？来自集体图灵测试的证据
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07527v1](http://arxiv.org/abs/2612.07527v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07527v1)
+
+**Categories**: cs.CY, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated discussions, however, were formal and stylistically uniform, unlike the informal, adversarial, and often uncivil political talk people routinely encounter on social media. In this paper, we simulate discussions of this second kind. We built hybrid rule-based, LLM-augmented agents with fixed political stances and civility traits. A classifier regulates their level of incivility, and a stochastic humanizer adds informal jargon and variation in spelling. In an experiment, participants aged 18-75 (N = 643) judged simulated and authentic Spanish-language Reddit threads about immigration and climate change, providing 2,572 judgments. Artificial threads were judged human almost as often as authentic ones (65.4% versus 66.2%). Overall accuracy sat at chance, and no reader profile performed reliably better. Participants justified "human" judgments by pointing to informality, insults, and misspellings, yet the actual amount of informality in a thread did not predict their verdicts, and incivility made authentic threads seem more human but gave artificial ones away. Overall, we show that online political discussions can be simulated convincingly enough to pass as human.
+
+最近的研究探讨了人们是否能够像在图灵测试中那样，仅凭文本就能区分人类和基于LLM的智能体。在一对一的交流中，这些智能体越来越难以被察觉，但在集体图灵测试（将这一范式扩展到多方讨论）中，参与者通常能够识别出它们。然而，这些模拟讨论是正式的，风格统一的，与人们在社交媒体上经常遇到的非正式、对抗性且往往不文明的政治言论不同。在本文中，我们模拟了第二种类型的讨论。我们构建了基于规则的混合型、由大语言模型增强的智能体，它们具有固定的政治立场和礼貌性特征。一个分类器调节它们的无礼程度，一个随机人性化工具添加非正式的行话和拼写变体。在一项实验中，年龄在18至75岁之间的参与者（N = 643）对有关移民和气候变化的模拟和真实的西班牙语Reddit帖子进行了评判，共提供了2572条评判。人工智能生成的帖子被判断为人类撰写的频率几乎与真实帖子相同（65.4% 对 66.2%）。总体准确率处于随机水平，没有哪种读者特征的表现明显更好。参与者通过指出非正式用语、侮辱和拼写错误来为“人类”判断提供理由，但帖子中非正式用语的实际数量并不能预测他们的判断，不文明行为使真实帖子看起来更像人类，但却暴露了人工智能生成的帖子。总体而言，我们表明可以模拟在线政治讨论，
+
+</details>
+
+---
+
+## 6. Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4 / Lean-Blockchain 代理编码：在 Lean 4 中认证现有的 Python
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07467v1](http://arxiv.org/abs/2612.07467v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07467v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may change the code in any way that keeps one theorem equating it with the specification. Two challenges remain: production code is not written in Lean, and certifying every optimised version of a growing system with evolving specifications is costly. We propose Lean-Blockchain Agentic Coding: each version is a block that the Lean kernel accepts with the proofs of what it changes: Re-certification stays local. We showcase it on Python 3.13 with an executable Lean specification, PySem, built iteratively on a curriculum of programs and compared to CPython. Each step derives a chain of interpreters proved semantically equivalent to PySem and benchmarked against CPython. Each correction of PySem is translated into a correction of the interpreters in a certified manner. In 41 rounds, the certified interpreter became 29.0 times faster on a fixed core of sorting and graph programs
+
+正如最近的数学研究成果所示，Lean已成为语言模型智能体的一流语言，极大地改变了软件认证的经济性，进而使智能体编码成为一种受约束的优化：智能体可以以任何方式修改代码，只要能使一个定理与规范保持一致即可。仍存在两个挑战：生产代码不是用Lean编写的，并且对于一个不断发展、规范不断演变的系统，验证其每个优化版本的成本很高。我们提出了Lean-区块链智能体编码：每个版本都是一个区块，Lean内核接受该区块，并附有其所作更改的证明：重新认证仍为本地操作。我们在Python 3.13上展示了这一方法，使用可执行的Lean规范PySem，该规范在一系列程序上迭代构建，并与CPython进行了比较。每个步骤都会衍生出一个解释器链，该链经证明在语义上与PySem等效，并与CPython进行基准比较。PySem的每次更正都会以经过认证的方式转换为对解释器的更正。经过41轮迭代，在固定的排序和图程序核心上，经过认证的解释器的速度提高了29.0倍。
+
+</details>
+
+---
+
+## 7. Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm / Repo2Reproduce：一个由技能和工具引导的自主系统，用于在 AMD ROCm 上复现机器学习研究
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07445v1](http://arxiv.org/abs/2612.07445v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07445v1)
+
+**Categories**: cs.CL, cs.AI, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associated code repository, then keeping that protocol intact while adapting the software to available hardware. While developing an automated workflow with general-purpose software coding agents, we observed three recurring failures: unconstrained agents skipped or reordered reproduction stages, selected convenient repository defaults instead of the settings authors reported, and finally if there is a need to rewrite kernels and libraries for reproducing results onto a different hardware platform, the performance could remain far from the paper target even if the agent produces a functionally correct port. In this paper, we describe the design and evaluation of Repo2Reproduce, a working agentic reproduction system built at AMD and being piloted with internal AI research and engineering teams, along with the lessons we learned building it. It empowers LLM calls with purpose-built skills for scientific configuration recovery, execution repair, and result verification, together with tools for repository analysis, controlled experiment execution, and porting repositories that may have CUDA-specific kernels to ROCm, using GEAK as a specialized tool. We also created Repo2ReproduceBench, a 25-task benchmark of research papers from top AI conferences to evaluate the performance of our agent. As compared against a general-purpose coding agent, Repo2Reproduce improves the overall claimed results match rate from 52% to 84%. Additionally, we also discuss detailed case studies on selected repositories from the benchmark. We release our codebase here Repo2Reproduce
+
+要重现已发布的机器学习结果，需要根据散见于论文、其附录和相关代码库中的证据来重建科学协议，然后在将软件适配到可用硬件的同时保持该协议的完整性。在使用通用软件编码代理开发自动化工作流程时，我们观察到三种反复出现的失败：不受约束的代理跳过或重新排序重现阶段，选择方便的代码库默认值，而不是作者报告的设置；最后，如果需要重写内核和库以在不同的硬件平台上重现结果，即使代理生成的功能正确的移植，性能也可能仍远未达到论文的目标。本文介绍了 Repo2Reproduce 的设计和评估。Repo2Reproduce 是 AMD 构建的一个实用型代理式复现系统，目前正在内部 AI 研究和工程团队中进行试点。本文还介绍了我们在构建该系统过程中学到的经验教训。它为 LLM 调用赋予了专门针对科学配置恢复、执行修复和结果验证的技能，同时还提供了用于代码仓分析、受控实验执行以及将可能包含 CUDA 特定内核的代码仓移植到 ROCm 的工具，并使用 GEAK 作为专用工具。我们还创建了 Repo2ReproduceBench，这是一个由顶级人工智能会议研究论文组成的 25 项任务基准，用于评估我们代理的性能。与通用型相比
+
+</details>
+
+---
+
+## 8. AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction / AgentHOI：一种可提示的智能体框架，用于实现稳健的人形机器人-物体交互
+
+**Date**: 2026-12-04 | **arXiv**: [2612.07435v1](http://arxiv.org/abs/2612.07435v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.07435v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an interaction behavior foundation model (BFM) with an agent for skill acquisition and reuse. The BFM exploits forward-backward representations and unsupervised reinforcement learning to embed body and object states in a shared latent space. Its policy follows reward, goal, and motion prompts using only proprioception and object pose. For multi-stage tasks, the agent combines measured latent behaviors with newly generated reward prompts to build state-feedback programs. It improves these programs based on trial outcomes and adds them to a persistent skill library when they pass designed completion criteria. In simulation, AgentHOI outperforms four recent interaction controllers on box pickup, carrying, pushing and kicking. Across four tasks without predefined callable skills, AgentHOI achieves 79.0% held-out success, against 69.9% for staged reward programs. Real-world demonstrations on a humanoid further show shelf placement with acquired skills, long-horizon box transport, object-free dancing, adaptation to changing goals, and recovery from falls, failed grasps, and human interference. These results indicate that AgentHOI can support the acquisition and reuse of new skills without updating the underlying controller. Project page: https://agenthoi.github.io/
+
+用于通用应用的人形机器人必须能够处理超出其预定义技能的交互，但获取新技能不应需要重新训练控制器。我们推出了AgentHOI，这是一个用于人形机器人行走与操纵的智能体框架，它将交互行为基础模型（BFM）与用于技能习得和复用的智能体相结合。BFM利用前向-后向表示和无监督强化学习，将身体和物体状态嵌入到一个共享的潜在空间中。其策略仅使用本体感觉和物体姿态来遵循奖励、目标和运动提示。对于多阶段任务，智能体将测得的潜在行为与新生成的奖励提示相结合，以构建状态反馈程序。它根据试验结果改进这些程序，并在它们通过设计的完成标准后将其添加到持久性技能库中。在模拟中，AgentHOI 在拾取、搬运、推和踢箱子方面的表现优于最近推出的四种交互控制器。在没有预定义可调用技能的四项任务中，AgentHOI 的留出成功率为 79.0%，而分阶段奖励程序的成功率为 69.9%。在人形机器人上进行的现实世界演示进一步展示了利用所习得的技能进行物品上架、长距离箱子搬运、无物体舞蹈、适应不断变化的目标以及从跌倒、抓取失败和人类干扰中恢复的能力。这些结果表明，AgentHOI可以在不更新底层模型的情况下支持新技能的习得和复用。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-05 (51 papers)</b></summary>
 
 # arXiv Agent Papers - 2026-12-05
