@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-08](papers/2026-12-08.md) - 27 papers
 - [2026-12-07](papers/2026-12-07.md) - 7 papers
 - [2026-12-05](papers/2026-12-05.md) - 27 papers
 - [2026-12-04](papers/2026-12-04.md) - 9 papers
@@ -204,6 +205,454 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-08 (27 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-08
+
+**Paper Count**: 27
+
+---
+
+## 1. ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model / ContactForge：通过以接触为中心的世界模型分摊灵巧技能的学习
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11705v1](http://arxiv.org/abs/2612.11705v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11705v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.
+
+从人类示范中学习是一种很有前途的机器人灵巧技能习得方法。然而，传统的无模型方法将物理交互知识隐式地编码在策略参数中，限制了其在后续技能习得中的重复使用。我们的关键见解是，不同的示范具有共同的底层手-物体接触动力学，可以利用这些动力学来分摊技能学习。受这一见解的启发，我们提出了ContactForge，这是一个通过共享的以接触为中心的可微世界模型，实现跨演示特定策略的知识共享的框架。通过显式预测接触演变，世界模型从跨策略收集的交互中捕捉到可重复使用的手-物体动力学。反过来，每个策略都通过在共享模型中对想象的轨迹进行反向传播而得到独立优化，从而受益于其他策略所获得的经验。这种设计将可重复使用的物理知识与特定于演示的控制策略解耦，从而促进后续技能的习得。对100个拾取放置轨迹和60个手持旋转轨迹进行的实验表明，ContactForge降低了灵巧技能习得的计算成本，在复杂、接触丰富的操纵任务中优势更为显著。此外，与从头开始训练相比，重用所学到的接触动力学可显著加快对未见示范的策略学习。这些结果凸显了共享
+
+</details>
+
+---
+
+## 2. R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects / R-HDLO：使用空心可变形线性物体（HDLO）的学习型预测动力学进行软管和管路的布线
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11634v1](http://arxiv.org/abs/2612.11634v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11634v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework for goal-conditioned hose routing that learns predictive dynamics across heterogeneous physics formulations and adapts them to previously unseen hoses through interaction. R-HDLO trains an object-centric graph dynamics model using data from AVBD, XPBD, articulated capsule-chain, and FEM simulators, then infers and refines a latent mechanics representation from observed hose interactions. Under a matched total training-data budget, multi-physics HDLO training reduces node RMSE across held-out simulation backends by 9.6% relative to the best single-source model and by up to 16.4% across single-source models. We integrate the adapted dynamics model with sampling-based model predictive control for closed-loop routing. In simulation, R-HDLO achieves 81.3% routing success across multiple hose mechanics and routing goals, compared with 25.0% for the best single-source learned model and 20.8% for the fixed-parameter direct-physics reference. On the physical system, R-HDLO achieves 62.5% average success across two routing goals while enabling replanning in approximately 1.07 s per step, over 280x faster than direct simulation. Additional results and experimental details are available on the project website at https://routing-hose.github.io/
+
+软管和管路的布线需要预测中空可变形线性物体（HDLO）的动力学特性，而这些特性难以通过任何单一模拟器可靠地捕捉。我们推出了R-HDLO，这是一个用于目标条件软管布线的框架，它能够跨异构物理公式学习预测动力学，并通过交互将其应用于此前未见过的软管。R-HDLO使用来自AVBD、XPBD、铰接式胶囊链和FEM模拟器的数据训练一个以对象为中心的图动态模型，然后从观察到的软管相互作用中推断并优化潜在的力学表示。在匹配的总训练数据预算下，与最佳的单源模型相比，多物理场HDLO训练将留出模拟后端中的节点RMSE降低了9.6%，而在单源模型中则降低了高达16.4%。我们将自适应动力学模型与基于采样的模型预测控制相结合，用于闭环布管。在模拟中，R-HDLO 在多种软管力学和布线目标下实现了 81.3% 的布线成功率，而最佳的单源学习模型的成功率为 25.0%，固定参数直接物理参考的成功率为 20.8%。在物理系统上，R-HDLO 在两个布管目标上实现了 62.5% 的平均成功率，同时实现了每步约 1.07 秒的重新规划速度，比直接模拟快 280 多倍。更多结果和实验详情请访问项目网站：https://routing-hose.github.io/
+
+</details>
+
+---
+
+## 3. Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models / 短程跳跃，长远规划：使用 JEPA 世界模型进行无需训练的长远规划
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11606v1](http://arxiv.org/abs/2612.11606v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11606v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV, cs.LG, eess.IV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. In our tests, planning further ahead, searching beyond the default budget and averaging trained models do not help at long horizons. We therefore plan over a graph of offline data and let the world model plan only short hops toward its waypoints. The latent decides which states are linked, but paths cost one per recorded transition and two per neighbour edge: summed latent distances make far goals look close where the latent saturates (TwoRoom) and favour routes that keep switching episodes (PushT). Without additional training, the planner raises HamJEPA's success on 200 paired episodes at 50 steps from 29% to 70% and at 75 steps from 15% to 63% (three seeds), within one point of direct planning in the standard setting. It also improves TwoRoom and transfers with the same settings to LeWM and Sub-JEPA.
+
+JEPA 世界模型在其基准的短期范围内，能够从像素很好地进行规划。我们重现了Hamiltonian JEPA，并发现当目标从距离25个环境步长移至距离50个和75个环境步长时，其在PushT上的成功率从92%降至31%和17%（500个测试回合）。模拟器揭示了两个缺陷。在标准短视域下，即使以真实模拟器作为模型，规划器在实现遥远目标方面也进展甚微；而在足够长的视域下，预测误差迅速增加，规划器则利用这些误差。在我们的测试中，更长远的规划、超出默认预算的搜索以及对训练模型的平均处理，在长视野下都无济于事。因此，我们在离线数据的图上进行规划，并让世界模型仅规划朝向其路点的短跳跃。潜在空间决定哪些状态是相连的，但路径的代价是每个记录的转移为1，每个邻接边为2：潜在距离的总和使远距离目标在潜在空间饱和的地方（TwoRoom）看起来很近，并偏好不断切换情节的路径（PushT）。在没有额外训练的情况下，规划器将HamJEPA在200个配对情节上50步的成功率从29%提高到70%，75步的成功率从15%提高到63%（三个种子），与标准设置下的直接规划相差不到1个百分点。它还改进了TwoRoom，并以相同的设置迁移到LeWM和Sub-JEPA。
+
+</details>
+
+---
+
+## 4. AnyContrast: Representing Anything with General-Purpose Contrastive Supervision / AnyContrast：使用通用对比监督来表示任何事物
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11604v1](http://arxiv.org/abs/2612.11604v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11604v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed instruction per task and perform well on certain benchmarks and instructions while lagging on others. We introduce AnyContrast, a general-purpose Mixture-of-Experts (MoE) embedder that, following the instruction of each task, unifies bi-encoder retrieval and Jev-style decision making (choosing among options listed in the prompt). Since tasks vary widely in label structure and in-batch false-negative rates, a single loss with uniform negative sampling is poorly suited to unified training; our task-dependent contrastive learning adapts both the loss and the negative sampling to each task's label structure. Trained on only 38M samples, AnyContrast achieves state-of-the-art or competitive results across a broad suite of benchmarks, including multimodal and text retrieval (MMEB-V2, MMEB-V3, MTEB, MVEB, RTEB, MRMR), world-model, vision-language-action (VLA) and fine-grained visual tasks (such as object-intervention, robot-episode and masklet retrieval), and Jev-style decision making (JEVBench, MMLU-Pro, MMMU-Pro).
+
+最近的通用多模态嵌入（UME）模型已将表示学习扩展到各种遵循指令的检索任务。然而，现有模型仍然表现得像专家：它们依赖于每个任务的固定指令，在某些基准和指令上表现良好，而在其他基准和指令上则表现不佳。我们推出了AnyContrast，这是一种通用型混合专家（MoE）嵌入器，它遵循每项任务的指令，将双编码器检索与Jev式决策（从提示中列出的选项中进行选择）统一起来。由于任务在标签结构和批内假阴性率方面存在很大差异，因此采用统一负采样方式的单一损失函数不太适合统一训练；我们的任务相关对比学习方法可根据每项任务的标签结构调整损失函数和负采样方式。AnyContrast 仅使用 3800 万个样本进行训练，即可在广泛的基准测试中取得领先水平或具有竞争力的结果，包括多模态和文本检索（MMEB-V2、MMEB-V3、MTEB、MVEB、RTEB、MRMR）、世界模型、视觉-语言-动作（VLA）和细粒度视觉任务（如对象干预、机器人片段和掩码片段检索）以及 Jev 风格的决策（JEVBench、MMLU-Pro、MMMU-Pro）。
+
+</details>
+
+---
+
+## 5. Placing the Bottleneck: Spatial Latent Scene Representations for World Models / 放置瓶颈：用于世界模型的空间潜在场景表示
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11483v1](http://arxiv.org/abs/2612.11483v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11483v1)
+
+**Categories**: cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reliable models of the physical world must preserve geometric structure as they predict scenes across viewpoints. In novel view synthesis, highway architectures preserve observation-derived features and their camera provenance, achieving strong reconstruction quality at the cost of decoder-visible context that grows with the number of observations. Fixed bottlenecks compress observations into a bounded, reusable scene memory, often at the cost of reconstruction quality. We investigate how much of this gap arises from limited capacity and how much from losing the geometric relation between memory and renderer. In a scaled-down SVSM architecture, a fixed bottleneck still trails the highway by 1.5 dB even with the same number of tokens. We propose a spatially placed bottleneck variant of SceneTok that assigns each latent slot to a 3D region. A shared, parameter-free relation between patch-centre rays and latent cells guides both writes to memory and reads for rendering. On CLEVR-TR, spatial placement improves mean-scene PSNR by 3.04 dB with 500 scene tokens. Masking geometry-selected groups of cells produces localized changes in the rendered scene. On MultiShapeNet, spatial placement improves PSNR by 0.70 to 1.08 dB across six matched combinations of model scale and memory capacity. These results suggest that compact scene memories benefit from both capacity and a stable geometric relation to the renderer.
+
+可靠的物理世界模型在预测不同视角的场景时必须保留几何结构。在新型视图合成中，Highway 架构保留了由观察得来的特征及其摄像头来源，以牺牲解码器可见的上下文为代价实现了出色的重建质量，而该上下文会随着观察数量的增加而增长。固定瓶颈将观测结果压缩成有界的可重用场景记忆，但通常会牺牲重建质量。我们研究了这种差距在多大程度上是由于容量有限造成的，在多大程度上是由于记忆与渲染器之间的几何关系丧失造成的。在缩小规模的 SVSM 架构中，即使令牌数量相同，固定瓶颈仍比高速公路低 1.5 dB。我们提出了SceneTok的一种空间放置的瓶颈变体，将每个潜在槽分配到一个3D区域。补片中心射线与潜在单元之间存在一种共享的、无参数的关系，这种关系既指导写入内存，也指导用于渲染的读取。在 CLEVR-TR 上，使用 500 个场景标记，空间放置将平均场景 PSNR 提高了 3.04 dB。对几何选择的单元组进行掩蔽会在渲染的场景中产生局部变化。在MultiShapeNet上，在模型规模和内存容量的六种匹配组合中，空间布局将PSNR提高了0.70至1.08 dB。这些结果表明，紧凑的场景记忆既受益于容量，也受益于与渲染器稳定的几何关系。
+
+</details>
+
+---
+
+## 6. Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors / 现实但不具反应性？剖析学习到的世界模型如何预测智能体的行为对其他行为体的影响
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11367v1](http://arxiv.org/abs/2612.11367v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11367v1)
+
+**Categories**: cs.LG
+
+**Code**: https://github.com/gensyn-ai/realistic-not-reactive.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We evaluate how accurately learned world models predict the effects of an agent's actions on other actors. Three simulator runs share an initial state and noise sequence. Comparing a planned action with a null action gives its total effect. Repeating the plan with other actors' decisions fixed at their null values gives the direct effect relative to the null run. The remaining effect is the reaction. Across 1107 models from seven families, the association between realism rank and reaction NMSE (squared total-effect error divided by reaction energy) varies by domain (Kendall rank correlations of 0.07 in an arena, 0.42 in a limit-order market and 0.30 in multi-lane traffic). Using total-effect NMSE and repeating the experiment on three additional seeds give similar results. Most families capture more of the direct effect than of the reaction. RSSM and EBM capture little of either in arena and traffic. Exploratory analyses in those domains show that some more realistic models capture more of the reaction but accumulate larger residual errors over the rollout. Code, simulators and all runs are available at https://github.com/gensyn-ai/realistic-not-reactive.
+
+我们评估了所学习的世界模型在预测智能体行为对其他行为体的影响方面有多准确。三次模拟器运行共享一个初始状态和噪声序列。将计划的行动与空行动进行比较，即可得到其总效应。将其他行为体的决策固定在其空值上，并重复该计划，即可得到相对于空值运行的直接影响。剩余的影响就是反应。在来自七个系列的1107个模型中，现实主义排名与反应NMSE（总效应误差的平方除以反应能量）之间的关联因领域而异（竞技场中的肯德尔秩相关系数为0.07，限价订单市场中为0.42，多车道交通中为0.30）。使用总效应NMSE并在另外三个种子值上重复实验，得到的结果相似。大多数族系捕捉到的直接效应多于反应。在竞技场和交通领域，RSSM和EBM对两者都捕捉得很少。在这些领域进行的探索性分析表明，一些更逼真的模型能够捕捉到更多的反应，但在 rollout 过程中会累积更大的残差。代码、模拟器和所有运行均可在 https://github.com/gensyn-ai/realistic-not-reactive 获取。
+
+</details>
+
+---
+
+## 7. Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy / 先学会驾驶，然后再驾驶以学习：针对一种闭环策略重新查询世界模型专家
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11204v1](http://arxiv.org/abs/2612.11204v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11204v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Learning-based driving policies are commonly trained offline on expert demonstrations. Yet in closed-loop deployment, small action errors at each step will accumulate and eventually lead to states outside the expert data distribution. As such offline demonstrations cannot provide the policy with corrective labels in learner-induced states, a direct remedy is training the final policy online. However, training under sparse, delayed feedback and distinct reward structures is costly in practice. We therefore separate exploration from deployment, proposing Wander, a train-distill-adapt framework. Wander trains interactive scenario experts with world-model reinforcement learning, distills their soft action distributions into a unified Transformer-MoE policy that acts from bounded observation histories, and adapts it through On-Policy Distillation (OPD) by relabeling student-induced closed-loop trajectories with fresh expert action distributions. Across all three stages, Wander encodes the traffic prior that static road context conditions dynamic agent behavior. This factorization structures expert imagination, guides the unified student's MoE routing, and assists the student's further adaptation. On five interactive CARLA tasks, offline distillation achieves 76.8% mean success; OPD raises this to 90.4%, whereas continued offline distillation under matched updates drops to 68.5%.
+
+基于学习的驾驶策略通常是在专家示范的基础上离线训练的。然而，在闭环部署中，每个步骤中的微小动作误差都会累积，最终导致状态超出专家数据分布的范围。由于此类离线演示无法在学习者诱导的状态下为策略提供纠正标签，因此直接的补救措施是在线训练最终策略。然而，在实践中，在稀疏、延迟的反馈和不同的奖励结构下进行训练的成本很高。因此，我们将探索与部署分开，提出了Wander，这是一个训练-蒸馏-自适应框架。Wander 通过世界模型强化学习来训练交互式场景专家，将他们的软动作分布提炼成一个统一的 Transformer-MoE 策略，该策略基于有限的观察历史进行决策，并通过策略内蒸馏 (OPD) 进行自适应，具体做法是用新的专家动作分布来重新标记由学习者引起的闭环轨迹。在所有三个阶段中，Wander都对静态道路环境制约动态智能体行为的交通先验信息进行编码。这种分解为专家想象力提供了结构，指导了统一的学生MoE路由，并帮助学生进一步适应。在五项交互式CARLA任务中，离线蒸馏的平均成功率为76.8%；OPD将这一比例提高至90.4%，而采用匹配更新的持续离线蒸馏则降至68.5%。
+
+</details>
+
+---
+
+## 8. AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion / AnyWM：一个世界模型读取任何VLA的轨迹以预测隐藏的运动
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11135v1](http://arxiv.org/abs/2612.11135v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11135v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+When a ball rolls into a tunnel, a person does not wait for it to come out, but reaches for the exit. Vision-language-action (VLA) models, despite rapid progress in general-purpose manipulation, still struggle with such objects that keep moving while temporarily out of sight. The robot must infer the object's motion before it disappears, move in advance to where it will reappear, and grasp it the moment it does. We present AnyWM, a standalone world model that enables any VLA to manipulate such objects without modifying the VLA. VLAs differ widely inside, yet the action trajectory they output is a language they all share. AnyWM takes only this trajectory from the VLA, observes how the scene is evolving, and regenerates actions that account for where the object will be. At its core is our Trajectory Intent Decomposer, which reads from a trajectory what the VLA intends to do. Rather than learning a separate representation for each VLA, it breaks every trajectory into short motion segments and processes each with experts selected by the motion it contains, so that all VLAs share the same experts. A trajectory from an unseen VLA is then a new combination of familiar segments and can be understood without further training. For evaluation we design Peekaboo, a benchmark of 33 tasks in which every target must pass through an occluder before it can be grasped. At each tuning extent, a single set of AnyWM weights improves all six VLAs we evaluate. Average success rises from 52.9% to 78.2% for fully fine-tuned VLAs, and from 11.8% to 72.0% for VLAs that have barely been fine-tuned. AnyWM also generalizes zero-shot to GR00T N1.7, a VLA absent from its training, raising its success rate from 69.8% to 78.0%. With AnyWM, a real robot sorts parcels on a conveyor with an average success rate of 76.7%.
+
+当一个球滚进隧道时，人不会等着它出来，而是会走向出口。尽管视觉-语言-动作（VLA）模型在通用操纵方面取得了迅猛进展，但仍难以处理那些在暂时看不见时仍在不断移动的物体。机器人必须在物体消失之前推断出其运动轨迹，提前移动到物体将再次出现的位置，并在物体出现的那一刻将其抓取。我们推出了AnyWM，这是一种独立的“世界模型”，使任何VLA都能够在不修改VLA的情况下操纵此类物体。VLA 的内部差异很大，但它们输出的动作轨迹是一种它们都通用的语言。AnyWM 仅从 VLA 获取此轨迹，观察场景的变化情况，并重新生成考虑到物体将出现位置的动作。其核心是我们的轨迹意图分解器，它从轨迹中读取VLA的意图。它不是为每个VLA学习一个单独的表示，而是将每个轨迹分解成短的运动片段，并使用根据片段所含运动选定的专家来处理每个片段，从而使所有VLA共享相同的专家。来自未见过的VLA的轨迹就是熟悉片段的全新组合，无需进一步训练即可理解。为了进行评估，我们设计了Peekaboo，这是一个包含33项任务的基准测试，在这些任务中，每个目标都必须先穿过遮挡物，然后才能被抓取。在每个调优范围内，一套AnyWM权重都能改善我们评估的所有六个VLA。平均成功率从52.9%上升至
+
+</details>
+
+---
+
+## 9. RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play / RoboWorld100：从多样化游戏中学习和评估机器人世界模型
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11069v1](http://arxiv.org/abs/2612.11069v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11069v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks. Task-relevant play broadens interaction coverage beyond prescribed solutions, yet existing play datasets remain limited in task, robot platform, and observation diversity. We introduce RoboWorld100, a framework and benchmark integrating human-play data collection with world-model training and evaluation. It covers ten categories of manipulation and physical interaction and over 100 task-platform settings across real and simulated environments, spanning diverse robots, collection schemes, and camera configurations. Beyond visual quality, our evaluation measures action consistency and task-progress consistency to assess whether predictions faithfully reflect supplied actions and execution outcomes. Closed-loop policy evaluation and in-model reinforcement learning further examine whether learned dynamics support policy optimization and whether improvements transfer to real robots.
+
+受行动条件约束的世界模型有望为机器人策略评估和强化学习提供经过学习的模拟器，但必须捕捉到超出单个任务执行模式的物理交互。与任务相关的玩耍将交互覆盖范围扩展到规定的解决方案之外，但现有玩耍数据集在任务、机器人平台和观察多样性方面仍然有限。我们推出了RoboWorld100，这是一个将人类玩耍数据收集与世界模型训练和评估相结合的框架和基准。它涵盖了十个类别的操作和物理交互，以及真实和模拟环境中的100多个任务-平台设置，涉及各种机器人、采集方案和摄像头配置。除了视觉质量之外，我们的评估还衡量了动作一致性和任务进度一致性，以评估预测是否忠实地反映了所提供的动作和执行结果。闭环策略评估和模型内强化学习进一步检验所学习的动力学是否支持策略优化，以及改进是否能够迁移到真实机器人上。
+
+</details>
+
+---
+
+## 10. W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts / W-MoE：基于世界模型的预测性路由，用于残差流技能专家
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11015v1](http://arxiv.org/abs/2612.11015v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11015v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Action chunking amortizes inference in vision-language-action policies, but during long-horizon manipulation a single chunk can span several skills. A policy must therefore decide which positions within a chunk need correction and how much of the chunk to execute before replanning. We introduce W-MoE (World-Model-Grounded Mixture of Experts), which makes both decisions from the predicted consequences of a shared nominal plan. A World Model predicts the multi-horizon latent consequences of a 16-step nominal plan, and a Temporal Router uses them to assign one of six residual flow experts, or no correction, to each action position. Risk-Gated Execution then commits a nonempty prefix based on route uncertainty, motion discontinuity, and residual magnitude, and the policy replans from the latest observation. Averaged over three training seeds, W-MoE achieves 98.0% success on LIBERO and 82.1% full-sequence success (SR@5) with an average completed length of 4.58/5 on CALVIN ABC$\rightarrow$D. Shuffling the predicted future tokens at inference reduces both the agreement between predicted expert transitions and skill boundaries and task success, indicating that the Temporal Router relies on the temporal structure of the predictions. On four real-world single-arm tasks, W-MoE reaches 62.5% mean success, compared with 43.8% for OpenVLA-OFT. These results suggest that predicted consequences localize where control should change within a chunk, while route-and-motion diagnostics decide how far to commit.
+
+动作分块可以摊销视觉-语言-动作策略中的推理，但在长时程操纵过程中，单个分块可能跨越多个技能。因此，策略必须决定一个片段中哪些位置需要修正，以及在重新规划之前需要执行该片段的多少部分。我们引入了W-MoE（基于世界模型的混合专家），它根据共享标称计划的预测结果做出两种决策。世界模型预测16步名义计划的多视界潜在后果，而时间路由器则利用这些后果为每个动作位置分配六个残差流专家之一，或者不进行任何校正。然后，风险门控执行根据路径不确定性、运动不连续性和残差幅度提交一个非空前缀，策略则根据最新观测结果重新规划。在三个训练种子上的平均表现中，W-MoE在LIBERO上实现了98.0%的成功率，在CALVIN ABC$\rightarrow$D上实现了82.1%的全序列成功率（SR@5），平均完成长度为4.58/5。在推理时对预测的未来标记进行随机排列，会降低预测的专家转换与技能边界之间的一致性，也会降低任务成功率，这表明时间路由器依赖于预测的时间结构。在四项现实世界的单臂任务中，W-MoE的平均成功率为62.5%，而OpenVLA-OFT的平均成功率为43.8%。这些结果表明，预测的后果能够定位出一个片段中控制应该发生变化的位置，而路径和运动诊断则决定
+
+</details>
+
+---
+
+## 11. OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination / OneExo：从单次演示到具有自我中心想象力的可推广人形机器人运动-操纵
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10940v1](http://arxiv.org/abs/2612.10940v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10940v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Achieving generalizable humanoid loco-manipulation across diverse workspaces remains constrained by the scarcity of high-quality robot interaction data and limited onboard observations. Existing methods, often relying on costly real-world data collection and predominantly egocentric observations, struggle to acquire data efficiently and fail to handle body-aware spatial reasoning. This paper proposes OneExo, a real-to-sim-to-real framework that enables scalable humanoid whole-body trajectory synthesis and body-anchored exocentric representation learning through a shared digital twin, using only a single real-world manipulation-only demonstration per task. By integrating 3D Gaussian Splatting with physics simulation, OneExo allows Coarse-Fine Loco-Manipulation Synthesis to efficiently generate global locomotion trajectories while densely augmenting object-centric interactions, with closed-loop whole-body tracking and visual constraints preserving execution fidelity and task observability. To enhance egocentric perception with whole-body spatial context, we introduce Body-Anchored Cross-View Alignment that embeds rendered whole-body poses as visual queries to aggregate body-relevant scene features. Guided by privileged exocentric supervision from the digital twin, the model learns to imagine exocentric robot-scene representations while relying solely on onboard observations and proprioception at deployment. Across four tasks, OneExo synthesizes over 3,200 demonstrations. Fine-tuned solely on this synthetic dataset, GR00T-N1.7 transfers zero-shot to physical Unitree G1 humanoids, outperforming policies trained on limited real-world data by 17.5%. Moreover, integrating BACA into VLA policies consistently boosts average task success across both simulation and real-world evaluations.
+
+由于高质量的机器人交互数据匮乏且机载观测有限，因此在各种工作空间中实现可泛化的人形机器人行走-操纵仍受到制约。现有方法通常依赖于成本高昂的真实世界数据收集，且主要依靠以自我为中心的观察，因此难以高效地获取数据，也无法处理具有身体意识的空间推理。本文提出了OneExo，这是一个“真实-模拟-真实”框架，通过共享数字孪生，仅使用每个任务一次仅涉及操作的真实世界演示，即可实现可扩展的类人机器人全身轨迹合成和以身体为锚点的外中心表示学习。通过将3D高斯溅射与物理模拟相结合，OneExo使粗粒度-细粒度行走-操纵合成能够高效地生成全局行走轨迹，同时密集地增强以对象为中心的交互，并通过闭环全身跟踪和视觉约束来保持执行保真度和任务可观测性。为了通过全身空间语境增强以自我为中心的感知，我们引入了“基于身体的跨视图对齐”，将渲染的全身姿态嵌入为视觉查询，以聚合与身体相关的场景特征。在数字孪生体提供的特权外中心监督的指导下，该模型学会想象外中心的机器人-场景表征，而在部署时则仅依赖于机载观测和本体感受。在四项任务中，OneExo合成了3,200多项演示。
+
+</details>
+
+---
+
+## 12. NFL-World: A Multimodal World Model for Understanding American Football Plays / NFL-World：用于理解美式橄榄球战术的多模态世界模型
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10827v1](http://arxiv.org/abs/2612.10827v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10827v1)
+
+**Categories**: cs.LG, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We introduce NFL-World, a multimodal world model for American football that learns compact, predictive game-state representations from synchronized video and player tracking. NFL-World first learns modality-specific representations through temporal prediction and compresses them into latent tokens. It then interleaves these tokens in a causal transformer trained to predict successive modality representations, integrating player interactions and visual context into a shared predictive state. Experiments show that NFL-World achieves the best overall performance among the evaluated methods in play classification, similar-play retrieval, and player-motion forecasting. Further analyses show that video complements tracking to improve tactical understanding, retrieval, and long-horizon forecasting, and that compression substantially reduces fusion computation without sacrificing play-understanding performance.
+
+我们推出了NFL-World，这是一个用于美式橄榄球的多模态世界模型，它能够从同步视频和球员跟踪中学习紧凑的、具有预测性的比赛状态表示。NFL-World首先通过时间预测学习特定于模态的表示，然后将其压缩为潜在标记。然后，它将这些标记交织到一个因果Transformer中，该Transformer经过训练，能够预测连续的模态表示，并将球员互动和视觉情境整合到一个共享的预测状态中。实验表明，在战术分类、相似战术检索和球员动作预测方面，NFL-World在所评估的方法中取得了最佳的总体表现。进一步分析表明，视频与跟踪相辅相成，可提升战术理解、检索和远期预测能力，并且压缩可显著减少融合计算量，而不会牺牲战术理解的性能。
+
+</details>
+
+---
+
+## 13. Residual-based Composite Adaptive Backstepping Control for Articulated Soft Robots with Uncertain Elastic Model / 具有不确定弹性模型的关节式软体机器人基于残差的复合自适应反步控制
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10801v1](http://arxiv.org/abs/2612.10801v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10801v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Articulated soft robots aim to combine strength, motion accuracy, and proficient interaction capabilities in unstructured environments by embedding elastic elements in their actuators, either with fixed stiffness, as in Series Elastic Actuators, or with adjustable stiffness, as in Variable Stiffness Actuators. Model-based control approaches are essential to handle the resulting complex dynamics and ensure accuracy and predictability, but their performance is strongly affected by uncertainties in the elastic torque model, which is often not linear in its parameters, and by the lack of direct joint torque measurements. To address these issues, we propose a composite adaptive backstepping controller in which the uncertain elastic torque is projected onto a functional basis, yielding a linear parameterization suitable for adaptation, and its coefficients are updated online using a link-side momentum residual, thus requiring no joint torque sensors. Stability proofs are provided, and numerical simulations on different classes of elastic actuators demonstrate the effectiveness of the proposed approach. Experimental validation on a five-joint arm actuated by Agonistic-Antagonistic Variable Stiffness Actuators confirms its applicability in real-world scenarios.
+
+关节式软体机器人旨在通过在其执行器中嵌入弹性元件，将强度、运动精度和熟练的交互能力结合在非结构化环境中。这些弹性元件可以是具有固定刚度的，如串联弹性执行器，也可以是具有可调刚度的，如可变刚度执行器。基于模型的控制方法对于处理由此产生的复杂动力学以及确保准确性和可预测性至关重要，但其性能受到弹性扭矩模型不确定性的强烈影响，该模型在其参数上通常是非线性的，并且缺乏直接的关节扭矩测量。为了解决这些问题，我们提出了一种复合自适应反步控制器，其中将不确定的弹性扭矩投影到函数基上，从而得到一种适合自适应的线性参数化，并使用连杆侧的动量残差在线更新其系数，因此无需关节扭矩传感器。本文提供了稳定性证明，并对不同类型的弹性执行器进行了数值模拟，证明了所提出方法的有效性。对由拮抗-协同可变刚度致动器驱动的五关节机械臂进行的实验验证证实了其在现实场景中的适用性。
+
+</details>
+
+---
+
+## 14. What Does a Model Learn from a Changing World? / 模型能从不断变化的世界中学习到什么？
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10737v1](http://arxiv.org/abs/2612.10737v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10737v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Many of the facts that a model memorizes change over time, and how they change often has predictable regularities: some facts stay constant (persistence), some evolve in a fixed sequence (succession), and some change together (co-movement). We refer to the set of regularities a model preserves under future updates as its factual world model and study how observing facts change during training influences it. Through controlled experiments, we find that all models that observe facts change learn persistence, preserving more of their constant facts through an update than a model that sees no change. However, the order in which they observe changing facts determines which of the other regularities they learn. When facts are observed in chronological order, the model learns which answer comes next (succession), but an update to one fact spreads little to the facts that change with it. When the same facts are shuffled, as in standard pretraining, the model instead learns which facts change together (co-movement), so an update to one fact spreads to the others in its group. We show that these two factual world models reflect individual versus shared storage of facts. Our findings indicate that models can learn how facts change during pretraining, suggesting that pretraining-time interventions could make models easier to edit.
+
+模型记忆的许多事实会随着时间的推移而发生变化，而这些事实的变化方式往往具有可预测的规律性：有些事实保持不变（持久性），有些事实以固定的顺序演变（继替性），还有些事实共同发生变化（协同变动）。我们将模型在未来更新中保留的一系列规律称为其事实世界模型，并研究在训练过程中观察到的事实变化如何影响该模型。通过对照实验，我们发现，所有观察到事实发生变化的模型都会学习持久性，在更新过程中保留的恒定事实比未观察到变化的模型更多。然而，它们观察事实变化的顺序决定了它们会学习哪些其他规律。当按时间顺序观察事实时，模型会学习下一个答案是什么（承继），但对一个事实的更新很少会波及到随之变化的其他事实。当对相同的事实进行随机排序时（如在标准预训练中那样），模型反而会学习哪些事实会一同发生变化（协同变化），因此对一个事实的更新会传播到其所在组中的其他事实。我们表明，这两个事实世界模型反映了事实的个体存储与共享存储。我们的研究结果表明，模型可以在预训练过程中学习事实如何变化，这表明预训练时的干预可以使模型更容易编辑。
+
+</details>
+
+---
+
+## 15. LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator / LinearEWM：作为机器人模拟器的线性时间动作条件具身世界模型
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10559v1](http://arxiv.org/abs/2612.10559v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10559v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks. A substantial sim-to-real gap limits the transfer of policies trained in physics-based simulators. To address these challenges, we introduce LinearEWM, a video world model that acts as a fast, closed-loop simulator for robot manipulation. Given a sequence of end-effector poses and gripper states, it predicts what the head camera and the two wrist cameras will see next. Our robot action positional embedding RPE encodes dual-wrist poses using per-token ray-coordinate transforms with linear complexity. Multiview Plücker encodes robot actions as dense ray fields aligned with the head and wrist views and injects the resulting features as per-token residuals. Together, these encodings form Unified Robot Action Encoding URAE, a lightweight adapter (0.2x the backbone parameters) that conditions a pretrained video transformer on robot actions. Furthermore, LinearEWM pairs the hybrid-attention Sana Video 2.0 backbone with four-step distillation for closed-loop video generation. On the official TriWorldBench benchmark for video generation quality, LinearEWM achieves the state-of-the-art score. We also validate LinearEWM as a simulator for improving downstream robot policies. Policies trained on its generated videos gain 26.5 points on RoboTwin (from 71.5% to 98.0%) and 8.7 points on LIBERO (from 88.1% to 96.8%) over their SFT baselines. Finally, real-robot experiments show that a policy trained on LinearEWM rollouts achieves improvements comparable to one trained on real-robot data.
+
+机器人策略学习需要大量互动，但在物理硬件上进行探索成本高昂，且存在安全风险。模拟与现实之间存在巨大差距，这限制了在基于物理的模拟器中训练的策略的迁移。为了应对这些挑战，我们推出了LinearEWM，这是一种视频世界模型，可作为机器人操作的快速闭环模拟器。给定一系列末端执行器姿态和夹爪状态，它可以预测头部摄像头和两个腕部摄像头接下来将看到的景象。我们的机器人动作位置嵌入RPE使用具有线性复杂度的每个标记射线坐标变换来编码双腕姿态。多视图Plücker将机器人动作编码为与头部和腕部视图对齐的密集射线场，并将所得特征作为每个标记的残差注入。这些编码共同构成了统一机器人动作编码（URAE），这是一种轻量级适配器（主干参数的0.2倍），它使预训练的视频Transformer能够根据机器人动作进行条件化。此外，LinearEWM将混合注意力Sana Video 2.0主干与四步蒸馏相结合，用于闭环视频生成。在用于评估视频生成质量的官方 TriWorldBench 基准测试中，LinearEWM 取得了最先进的得分。我们还验证了LinearEWM作为一种模拟器，可用于改进下游机器人策略。与SFT基线相比，使用其生成的视频进行训练的策略在RoboTwin上提高了26.5分（从71.5%提高到98.0%），在LIBERO上提高了8.7分（从88.1%提高到96.8%）。最后，真实机器人
+
+</details>
+
+---
+
+## 16. Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation / 超越单步准确性：诊断和减少标签高效机器人视觉模仿中的结构化伪标签误差
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10473v1](http://arxiv.org/abs/2612.10473v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10473v1)
+
+**Categories**: cs.RO, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In label-efficient imitation learning, an inverse dynamics model (IDM) trained on a few action-labelled demonstrations generates pseudo-action labels for action-free ones. Such labels are usually judged by per-step accuracy, which can mislead. On simulated ManiSkill PickCube with 100 labelled and 900 action-free demonstrations, IDM labels reach a per-step $R^2$ of 0.86-0.89, yet an ACT policy trained on them succeeds in 24% of episodes, against 96% with ground-truth actions. Controlled experiments show that random action errors barely affect success (94%), whereas temporally correlated errors and systematic shrinkage degrade it (49% and 25%). Across 33 PickCube label sets, ten-step accumulated error tracks success far better than per-step $R^2$ (Spearman $ρ= -0.86$ versus $+0.56$), though on PullCube far larger accumulated error is tolerated. We therefore propose position-anchored pseudo-labelling, which fuses image-based gripper positions with IDM predictions by Kalman smoothing, raising PickCube success to 76% and keeping its advantage with 50 and 25 labelled demonstrations. All 23 predictions written beforehand are reported; temporal error structure matters in pseudo-label evaluation.
+
+在标签高效的模仿学习中，在少量带动作标签的示范上训练的反向动力学模型（IDM）为不带动作的示范生成伪动作标签。此类标签通常根据每步准确性来判断，这可能会产生误导。在包含100个带标签示范和900个无动作示范的模拟ManiSkill PickCube中，IDM标签的每步$R^2$达到0.86-0.89，但使用这些标签训练的ACT策略在24%的 эпизод中取得成功，而使用真实动作的成功率为96%。对照实验表明，随机动作误差几乎不影响成功率（94%），而时间相关误差和系统性收缩会降低成功率（49%和25%）。在33个PickCube标签集中，十步累积误差对成功的跟踪远优于每步$R^2$（Spearman $ρ= -0.86$对比$+0.56$），尽管在PullCube上可以容忍更大的累积误差。因此，我们提出了位置锚定伪标签，该方法通过卡尔曼平滑将基于图像的夹持器位置与IDM预测相结合，将PickCube的成功率提高到76%，并在50个和25个带标签的演示中保持其优势。报告了事先写下的所有23个预测；时间误差结构在伪标签评估中很重要。
+
+</details>
+
+---
+
+## 17. From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model / 从可编辑任务规则到机器人视频：时空代码世界模型
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10326v1](http://arxiv.org/abs/2612.10326v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10326v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robots must satisfy coupled spatial and temporal requirements as they navigate indoor spaces and manipulate objects. Code world models render simulated robot actions into realistic videos for policy learning and evaluation, yet a physically valid trajectory can still produce a misleading demonstration if rendering alters the event that called for an action. We introduce the Spatiotemporal Code World Model (ST-CWM), which uses one bounded task specification to select robot controls, condition video generation, and audit the finished video. ST-CWM binds predicates to scene entities, checks temporal clauses during control search, records event clocks during execution, and clamps unoccluded space-time latent cells inside a frozen video generator. On two navigation layouts, parsing instructions into bounded specifications and solving satisfied all five signal histories on 23/24 tasks versus 13/24 for direct selection (11/12 versus 1/12 on late windows). Across 24 kitchen pot poses sharing identical endpoints, fitted planning solved 21/24 single-visit and 23/24 double-visit tasks (44 total), while only 5/24 double-visit tasks succeeded on held-out replay due to re-grasp drift. Rendering the 44 solved plans into 88 paired 664-frame videos showed zero net gain from activity-timed text over heat-state text on persistent stove glow (27/44 each). Clamping visible surface latents raised joint signal-and-response fidelity from 10/24 to 19/24 and on-time coil cooling from 19/24 with matched event text alone to 24/24. Across twelve paired seeds, shifting the requested cooling time by one second delayed visible cooling by 22 to 26 frames against a 24-frame target, with a mean absolute error of 1.33 frames.
+
+机器人必须满足耦合的空间和时间要求，才能在室内空间中导航并操纵物体。代码世界模型将模拟的机器人动作渲染成逼真的视频，用于策略学习和评估，但如果渲染改变了需要采取行动的事件，那么即使轨迹在物理上是有效的，也可能产生误导性的演示。我们推出了时空代码世界模型（ST-CWM），该模型使用一个有界任务规范来选择机器人控制、条件视频生成并审核生成的视频。ST-CWM 将谓词与场景实体绑定，在控制搜索过程中检查时间从句，在执行过程中记录事件时钟，并将未遮挡的时空潜在单元格锁定在冻结的视频生成器中。在两个导航布局上，将指令解析为有界规范并求解，在23/24个任务上满足了所有五个信号历史记录，而直接选择则为13/24（在后期窗口上为11/12，而直接选择为1/12）。在 24 个具有相同端点的厨房锅具姿态中，拟合规划解决了 21/24 的单次访问任务和 23/24 的两次访问任务（共 44 个），而在留出重播中，由于重新抓取漂移，仅有 5/24 的两次访问任务成功。将 44 个已解决的计划渲染为 88 个成对的 664 帧视频，结果表明，在炉灶持续发光的情况下，与加热状态文本相比，活动计时文本的净增益为零（各为 27/44）。钳制可见表面潜在变量将联合信号-响应保真度从 10/24 提高到 19/24，将及时线圈冷却从 19/24 提高到……
+
+</details>
+
+---
+
+## 18. Adaptive Residual Transport for Counterfactual World Models / 用于反事实世界模型的自适应残差传输
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09871v1](http://arxiv.org/abs/2612.09871v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09871v1)
+
+**Categories**: cs.LG, cs.AI, cs.RO, stat.ML
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Counterfactual World Models (CWMs) extend world models from predicting outcomes under chosen actions to inferring what would have happened under an alternative action in the same observed event, holding the underlying disturbance realization fixed. When actions change the magnitude or orientation of that disturbance's effect, accurate counterfactual prediction requires adapting the observed factual residual to the alternative action. We introduce Adaptive Residual Transport (ART), which separates covariance scale and shape to select constant, gain, rotation, or combined disturbance geometry from factual data, then calibrates the residual correction. ART transports the physical disturbance while accounting separately for shared prediction error and readout noise, aligning the correction with action-dependent dynamics and weighting the observed residual by its reliability. Under explicit shared-error assumptions, we derive the population-optimal linear residual correction, which motivates ART. In the mechanism study, using a supervised two-dimensional endpoint readout, thirty independently generated datasets span four disturbance mechanisms. Relative to matched after-readout CWM correction, ART reduces pooled physical normalized mean squared error by 56.9% under anisotropic rotation and 34.2% under positive gain, with improvements in all ten rotation fits and all five gain fits. An appearance study with forty fits in ten paired seed blocks confirms reductions of 60.0% for rotation and 50.8% for combined gain/rotation with persistent appearance. Descriptive planning success increases by 13.5 and 12.1 percentage points in these two settings. Exploratory component ablations support the roles of learned geometry and residual calibration in the observed gains.
+
+反事实世界模型（CWM）将世界模型从预测所选行动下的结果扩展到推断在同一观察事件中采取替代行动会发生什么，同时保持潜在扰动的实现不变。当行动改变该扰动影响的幅度或方向时，要进行准确的反事实预测，就需要将观察到的事实残差调整为适应替代行动。我们引入了自适应残差迁移（ART），该方法将协方差的尺度和形状分离，以便从事实数据中选择常数、增益、旋转或组合扰动几何形状，然后校准残差校正。ART在传递物理扰动的同时，将共同预测误差和读出噪声分开处理，使校正与依赖于行动的动态保持一致，并根据可靠性对观测到的残差进行加权。在显式共享误差假设下，我们推导出了总体最优的线性残差校正，这正是ART的理论基础。在机制研究中，使用监督式二维端点读出，三十个独立生成的数据集涵盖了四种扰动机制。与匹配的读出后CWM校正相比，在各向异性旋转下，ART将汇总的物理归一化均方误差降低了56.9%；在正增益下，该误差降低了34.2%；所有十个旋转拟合和所有五个增益拟合均有改善。一项外观研究在十个成对种子块中进行了四十次拟合，证实了在各向异性旋转下
+
+</details>
+
+---
+
+## 19. Decoupling Spatial Memory in Navigation World Models / 在导航世界模型中解耦空间记忆
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09794v1](http://arxiv.org/abs/2612.09794v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09794v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Navigation world models predict future observations from the current observation and action, enabling agents to anticipate visual consequences before acting. Although they often perform well in familiar environments, they generalize poorly to unseen scenes. We trace this failure to spatial memory shortcut learning: instead of acquiring transferable predictive knowledge about action-conditioned dynamics, a model may localize the current observation and retrieve future views from scene-specific spatial-memory knowledge memorized during training. We substantiate this shortcut through a theoretical decomposition of next-observation prediction and pose-probe experiments showing that absolute pose is recoverable from frozen intermediate features. To mitigate this shortcut, we propose Decoupling Spatial Memory in Navigation World Models (DS-NWM), which adopts a pose probe and adversarial learning to suppress scene-specific spatial-memory knowledge in the shared predictive backbone, decoupling it from transferable predictive knowledge. Experiments show that DS-NWM improves unseen-scene prediction across multiple horizons, mitigates shortcut learning in intermediate representations, and provides a better pretrained model for finetuning on new environments. As an extension, we also study seen-scene prediction with scene-specific memory blocks, showing that scene-specific spatial-memory knowledge can be useful when kept separate from the shared backbone.
+
+导航世界模型根据当前观察和行动预测未来的观察，使智能体能够在行动之前预测视觉后果。虽然它们在熟悉的环境中通常表现良好，但在未见过的场景中泛化能力较差。我们将这种失败归因于空间记忆捷径学习：模型可能不会获得有关动作条件动态的可迁移预测知识，而是会定位当前观察，并从训练过程中记忆的场景特异性空间记忆知识中检索未来视图。我们通过对下一观测预测的理论分解以及姿态探测实验来证实这种捷径，这些实验表明，绝对姿态可以从冻结的中间特征中恢复。为了减轻这种捷径，我们提出了导航世界模型中的空间记忆解耦（DS-NWM），该方法采用姿态探查和对抗性学习来抑制共享预测主干中的场景特异性空间记忆知识，将其与可迁移的预测知识解耦。实验表明，DS-NWM 提高了跨多个视域的未见场景预测能力，减轻了中间表示中的捷径学习，并提供了更好的预训练模型，用于在新环境中进行微调。作为一种扩展，我们还研究了使用场景特定记忆块的已见场景预测，表明当场景特定的空间记忆知识与共享主干分离时，它可以发挥作用。
+
+</details>
+
+---
+
+## 20. Zero-Shot Control from Latent World Models via Compiled Transition Memory / 通过编译的转移记忆实现基于潜在世界模型的零样本控制
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09657v1](http://arxiv.org/abs/2612.09657v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09657v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV
+
+**Code**: https://github.com/fndrkanlayte/jepa_cts.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Control with JEPA-style world models typically relies on test-time planning that rolls out a frozen predictor for each task, compounding prediction error and leaving supported reachability unknown. We propose JEPA-CTS, a compile-then-solve control interface in which latent geometry defines state equivalences and recorded transitions alone define connectivity. JEPA-CTS merges observations within a calibrated latent radius into abstract states and admits only recorded action-labeled transitions as edges, producing a support-restricted empirical Markov decision process. Its attainable occupancy set is compiled once and reused across tasks. Each new task is expressed as a node-level reward and solved by value iteration without additional training. The same connectivity supports reachability checks before execution, while the frozen predictor is used only for single-step grounding rather than rollout. Experiments across four frozen JEPA backbones and four pixel-control domains show higher success rates than matched CEM planning in all 16 backbone-domain settings, while supporting diverse goal specifications and task objectives. In a latent-distance trap, JEPA-CTS improves success from 2.5% to 45.7% and reduces the lure rate from 62.3% to 16.7%. Code is available at https://github.com/fndrkanlayte/jepa_cts.
+
+使用JEPA式世界模型的控制通常依赖于测试时规划，该规划为每个任务推出一个冻结的预测器，从而加剧预测误差，并使支持的可达性未知。我们提出了JEPA-CTS，这是一个“先编译后求解”的控制接口，其中潜在几何结构定义了状态等价性，而仅由记录的转移定义了连通性。JEPA-CTS将校准的潜在半径内的观测结果合并为抽象状态，并且仅将记录的带动作标签的转移视为边，从而产生一个支持受限的经验性马尔可夫决策过程。其可达占有集仅编译一次，即可在不同任务中重复使用。每个新任务都表示为节点级奖励，并通过值迭代来求解，无需额外训练。相同的连通性支持在执行前进行可达性检查，而冻结的预测器仅用于单步接地，而非用于展开。在四个冻结的JEPA主干和四个像素控制域上进行的实验表明，在所有16个主干-域设置中，其成功率均高于匹配的CEM规划，同时支持多样化的目标规范和任务目标。在潜在距离陷阱中，JEPA-CTS 将成功率从 2.5% 提高到 45.7%，并将诱导率从 62.3% 降低到 16.7%。代码可在https://github.com/fndrkanlayte/jepa_cts上查阅。
+
+</details>
+
+---
+
+## 21. DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation / DEWM：在基于事件的世界模型中将物理动力学与传感器阈值解耦，用于机器人操作
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09639v1](http://arxiv.org/abs/2612.09639v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09639v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Event cameras capture fast robot contact at microsecond speed without the motion blur of frame cameras. Yet event counts depend just as much on camera sensitivity as on object speed: changing room light, surface glare, or the camera contrast threshold C turns the exact same robot push into either a faint outline or a dense cloud of events. Existing event world models break in two opposite ways. Models that predict raw event counts from one hidden state mistake camera changes for faster or slower motion, drifting on unseen thresholds and misjudging actions, while models that drop reconstruction altogether collapse toward constant predictions. We introduce EventManip, a manipulation dataset pairing five thresholds on the same robot motions at 100 and 1600 Hz alongside same-history action forks, and the Disentangled Event World Model (DEWM). DEWM scales counts using only pixels that actually fire, trains on paired thresholds by swapping camera factors during count decoding so the motion state stops carrying camera settings, and predicts future steps without the camera factor by splitting travel distance from direction. Across synthetic manipulation benchmarks, real Prophesee Gen3 (EVIMO2) recordings, and closed-loop ManiSkill3 pushing, DEWM cuts unseen-threshold drift by 2.3-3.4x (to 0.29 cm on held-out 100 Hz tests), lowers action-branch trajectory error to 8.15 cm with 0.22 cm threshold shift, cuts event-thinning and noise drift on real EVIMO2 streams to 1.31-1.67 cm (0.3% latent shift), and reduces closed-loop MPC cross-threshold drift by 23%-27% against baselines (92.2% success). Our project page can be found here: https://fateaxs.github.io/DEWM/.
+
+事件相机以微秒级的速度捕捉快速的机器人接触，而不会像帧相机那样出现运动模糊。然而，事件计数既取决于相机的灵敏度，也取决于物体的速度：房间光线的变化、表面的眩光或相机的对比度阈值C，都会使完全相同的机器人推力变成模糊的轮廓或密集的事件云。现有的事件世界模型以两种截然相反的方式出现偏差。从一个隐藏状态预测原始事件计数的模型会将摄像机变化误认为更快的或更慢的运动，在看不见的阈值上漂移并误判动作，而完全放弃重建的模型则会坍缩为恒定预测。我们推出了EventManip，这是一个操纵数据集，将100 Hz和1600 Hz下相同机器人运动的五个阈值与相同历史动作分支配对，并推出了解耦事件世界模型（DEWM）。DEWM仅使用实际触发的像素来对计数进行缩放，通过在计数解码过程中交换相机因素在成对阈值上进行训练，从而使运动状态不再受相机设置的影响，并通过将移动距离与方向分离，在不考虑相机因素的情况下预测未来步数。在合成操纵基准、真实Prophesee Gen3 (EVIMO2) 记录和闭环ManiSkill3 推送中，DEWM 将未见阈值漂移降低了2.3-3.4倍（在100 Hz的留出测试中降至0.29 cm），将动作分支轨迹误差降低至8.15 cm，阈值偏移为0.22 cm，将真实EVIMO2流上的事件稀疏和噪声漂移降低至1.31-1.67 cm（0.3%
+
+</details>
+
+---
+
+## 22. Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot / 基于物理的重定向和真实机器人上的分钟级运动跟踪
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09601v1](http://arxiv.org/abs/2612.09601v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09601v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We show that a whole-body motion tracking policy trained in 15 minutes on one GPU can run on a real humanoid robot when two things match the hardware: the reference motions and the training robot. The reference motions come from physics-aware retargeting performed on a model of the target robot, with its joint friction and self-collisions; the tracking policy is trained with InstantTrack, a minute-scale world-model trainer, on a training robot with the same physical effects and domain randomization. We verify the approach on a Unitree G1. Retargeting on the robot model removes nearly all self-penetrating reference frames (26.9% to 0.5%); the policy trained on these motions reaches zero failed clips on all 48 LAFAN1 clips after 9 minutes, survives 178 of 180 sim-to-sim runs on an independent robot model under perturbations (165 of 180 with idealized-robot retargeting and the same training recipe), and keeps 100% survival under 20 ms of latency where the baseline drops to 82%. The exported policy runs on the robot's onboard computer in 3.9 ms per step and performed seven LAFAN1 segments on the real G1, including dances and a fight sequence with a jump. Code, logs and videos are public.
+
+我们展示了，当两项内容与硬件相匹配时，即参考动作和训练机器人，在一个GPU上训练15分钟的全身体运动跟踪策略就可以在真实人形机器人上运行。参考动作来自在目标机器人模型上进行的物理感知重定向，该模型具有关节摩擦和自碰撞；跟踪策略使用InstantTrack（一种分钟级世界模型训练器）在具有相同物理效应和域随机化的训练机器人上进行训练。我们在Unitree G1上验证了该方法。在机器人模型上进行重定向几乎消除了所有自穿透参考帧（从26.9%降至0.5%）；在这些动作上训练的策略在9分钟后，在所有48个LAFAN1片段中实现了零失败片段，在存在扰动的情况下，在独立机器人模型上进行的180次模拟到模拟运行中成功了178次（采用理想化机器人重定向和相同的训练方案时，180次中有165次成功），并且在延迟低于20毫秒的情况下保持100%的成功率，而基线在此情况下降至82%。导出的策略在机器人的车载计算机上运行，每步用时3.9毫秒，并在真实的G1上执行了七个LAFAN1片段，包括舞蹈和一段带有跳跃的格斗动作。代码、日志和视频均已公开。
+
+</details>
+
+---
+
+## 23. Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation / 学习用于多技能机器人操作的一阶符号视觉世界模型
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09464v1](http://arxiv.org/abs/2612.09464v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09464v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+First-order symbolic world models enable robots to plan over long horizons and generalize to scenes with more objects, but existing methods typically assume predefined object states or skills with explicit object arguments. We present a framework that learns first-order STRIPS world models directly from RGB-D transitions and opaque skill IDs, without ground-truth object masks, poses, or skill-to-object bindings. From interaction data, our method discovers object masks, encodes each object into discrete codes that separate what changes under a skill from what stays fixed, and uses CP-SAT to learn object predicates, lifted operators, and the conditions identifying which object each skill affects. In preliminary MuJoCo experiments with 34 prehensile and non-prehensile skills, models trained only on 3-object scenes generalize zero-shot to 66 unseen 4-6 object tasks directly from start and goal images, including non-monotonic pick-and-push rearrangements. Across three seeds, our framework finds valid plans for 99.0% (196/198) of tasks and achieves 87.4% (173/198) open-loop execution success.
+
+一阶符号世界模型使机器人能够进行长期规划，并泛化到包含更多物体的场景，但现有方法通常假设预定义的对象状态或具有显式对象参数的技能。我们提出了一种框架，该框架直接从RGB-D转换和不透明技能ID中学习一阶STRIPS世界模型，而无需地面真实对象掩码、姿态或技能与对象的绑定。从交互数据中，我们的方法可以发现对象掩码，将每个对象编码为离散代码，从而将技能作用下发生变化的部分与保持不变的部分区分开来，并使用CP-SAT学习对象谓词、提升算子以及识别每项技能影响哪个对象的条件。在涉及34种抓取和非抓取技能的初步MuJoCo实验中，仅在3个物体场景上进行训练的模型能够直接从起始图像和目标图像进行零样本泛化，应用于66个未见过的4-6个物体任务，包括非单调的抓取和推移重排。在三个种子中，我们的框架为99.0%（196/198）的任务找到了有效计划，并实现了87.4%（173/198）的开环执行成功率。
+
+</details>
+
+---
+
+## 24. SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model / SoundMimic：通过可微分声学世界模型跟踪手部动作和接触声音
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09444v1](http://arxiv.org/abs/2612.09444v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09444v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Most manipulation skills are judged by where objects end up. Some are judged by what is heard: in ASMR-style tapping, knocking and scratching the object stays in place, and the outcome is the sound of the hand on it. A robot hand that only follows the human hand's motion gets such contacts wrong, and the object does not move, so its motion gives no correction. The recorded sound carries the missing contact information: every contact makes the object vibrate, and one inexpensive microphone records it from anywhere on the hand, including the nails and the finger joints, which tactile sensors do not cover. Contact and its sound depend on millimeters and milliseconds, which an open-loop plan cannot hold once the robot differs from its model. We propose SoundMimic, one feedback policy that tracks two references of a human demonstration it has never seen: the hand motion, and the contact sound, which tells the policy what contact to make. To predict the sound of a robot contact we learn an acoustic world model from the human demonstrations: it maps a hand-independent description of the contact and a short sound signature of the object to sound. The policy is trained offline by backpropagating motion and sound errors through learned robot dynamics, contact geometry and the acoustic world model. In simulation, on held-out test demonstrations, the policy makes 83% of the demonstrated clicks and taps where open-loop replay makes 67% and a motion-only policy 55%. Added to commands that were optimized in physics for each demonstration, the same policy keeps their contacts when the robot differs from its model: 85% against 79% with hand joints off by up to 4 degrees. In a hardware experiment involving a sequence of 48 clicks across three objects, replaying the gradient-based plan without feedback produces 40 out of 48, and SoundMimic produces all 48.
+
+大多数操作技能都是根据物体最终的位置来判断的。有些操作技能是通过听到的声音来判断的：在 ASMR 风格的轻拍、敲击和刮擦中，物体保持不动，结果是手在物体上发出的声音。如果机器人手只模仿人手的动作，就会对这种接触产生误判，而且物体不会移动，因此其动作也无法提供纠正信息。录下的声音包含了缺失的接触信息：每次接触都会使物体振动，一个廉价的麦克风可以从手上的任何位置（包括指甲和指关节）录下这种振动，而这些位置是触觉传感器所无法覆盖的。接触及其声音取决于毫米和毫秒，一旦机器人与模型有所不同，开环方案就无法维持。我们提出了SoundMimic，这是一种反馈策略，它跟踪人类示范的两个参考，而这些参考是它从未见过的：手的运动和接触声音，后者告诉该策略应该进行何种接触。为了预测机器人接触的声音，我们从人类示范中学习了一个声学世界模型：它将接触的与手无关的描述和物体的简短声音特征映射到声音。该策略通过所学习的机器人动力学、接触几何和声学世界模型，对运动和声音误差进行反向传播，从而实现离线训练。在模拟中，在留出的测试示范中，该策略实现了83%的示范点击和轻拍，而开环重现实现了67%，仅运动策略实现了55%。添加到命令中，这些命令
+
+</details>
+
+---
+
+## 25. Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model / 聆听接触：利用声学世界模型将人类手部动作和声音重定向至灵巧的机器人手
+
+**Date**: 2026-12-06 | **arXiv**: [2612.09437v1](http://arxiv.org/abs/2612.09437v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09437v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Manipulation research asks robots to move objects. In skills such as the tapping, knocking and scratching of ASMR, the object stays in place and the outcome is the sound the hand makes on it. Retargeting such a skill to a robot hand by motion alone fails: a robot hand of different size moves like the human hand but touches with the wrong part, at the wrong time, or not at all, and the stationary object reveals none of it. The missing contact information is in the sound. Every contact makes the object vibrate, so one microphone captures contact information from anywhere on the hand, including the nails and the finger joints, where tactile sensors do not reach and cameras blur the contact. We propose to retarget with two references at once, the motion of the human hand and the sound it made: the robot hand moves as the human hand does and must produce the same sound, so the sound corrects the contacts that motion alone gets wrong. To predict the sound of a robot contact, we learn an acoustic world model from human demonstrations. It takes a hand-independent description of the contact and a short sound signature of the object, so it transfers to the robot hand, and to a new object after a few taps. A planner then finds arm and hand motion that follows the demonstration and whose predicted sound matches the recording, first by gradient-based planning, then by MPPI. In simulation, on 630 clicks and taps of test demonstrations, a robot that follows the hand motion alone touches the object in time for 13% of them; with the recorded sound as a second reference it does so for 91%, and its contacts sound like the demonstration. In a hardware experiment involving 48 nail clicks across three objects, following the hand motion alone produces only 2 clicks, whereas the gradient-based plan produces 40. After MPPI refinement, the robot produces all 48 clicks, 47 of them with the correct nail contact.
+
+操作研究要求机器人移动物体。在ASMR的轻拍、敲击和抓挠等技巧中，物体保持静止，结果是手在物体上发出的声音。仅通过运动将此类技能重新映射到机器人手是行不通的：不同尺寸的机器人手像人手一样运动，但触碰的是错误的部分，或者在错误的时间触碰，或者根本不触碰，而静止的物体则不会透露任何信息。缺失的接触信息包含在声音中。每次接触都会使物体振动，因此一个麦克风可以捕捉到手部任何位置的接触信息，包括指甲和指关节，而这些位置是触觉传感器无法触及的，摄像头也无法清晰捕捉到接触情况。我们建议同时使用两个参考进行重定向，即人手的运动和它发出的声音：机器人手像人手一样运动，并且必须发出同样的声音，因此声音可以纠正仅靠运动无法正确实现的接触。为了预测机器人接触的声音，我们从人类的示范中学习一个声学世界模型。它需要对接触进行与手无关的描述，以及物体的简短声音特征，这样它就可以转移到机器人手上，并在几次轻触后转移到一个新物体上。然后，规划器会找到遵循示范且预测声音与录音相匹配的臂部和手部运动，首先通过基于梯度的规划，然后通过MPPI。在模拟中，在630次点击和轻拍的测试示范中，仅模仿手的动作的机器人触摸
+
+</details>
+
+---
+
+## 26. THING: Driving Frozen Vision-Based Robot Policies by Active Touch / 事物：通过主动触觉驱动基于视觉的冻结机器人策略
+
+**Date**: 2026-12-05 | **arXiv**: [2612.09138v1](http://arxiv.org/abs/2612.09138v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09138v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A camera-conditioned robot policy can fail in vision-denied scenes, where its camera cannot observe the object it must manipulate, even if that object remains within reach and touch can sense it. We hypothesize that the visual-token space of a frozen policy can serve as an interface for a sense absent from its training. To test this, we propose THING, a method that translates active touch into that visual-token space. A tactile world model fuses contact observations into a per-object belief over latent shape and planar pose, selects contacts by expected information gain, and stops once it resolves the task-relevant objects or spends the contact budget. A touch-to-token renderer then composites encoder tokens of the nearest training shape onto the tokens of the vision-denied scene and refines them, and the policy acts on these rendered tokens in place of its encoder's output. THING trains on meshes, contact data, rendered scenes, and category names of training objects, without task demonstrations or policy updates. In preliminary simulation experiments with 21 frozen policies spanning vision-language-action models, world-action models, imitation policies, reinforcement learning policies, and latent world models with planners, hiding the objects from the camera reduces every policy to below 3% task-averaged success, and THING recovers 47% to 70% of each policy's full-vision success rate. On four retrieval scenes in which every method receives approximate object locations, THING retrieves the named object in 35 of 40 trials on training objects and 25 of 40 on held-out instances, where the strongest of 13 baselines reaches 21 and 8. Without the locations, THING reaches 34 and 27 of 40. These preliminary results are consistent with this hypothesis.
+
+在视觉受限的场景中，即使目标物体仍在触手可及的范围内，并且可以通过触觉感知到，但如果摄像机无法观察到机器人必须操纵的目标物体，那么基于摄像机的机器人策略就可能失效。我们假设，冻结策略的视觉标记空间可以作为其训练中缺失的感官的接口。为了验证这一假设，我们提出了THING，这是一种将主动触觉转换为视觉标记空间的方法。触觉世界模型将接触观测结果融合为关于潜在形状和平面姿态的每个对象信念，根据预期信息增益选择接触，并在识别出与任务相关的对象或用完接触预算后停止。然后，触觉到标记渲染器将最接近的训练形状的编码器标记合成到无视觉场景的标记上并对其进行优化，策略对这些渲染后的标记（而非其编码器的输出）采取行动。THING 在网格、接触数据、渲染场景和训练对象的类别名称上进行训练，无需任务演示或策略更新。在涉及21个冻结策略的初步模拟实验中，这些策略涵盖了视觉-语言-动作模型、世界-动作模型、模仿策略、强化学习策略以及带有规划器的潜在世界模型。将物体隐藏在摄像头视野之外，会导致每个策略的任务平均成功率降至3%以下，而THING能够使每个策略的完全视觉成功率恢复到47%至70%。在四种检索场景中，每种方法都会接收到物体的大致位置，
+
+</details>
+
+---
+
+## 27. Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics / 用于协作机器人多智能体强化学习的集成世界模型
+
+**Date**: 2026-12-05 | **arXiv**: [2612.09071v1](http://arxiv.org/abs/2612.09071v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.09071v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Cooperative humanoid transport requires robots to move a shared load while maintaining balance and support, yet each robot's motion is altered by its partners and the controller executing its commands, making coordinated policy improvement difficult. Differentiable world models can anticipate these coupled effects, but agreement between model and critic gradients for the team can conceal disagreement for an individual robot, leaving conflicting learning signals unresolved. To address this problem, we propose world-model residual guidance (WMRG), which learns corrections to existing control commands using short predictions of the team's response. The method augments an actor objective based on environment interactions with a model-minus-critic return correction, checks gradient agreement separately for each robot, and weights the correction by directional consistency and prediction uncertainty. Our analysis characterizes why team-level agreement is insufficient, derives the full gradient of the model correction, and separates state selection from uniform gradient scaling. In simulated cooperative transport under equal environment interaction budgets, the ungated variant improves mean return by approximately 11% over soft actor-critic with stochastic value gradients using the same model architecture, while using 75% fewer predicted transitions across ensemble members. At matched mean guidance weights, per-robot filtering changes the correction direction, showing that state selection shapes policy updates beyond uniform gradient scaling.
+
+协作式人形机器人运输需要机器人移动共用负载，同时保持平衡和支撑，但每个机器人的运动都会受到其伙伴以及执行其指令的控制器的影响，这使得协调策略的改进变得困难。可微化的世界模型可以预测这些耦合效应，但团队的模型梯度和评判梯度之间的一致性可能会掩盖单个机器人的不一致性，从而导致相互冲突的学习信号得不到解决。为了解决这个问题，我们提出了世界模型残差引导（WMRG），它使用对团队响应的短期预测来学习对现有控制命令的修正。该方法通过模型减去批评家的回报校正来增强基于环境交互的行动者目标，分别检查每个机器人的梯度一致性，并根据方向一致性和预测不确定性对校正进行加权。我们的分析阐明了团队层面的一致性为何不足，推导出了模型校正的完整梯度，并将状态选择与统一梯度缩放区分开来。在环境交互预算相等的模拟协同运输中，与使用相同模型架构的具有随机值梯度的软“actor-critic”相比，未加门控的变体将平均回报提高了约11%，同时在所有集成成员中使用的预测转换减少了75%。在匹配的平均引导权重下，每个机器人的滤波会改变校正方向，这表明状态
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-07 (7 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-07
