@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-08](papers/2026-12-08.md) - 3 papers
 - [2026-12-07](papers/2026-12-07.md) - 2 papers
 - [2026-12-06](papers/2026-12-06.md) - 3 papers
 - [2026-12-05](papers/2026-12-05.md) - 2 papers
@@ -140,6 +141,66 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-08 (3 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-08
+
+**Paper Count**: 3
+
+---
+
+## 1. What Remains After Retraction? Evidence Withdrawal in Medical VLMs / 撤回后还剩下什么？医疗 VLM 中的证据撤回
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11284v1](http://arxiv.org/abs/2612.11284v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11284v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal models deployed in clinical workflows accumulate context across a conversation, and some of that context is later invalidated. We study whether an explicit withdrawal of invalidated evidence returns a vision-language model to the behaviour it shows without that evidence. Using chest radiography as the test bed, we evaluate four models (Qwen2.5-VL-7B, MedGemma-4B, GPT-4.1, GPT-5.5) on 388 VinDr-CXR images under seven conversation conditions. Each model first reads an image with a referral note that contradicts the reference label, then receives an explicit withdrawal of that note. Relative to an image-only read, failure after withdrawal is higher in every model, by +8.4 to +53.1 percentage points; a neutral second turn without a note produces no such gap, and the post-withdrawal answer matches the model's own image-only answer on only 35 to 86% of answers. The residual failure takes different forms: the two open models continue to assert the withdrawn claim, GPT-4.1 predominantly answers uncertain rather than repeating it, and GPT-5.5 recovers most but not all cases. A control that withdraws a note consistent with the reference label separates persistence from over-correction and reverses the ranking of two models. A factorial follow-up removes the note text and the model's own prior answer independently. Retaining the prior answer while deleting the note keeps failure far above the image-only baseline in all three models tested; the markers alter the transcript, and for GPT-4.1 the effect size depends on their wording, so this decomposition is suggestive. In these transcripts, deleting the text of invalidated evidence was not enough to withdraw it. All results are agreement with dataset labels in a controlled stress test, not clinical validation.
+
+临床工作流程中部署的多模式模型会在对话中积累上下文，而其中一些上下文随后会失效。我们研究明确撤回无效证据是否可以使视觉语言模型恢复到在没有该证据的情况下所表现出的行为。使用胸部 X 光检查作为测试平台，我们在 7 种对话条件下对 388 张 VinDr-CXR 图像评估了四种模型（Qwen2.5-VL-7B、MedGemma-4B、GPT-4.1、GPT-5.5）。每个模型首先读取带有与参考标签相矛盾的推荐注释的图像，然后收到该注释的明确撤回。相对于仅图像读取，每种模型中退出后的失败率更高，增加 8.4 至 +53.1 个百分点；没有注释的中性第二轮不会产生这样的差距，并且退出后的答案仅在 35% 到 86% 的答案上与模型自己的仅图像答案相匹配。残余故障采取不同的形式：两个开放模型继续主张撤回的索赔，GPT-4.1 主要回答不确定而不是重复，而 GPT-5.5 恢复了大多数但不是所有情况。撤回与参考标签一致的注释的控件将持久性与过度校正分开，并反转两个模型的排名。阶乘后续操作会独立删除注释文本和模型自己的先前答案。在所有三个测试模型中，保留先前的答案并删除注释可以使失败率远远高于仅图像基线；标记会改变转录本，而对于 GPT-4.1，效果大小取决于它们的措辞，因此这种分解具有启发性。在这些笔录中，删除无效证据的文本并不足以将其撤回。所有结果都与受控压力测试中的数据集标签一致，而不是临床验证。
+
+</details>
+
+---
+
+## 2. EvECam: Joint Frame Synthesis and Exposure Fusion with Events and Video Diffusion / EvECam：联合帧合成和曝光融合与事件和视频扩散
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10375v1](http://arxiv.org/abs/2612.10375v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10375v1)
+
+**Categories**: eess.IV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present the first video diffusion model (VDM) that reconstructs high dynamic range (HDR) video jointly from sparse, alternating-exposure low dynamic range (LDR) keyframes and the event-camera measurements between them. This capture setup is attractive for applications requiring HDR video acquisition under limited frame rates or communication bandwidth. Existing event-based interpolation methods recover only LDR frames, while HDR video recovery methods either require dense frame observations or struggle to incorporate events effectively due to a lack of generative priors. We address these limitations by fine-tuning a pretrained video diffusion model conditioned on sparse LDR keyframes and intermediate events. We condition the VDM jointly on inputs from both modalities and introduce learned offsets to rotary positional embeddings to encode their modality and exposure. Training with randomized input configurations enables both interpolation and extrapolation, while joint denoising of overlapping windows supports generating long videos. We outperform existing baselines on two public HDR video datasets and demonstrate generalization without additional fine-tuning on real data captured using our custom-built hardware prototype.
+
+我们提出了第一个视频扩散模型 (VDM)，该模型根据稀疏、交替曝光的低动态范围 (LDR) 关键帧以及它们之间的事件摄像机测量值联合重建高动态范围 (HDR) 视频。这种捕获设置对于需要在有限帧速率或通信带宽下采集 HDR 视频的应用很有吸引力。现有的基于事件的插值方法仅恢复 LDR 帧，而 HDR 视频恢复方法要么需要密集的帧观察，要么由于缺乏生成先验而难以有效地合并事件。我们通过微调以稀疏 LDR 关键帧和中间事件为条件的预训练视频扩散模型来解决这些限制。我们共同根据两种模态的输入对 VDM 进行调节，并向旋转位置嵌入引入学习偏移以对其模态和曝光进行编码。使用随机输入配置进行训练可以实现插值和外推，而重叠窗口的联合去噪支持生成长视频。我们在两个公共 HDR 视频数据集上的表现优于现有基线，并且无需对使用我们定制的硬件原型捕获的实际数据进行额外的微调即可展示泛化能力。
+
+</details>
+
+---
+
+## 3. Streaming across viewing conditions - The effect of viewing distance and display luminance on video quality / 跨观看条件的流式传输 - 观看距离和显示亮度对视频质量的影响
+
+**Date**: 2026-11-15 | **arXiv**: [2611.20226v1](http://arxiv.org/abs/2611.20226v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.20226v1)
+
+**Categories**: eess.IV, cs.CV, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The visibility of streamed video distortions is affected by the user's display and viewing conditions, such as their display's luminance or the viewing distance. Distortions become less visible at lower luminance levels or farther viewing distances. However, most image and video quality metrics assume fixed optimal display and viewing conditions, making them insensitive to the viewing conditions. In this work, we demonstrate how existing metrics can be adapted to account for both factors and compare such an adaptation with the metrics that natively model viewing conditions. First, we collected a new video quality dataset, HDR-VDC, which contains streaming distortions in 4K HDR videos. The dataset consists of 12 4K and 4 FHD HDR source video content, each distorted with AV1 encoding and Lanczos upscaling from a lower resolution. The quality loss due to the distortions was measured at two viewing distances, corresponding to 60 and 120 pixels per visual degree, and two display mean luminance levels, varying by a factor of 8 in terms of luminance. Next, we developed a pre-processing framework that lets us adapt many quality metrics so that they can evaluate content across the viewing distances and luminance levels. The framework employs a display model and perceptually uniform encoding, PU21, to account for the effect of display luminance, and perspective projection scaling (PPS) to account for the effect of viewing distance. We used the framework to compare the performance of 35 state-of-the-art metrics. This allowed us to identify a selection of existing quality metrics that can be effectively adapted to account for the viewing conditions.
+
+流视频失真的可见性受到用户的显示器和观看条件的影响，例如显示器的亮度或观看距离。在较低的亮度水平或较远的观看距离下，失真变得不那么明显。然而，大多数图像和视频质量指标都假设固定的最佳显示和观看条件，这使得它们对观看条件不敏感。在这项工作中，我们演示了如何调整现有指标来考虑这两个因素，并将这种调整与本地模拟观看条件的指标进行比较。首先，我们收集了一个新的视频质量数据集 HDR-VDC，其中包含 4K HDR 视频中的流失真。该数据集由 12 个 4K 和 4 个 FHD HDR 源视频内容组成，每个内容都通过 AV1 编码和 Lanczos 从较低分辨率进行升级而失真。在两个观看距离（对应于每视觉度 60 和 120 像素）和两个显示器平均亮度水平（亮度变化 8 倍）下测量了由于失真而造成的质量损失。接下来，我们开发了一个预处理框架，使我们能够调整许多质量指标，以便他们可以跨观看距离和亮度级别评估内容。该框架采用显示模型和感知均匀编码 PU21 来考虑显示亮度的影响，并采用透视投影缩放 (PPS) 来考虑观看距离的影响。我们使用该框架来比较 35 个最先进指标的性能。这使我们能够确定一系列现有的质量指标，这些指标可以有效地适应观看条件。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-07 (2 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-07
