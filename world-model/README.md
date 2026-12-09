@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-09](papers/2026-12-09.md) - 20 papers
 - [2026-12-08](papers/2026-12-08.md) - 27 papers
 - [2026-12-07](papers/2026-12-07.md) - 7 papers
 - [2026-12-05](papers/2026-12-05.md) - 27 papers
@@ -205,6 +206,338 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-09 (20 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-09
+
+**Paper Count**: 20
+
+---
+
+## 1. OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents / OSCP：用于智能体强化学习的有序状态变化预测
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13675v1](http://arxiv.org/abs/2612.13675v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13675v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.
+
+随着基于基础模型的智能体承担起复杂的交互任务，从有限数量的环境交互中获得更多监督对于此类智能体的强化学习 (RL) 变得至关重要。辅助环境预测方法通常训练智能体来重构下一个文本观测值，因此它们的目标带有冗余反馈，并且仅涵盖长程任务的一个转换。我们提出了OSCP（有序状态变化预测），这是一种用于基础模型智能体强化学习的辅助预测方法。在每次策略更新迭代中，OSCP 会重复使用当前策略收集的 rollout，从成功的轨迹中提取与任务相关的状态变化，并按时间顺序排列这些状态变化，以形成辅助预测目标。在多个交互步骤中，交互历史和预测指令共同构成一个辅助查询，而从该步骤到任务成功终止的有序状态变化则作为其目标。共享策略模型通过自回归交叉熵损失来学习预测这些目标，该损失与强化学习目标共同优化，因此行动学习也受到多步状态演变的监督。使用 Qwen2.5-7B-Instruct，OSCP 在 ALFWorld 上的平均任务成功率为 84.6%，在 WebShop 上的平均任务成功率为 73.9%，分别比 GRPO 高出 9.5 和 5.8 个百分点，比 PaW 高出 6.5 和 3.4 个百分点。在 ScienceWorld 上，与 GRPO 相比，它所需的收集的 rollout 数减少了 40.6%，即可达到 40% 的
+
+</details>
+
+---
+
+## 2. VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models / VAGA：迈向机器人基础模型的可扩展子任务监督
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13611v1](http://arxiv.org/abs/2612.13611v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13611v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/
+
+最近的机器人基础模型使用高层策略将复杂任务分解为可执行的子任务，从而减轻低层视觉-语言-动作（VLA）策略的推理负担。然而，大多数现有的机器人数据集仅提供片段级指令，缺乏监督高层次规划和子任务条件化动作生成所需的时间对齐子任务标注。基于视觉-语言模型（VLM）的现有方法可能会忽视机器人视频中的关键事件，从而限制了子任务标注的准确性。为了解决这个问题，我们提出了基于视觉动作的子任务标注（VAGA）。我们的关键见解是，对机器人各个身体部位运动模式变化情况的视觉观察提供了任务进度的关键证据。VAGA 检测视觉信号的变化，以定位动作事件边界，然后使用边界帧中的视觉证据来指导 VLM 将动作事件聚合为子任务。在我们的VAGA-Bench（由人工标注）和下游机器人学习任务上进行的实验表明，时间标注质量得到提升，并且能够对高层次策略、VLA模型和世界模型进行有效监督。本项工作的项目页面见：https://hu-zijing.github.io/VAGA/
+
+</details>
+
+---
+
+## 3. What Memory Do World Models Need? / 世界模型需要什么样的记忆？
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13504v1](http://arxiv.org/abs/2612.13504v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13504v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.
+
+交互式视频世界模型在再次访问时必须保留场景的外观和空间布局。这需要更早的视觉信息，但保留不断增长的历史记录的成本越来越高。为了降低这一成本，学习型记忆压缩将长程上下文浓缩为紧凑的状态，但可能会丢失精细的细节和空间一致性。无训练的历史选择可保留详细的观测信息，但可能会丢弃稍后再次访问时所需的信息。这些策略具有相辅相成的优势：分别是长期总结和详细观察。然而，统一地将它们结合起来会增加计算成本，并可能在同一历史的重叠表征之间造成注意力竞争。因此，我们提出了 AptMem，这是一种自适应记忆方案，使用长程摘要、视觉细节或两者兼而有之来定制每个注意力头的历史。在 AptMem 中，摘要编解码器学习长程上下文的紧凑键值 (KV) 摘要，而样本选择器则保留具有代表性的原始 KV 条目，以提供视觉细节。在每次注意力计算中，每个头都会读取其分配的记忆形式——样本、摘要或两者兼有——从而使不同的头能够有选择地利用这些互补的历史形式。为了为每个注意力头选择记忆结构，我们提出了基于响应的头分配，并结合摘要编解码器训练。对于每个头，我们测量仅使用样例、仅使用摘要以及联合使用记忆如何改变其注意力响应。
+
+</details>
+
+---
+
+## 4. AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents / AgentBlackBox：学习反事实世界模型以调试和修复语言代理
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13437v1](http://arxiv.org/abs/2612.13437v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13437v1)
+
+**Categories**: cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.
+
+当中间错误导致执行脱轨时，语言代理通常会失败。我们推出了AgentBlackBox，它将失败的执行过程转换为经过重放验证的反事实监督。它能够诊断故障、提出可执行的修复方案，并通过从适当的重启条件进行已验证的回放来评估这些方案。这些分支训练一个反事实Agent世界模型（CAWM），以预测结果和修复后的轨迹。其主要排名得分在轨迹解码之前读取。在 2WikiMultiHopQA、DBBench 和 OSBench 上，CAWM 的阈值分组平均精度为 .73298/.57350/.55484，混合组 Top-1 准确率为 .923/.796/.873。通过一次修复尝试，CAWM 能够使用成功的候选方案恢复 84.3-92.4% 的失败。在所有保留的故障中，相应的比例分别为15.49%、12.16%和12.92%。在2WikiMultiHopQA上，在相同的预算下，CAWM比始终应用最终答案检查多恢复32个失败。
+
+</details>
+
+---
+
+## 5. A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games / 用于RoboCup足球比赛的非视觉、以自我为中心的预测性世界模型
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13376v1](http://arxiv.org/abs/2612.13376v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13376v1)
+
+**Categories**: cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.
+
+在现实世界中，机器人需要在混乱的环境中做出决策，有时速度之快，以至于它们无法承受大型或远程推理器的处理时间。在本文中，我们提出了一种小型预测世界模型，该模型基于笛卡尔坐标而非原始图像，这大大降低了其在机器人硬件上本地运行的要求。我们将该模型应用于RoboCup人形机器人足球比赛领域，通过整合比赛录像和机器人日志中的数据，并将其转换为机器人的主观参考系，生成了一个多样化的数据集。我们进行了一些初步实验，报告的平均预测误差小于1米。
+
+</details>
+
+---
+
+## 6. What Do Continual World Action Models Actually Forget? / 持续世界行动模型实际上遗漏了什么？
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13298v1](http://arxiv.org/abs/2612.13298v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13298v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World Action Models (WAMs) jointly predict robot actions and imagined futures, enabling generative replay without storing demonstrations. Yet their ability to execute earlier tasks collapses during continual learning. Does this reflect erased knowledge, or impaired access to knowledge that remains? Across three LIBERO suites, we uncover a sharp asymmetry: native-action error grows by up to 35-fold, whereas an inverse dynamics model (IDM) decoding imagined futures degrades by at most 2.1-fold. Latent probing and controlled replay trace this gap to representation drift, noisy action supervision on drifting synthetic rollouts, and weak action-imagination coupling. Imagination is not inherently superior: behavioural cloning also retains skills on a frozen encoder, showing that a stable representation-readout interface is key to retention. We therefore introduce SPARK (Stabilising Policy Access to Retained Knowledge) to stabilise both sides of this interface: SPARK-Decoder recovers actions from surviving imagined futures via a frozen IDM trunk, while SPARK-Prefix freezes the WAM backbone and learns new skills through lightweight attention prefixes. Without storing demonstrations, native actions achieve only 9.6-37.0% success after generative replay and raw IDM decoding reaches 55.2-59.4%, whereas SPARK-Decoder attains 84.6-97.4% and SPARK-Prefix reaches 85.2-95.4%. Early forgetting thus largely stems from broken readout access rather than knowledge erasure.
+
+世界动作模型（WAM）共同预测机器人的动作和想象的未来，从而能够在不存储示范的情况下实现生成式重现。然而，在持续学习过程中，它们执行先前任务的能力会崩溃。这是否反映了知识被抹除，还是反映了对仍存在的知识的访问受到损害？在三个LIBERO套件中，我们发现了一种显著的不对称性：原生动作误差最多增加35倍，而用于解码想象中未来的逆动力学模型（IDM）的性能最多下降2.1倍。通过潜在探测和受控重放，我们将这一差距归因于表征漂移、对漂移的合成展开进行噪声动作监督以及动作-想象耦合较弱。想象力并非天生就更优越：行为克隆同样可以在冻结的编码器上保留技能，这表明稳定的表征-读出接口是保留技能的关键。因此，我们引入了SPARK（Stabilising Policy Access to Retained Knowledge，稳定策略对保留知识的访问），以稳定该接口的两端：SPARK-Decoder通过冻结的IDM主干从幸存的想象未来中恢复动作，而SPARK-Prefix则冻结WAM主干，并通过轻量级注意力前缀学习新技能。在不存储演示的情况下，经过生成式重放后，原生动作的成功率仅为9.6-37.0%，而原始IDM解码的成功率达到55.2-59.4%；相比之下，SPARK-Decoder的成功率达到84.6-97.4%，SPARK-Prefix的成功率达到85.2-95.4%。因此，早期遗忘主要源于读出访问的失效，而非知识的擦除。
+
+</details>
+
+---
+
+## 7. WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis / WorldAA：用于世界模型评估和能力分析的统一框架
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13258v1](http://arxiv.org/abs/2612.13258v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13258v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet their relative strengths remain task-dependent. Foundation models rival specialized policies on selected manipulation tasks, while strong world understanding and planning do not necessarily translate into reliable physical execution. Similarly, high visual generation quality and strong single-task performance do not imply accurate physical dynamics or robust long-horizon execution. These findings highlight the importance of evaluating both world modeling capabilities and their utility for interaction and downstream task execution.
+
+世界建模正日益受到各种模型范式的青睐，包括通用世界模型、世界行动模型、视觉-语言-行动策略、视频生成模型和基础模型。然而，评估协议、模型接口和执行环境的异质性阻碍了这些范式之间的系统性比较。为了应对这一挑战，我们推出了世界人工智能分析（WorldAA），这是一个统一的评估框架，用于描述四个任务类别和八个能力维度下的世界建模能力。WorldAA 通过 WorldAAKit 实现，这是一个模块化且可扩展的工具包，可自动进行模型与基准的匹配，同时保留原生评估协议和结果可追溯性。我们对24个基准中的20个模型进行了评估，并提出了WorldAA指数，以将支持任务上的表现与覆盖面感知型总体表现区分开来。我们的结果表明，不同模型范式之间的任务能力重叠度日益增加，但它们的相对优势仍取决于具体任务。在选定的操纵任务上，基础模型可与专门策略相媲美，而强大的世界理解和规划能力并不一定能转化为可靠的物理执行。同样，高视觉生成质量和出色的单任务性能并不意味着准确的物理动力学或稳健的长期执行。这些发现凸显了评估世界建模能力及其实用性的重要性。
+
+</details>
+
+---
+
+## 8. GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling / GraphGit：一种具备场景图记忆和可检验世界建模功能的机器人操作系统
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13192v1](http://arxiv.org/abs/2612.13192v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13192v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead of training a separate verifier. In simulation on the memory tasks of the RoboMME benchmark and on a real Piper X arm, GraphGit clearly outperforms a memoryless pi_0.5 policy in counting, object permanence, and telling the robot's own actions from a person's, and the full history of changes proves far more useful than a snapshot of the current graph. These results suggest that recording what has changed, rather than only what currently is, gives robots a memory that is both useful for planning and directly checkable.
+
+许多操作任务依赖于机器人已无法再看到的事物，例如不透明箱子内已有多少个积木、刚才哪个立方体被高亮显示，或者某个物体是被机器人还是被人类移动的。视觉-语言-动作策略作用于当前视野中的内容，一旦视野不再能反映全部情况，这些策略就会失效。现有的记忆以文本、关键帧或预测图像的形式保存，这使得很难判断下一步是否真正完成。我们推出了GraphGit，这是一种将场景记忆为版本化场景图的操纵系统，其中每个变化都与造成该变化的智能体一起被记录为类型化提交。世界模型读取这一历史记录，并预测任务所需的下一个变化。该预测被转化为视觉-语言-动作执行器的具身子目标，并且由于它以与图自身记录相同的形式写入，因此系统通过将其与后来的观察结果进行比较来确认其完成，而不是训练一个单独的验证器。在对RoboMME基准的记忆任务进行的模拟中，以及在真实的Piper X机械臂上，GraphGit在计数、物体恒存以及区分机器人自身的动作与人的动作方面明显优于无记忆的pi_0.5策略，并且完整的变化历史被证明比当前图的快照更有用。这些结果表明，记录发生了哪些变化，而不仅仅是当前的情况，可以为机器人提供一种记忆，这种记忆既有助于规划，
+
+</details>
+
+---
+
+## 9. ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models / ActRefiner：用于在世界模型中实现精确动作跟随的空间锚定动作条件化
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13170v1](http://arxiv.org/abs/2612.13170v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13170v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models learn real-world causal dynamics from action-conditioned videos. Applications in robotic data generation, motion planning, and policy evaluation require faithful action-conditioned visual predictions. However, existing methods largely prioritize visual quality over modeling the causal consequences of input actions. As a result, these models may generate visually plausible futures that do not faithfully follow the given actions. To address this limitation, we propose ActRefiner, an efficient plug-and-play module that enables predicted futures to follow the given actions more faithfully. ActRefiner spatially reweights the model's existing action-conditioning signals, concentrating them in action-relevant regions. Implemented as a Transformer with at most 200M parameters, ActRefiner requires only a single training run and can then be deployed across diverse world models. Meanwhile, we introduce ActBench, the first trajectory-based benchmark for precise action following in action-conditioned world models. By comparing generated and simulator keypoint trajectories, ActBench directly evaluates action-following fidelity and sensitivity to action perturbations without relying on black-box VLM judges. Across 9 world models, ActBench reveals that existing models struggle to faithfully respond to subtle action changes, with average errors of 69.8% in direction and 108.8% in magnitude. Across 9 world models, the same ActRefiner improves the aggregate action-following score by 21.0% while preserving video quality in every setting. This improved action fidelity further translates into downstream utility, increasing the F1 score of VLA outcome prediction by 9.8% over the corresponding unrefined world models. Notably, ActRefiner also mitigates optimistic bias in world-model-based policy evaluation, reducing false-success predictions by 28.7% on average.
+
+世界模型从受动作条件约束的视频中学习现实世界的因果动态。在机器人数据生成、运动规划和策略评估等应用中，需要进行忠实于行动条件的视觉预测。然而，现有方法大多将视觉质量置于对输入动作的因果后果建模之上。因此，这些模型可能会生成视觉上看似合理的未来，但这些未来并不忠实地遵循给定的动作。为了解决这一局限性，我们提出了ActRefiner，这是一个高效的即插即用模块，使预测的未来能够更忠实地遵循给定的动作。ActRefiner对模型现有的动作条件信号进行空间重加权，将其集中在与动作相关的区域。ActRefiner以参数不超过2亿的Transformer形式实现，只需一次训练即可部署到各种世界模型中。与此同时，我们推出了 ActBench，这是首个用于在动作条件世界模型中精确遵循动作的基于轨迹的基准。通过比较生成的关键点轨迹和模拟器的关键点轨迹，ActBench 直接评估了动作跟随的保真度和对动作扰动的敏感性，而无需依赖黑盒 VLM 判断。在 9 个世界模型中，ActBench 显示，现有模型难以忠实地响应细微的动作变化，方向上的平均误差为 69.8%，幅度上的平均误差为 108.8%。在 9 个世界模型中，同一个 ActRefiner 提高了动作遵循的总体得分
+
+</details>
+
+---
+
+## 10. RayMem: Ray-Indexed Memory for Consistent Video World Models / RayMem：用于一致视频世界模型的射线索引内存
+
+**Date**: 2026-12-08 | **arXiv**: [2612.13043v1](http://arxiv.org/abs/2612.13043v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.13043v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video world models rely on memory to keep the scenes they generate consistent. Addressable memories, which store past content under an address, are particularly effective for this purpose, but what they store grows with the length of the video. Controlling this growth requires merging the addresses that hold the same content. 2D memories take the camera pose of a whole frame as the address and merge at frame granularity; views from different poses differ in content, so a merge introduces error. 3D memories address each patch by a 3D point and merge at patch granularity, but the point is derived from depth estimated on generated frames, and the estimation error is written into the memory. In this work, we present RayMem, a depth-free memory whose unit is the ray--patch record: a latent patch addressed by the ray along which it was observed. The ray addresses each patch individually, yet follows exactly from the commanded camera pose, so neither writing nor reading estimates depth. At write time, a new observation merges into a stored record when their rays nearly coincide and their latents agree, so repeated content adds no storage. At read time, RayMem retrieves the records whose rays enter the view of the target camera. We compare RayMem with representative 2D and 3D memories on Wan2.1-1.3B. On revisit trajectories of equal generation length, RayMem achieves the highest revisit consistency, improving revisit PSNR by 1.1 dB over 2D memories and by 2.6 dB over 3D memories.
+
+视频世界模型依赖于记忆来保持其生成的场景一致。可寻址的记忆将过去的内容存储在某个地址下，对于这一目的特别有效，但它们所存储的内容会随着视频的长度而增加。要控制这种增长，就需要合并存储相同内容的地址。2D 记忆将整个帧的摄像机姿态作为地址，并在帧粒度上进行合并；不同姿态的视图在内容上存在差异，因此合并会引入误差。3D 记忆通过一个 3D 点来寻址每个补片，并在补片粒度上进行合并，但该点是从生成帧上估计的深度中得出的，并且估计误差被写入记忆中。在本文中，我们介绍了RayMem，这是一种无深度内存，其单元是射线-补片记录：由观察到的射线寻址的潜在补片。光线单独寻址每个补片，但完全遵循指令的摄像机姿态，因此写入和读取均不估计深度。在写入时，当新观测的射线几乎重合且其潜在表示一致时，新观测将合并到已存储的记录中，因此重复内容不会增加存储。在读取时，RayMem检索射线进入目标摄像头视野的记录。我们在Wan2.1-1.3B上将RayMem与具有代表性的2D和3D记忆进行了比较。在生成长度相等的重访轨迹上，RayMem实现了最高的重访一致性，与2D记忆相比，重访PSNR提高了1.1 dB，与3D记忆相比，重访PSNR提高了2.6 dB。
+
+</details>
+
+---
+
+## 11. RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model / RoboAct-WorldVLA：利用潜在行动-理解世界模型强化行动生成
+
+**Date**: 2026-12-08 | **arXiv**: [2612.12818v1](http://arxiv.org/abs/2612.12818v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12818v1)
+
+**Categories**: cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Vision-Language-Action (VLA) models have shown strong potential in robotic manipulation, but imitation-based training primarily encourages them to reproduce demonstrated actions. Such supervision does not explicitly require a model to capture the underlying action dynamics and interaction semantics. A policy may therefore lack intrinsic physical action understanding, generating motions that resemble demonstrations without assessing whether their consequences advance the task. In this regard, we propose RoboAct-WorldVLA, a framework that reinforces action generation with a latent action-understanding world model. Given candidate actions from a flow-based generator or a pretrained VLA policy, the world model predicts their future action representations in a pretrained disentangled latent space. A language-aligned action-value evaluator uses prior action representations to assess whether the predicted future changes align with the task goal, suppressing uncertain or task-inconsistent actions. The prior action representations are generated by an existing action representation encoder, RoboAct-CLIP, which disentangles action dynamics from subject/object features to encourage more generalizable action representations. RoboAct-WorldVLA is trained offline using demonstrations, failed trajectories, and counterfactual candidates, then further refined online in simulation with environment rewards that improve the action generator and calibrate the evaluator. Experiments on RLBench, ManiSkill3, and real-world manipulation show consistent improvements, with average success-rate gains of 3.6-9.0 percentage points for the evaluated VLA backbones. Ablation studies and future-feature prediction diagnostics further support the utility of the action-understanding representations and the resulting prediction-and-evaluation framework.
+
+视觉-语言-动作（VLA）模型在机器人操纵方面表现出强大的潜力，但基于模仿的训练主要促使它们重现演示的动作。这种监督并不明确要求模型捕捉潜在的动作动态和交互语义。因此，策略可能缺乏对物理动作的内在理解，生成的动作与示范动作相似，但不会评估其结果是否能推进任务。在这方面，我们提出了RoboAct-WorldVLA，这是一个通过潜在的动作理解世界模型来强化动作生成的框架。给定来自基于流的生成器或预训练VLA策略的候选动作，世界模型在一个预训练的解耦潜在空间中预测其未来动作表示。语言对齐的动作-价值评估器使用先前的动作表示来评估预测的未来变化是否与任务目标一致，从而抑制不确定或与任务不一致的动作。先验动作表示由现有的动作表示编码器 RoboAct-CLIP 生成，该编码器将动作动态与主体/对象特征解耦，以促成更具可推广性的动作表示。RoboAct-WorldVLA 使用示范、失败轨迹和反事实候选动作进行离线训练，然后在模拟中通过环境奖励进行在线进一步优化，以改进动作生成器并校准评估器。在 RLBench 上的实验表明，
+
+</details>
+
+---
+
+## 12. Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization / 通过学习的抽象化和具体化整合符号模型和世界模型规划
+
+**Date**: 2026-12-08 | **arXiv**: [2612.12812v1](http://arxiv.org/abs/2612.12812v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12812v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We propose a planning framework for multi-stage robotic manipulation using latent world models. We consider tasks in which some operations must be performed before others can succeed. Solving such tasks requires both task planning (i.e., which operations to perform and in what order) and continuous action planning (i.e., how to execute each operation). Existing world model planners either plan directly toward the goal observation or decompose tasks into shorter-horizon or object-centric subproblems. In both cases, the planner does not explicitly consider what each operation requires and achieves. Symbolic planning represents these as the preconditions and effects of operations and orders operations accordingly. However, symbolic planning alone cannot determine continuous actions and requires symbolic states that are not directly available from observations. Our framework SLING connects symbolic planning with a frozen latent world model through two learned mappings. Abstraction maps latent representations of observations to symbolic states for task planning. Concretization maps each planned operation to a latent subgoal for continuous action planning. During execution, SLING updates the symbolic state from observations to monitor each operation and replan when necessary. On OGBench Scene and Cube-Triple, compared with using the frozen latent world model alone, SLING raises the success rates from 3.7% to 57.8% and from 3.3% to 65.2%, respectively. SLING also outperforms other world model planners by more than 20 percentage points in overall success rate on both benchmarks.
+
+我们提出了一种使用潜在世界模型的多阶段机器人操作规划框架。我们考虑的是，必须先执行某些操作，其他操作才能成功的任务。解决此类任务既需要任务规划（即执行哪些操作以及按何种顺序执行），也需要连续动作规划（即如何执行每个操作）。现有的世界模型规划器要么直接针对目标观测进行规划，要么将任务分解为短期或以对象为中心的子问题。在这两种情况下，规划器都不会明确考虑每个操作需要什么以及能实现什么。符号规划将这些表示为操作的先决条件和效果，并相应地对操作进行排序。然而，仅靠符号规划无法确定连续动作，并且需要无法直接从观测中获得的符号状态。我们的框架SLING通过两个经过学习的映射，将符号规划与冻结的潜在世界模型联系起来。抽象将观测的潜在表示映射到符号状态，用于任务规划。具体化将每个计划的操作映射到用于连续动作规划的潜在子目标。在执行过程中，SLING 根据观测结果更新符号状态，以监测每个操作，并在必要时重新规划。在 OGBench Scene 和 Cube-Triple 上，与仅使用冻结的潜在世界模型相比，SLING 将成功率分别从 3.7% 提高到 57.8% 和从 3.3% 提高到 65.2%。SLING的表现也优于其他
+
+</details>
+
+---
+
+## 13. IGAS: Imagination-Guided Automated Attack Search for World Models / IGAS：针对世界模型的想象力引导型自动化攻击搜索
+
+**Date**: 2026-12-08 | **arXiv**: [2612.12801v1](http://arxiv.org/abs/2612.12801v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12801v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-model agents have achieved strong performance across a broad range of control tasks, yet their adversarial robustness remains underexplored. Compared with conventional policy models, their more complex architectures expose a broader attack surface, offering more candidate targets while making effective targets harder to identify. Moreover, attack configurations selected solely through evaluations in the actual environment can miss stronger alternatives, leaving room to improve attack strength. To address these challenges, we introduce Imagination-Guided Automated Attack Search (IGAS). Its World-Model Attack Configuration Library (WACL) systematically enumerates attackable targets across the world-model pipeline and organizes them with standard attacks and parameter domains into a comprehensive configuration library. Quota-Balanced Adaptive Search (QBAS) combines Imagination-Guided Candidate Screening (IGCS) with real-environment evaluation to identify more efficient and stronger attack configurations under a finite evaluation budget. We evaluate IGAS by attacking four world-model agents on tasks from the DeepMind Control Suite (DMC) and MetaWorld. IGAS improves mean Utility over the automated attack-search baseline by 24.2% on DMC and 26.4% on MetaWorld. It also improves aggregate DMC reward drop and all reported MetaWorld attack-effect measures. Objective-selection and search-efficiency results show how architecture-aware targets and imagination support finite-budget robustness evaluation.
+
+世界模型智能体在各种控制任务中都取得了出色的表现，但其对抗鲁棒性仍未得到充分探索。与传统的策略模型相比，世界模型智能体的架构更为复杂，因此暴露的攻击面更广，提供了更多的候选目标，但同时也使有效目标更难识别。此外，仅通过在实际环境中进行评估来选择攻击配置，可能会错过更强大的替代方案，从而留下提升攻击强度的空间。为了应对这些挑战，我们引入了想象力引导的自动化攻击搜索（IGAS）。其世界模型攻击配置库（WACL）系统地枚举了世界模型管道中可攻击的目标，并将这些目标与标准攻击和参数域一起整理成一个全面的配置库。配额平衡自适应搜索（QBAS）将想象力引导的候选方案筛选（IGCS）与真实环境评估相结合，以便在有限的评估预算下识别出更高效、更强大的攻击配置。我们通过对 DeepMind Control Suite (DMC) 和 MetaWorld 中的任务实施攻击，对四个世界模型智能体进行评估，从而评估 IGAS。与自动化攻击搜索基线相比，IGAS 在 DMC 上的平均效用提高了 24.2%，在 MetaWorld 上提高了 26.4%。它还改善了DMC的总体奖励下降情况以及所有报告的MetaWorld攻击效果指标。目标选择和搜索效率的结果表明，架构感知目标和想象力如何支持有限预算下的
+
+</details>
+
+---
+
+## 14. Nonlinear Model Order Reduction for Soft Robots: A Kernel-based Approach / 软体机器人非线性模型降阶：一种基于核的方法
+
+**Date**: 2026-12-08 | **arXiv**: [2612.12780v1](http://arxiv.org/abs/2612.12780v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12780v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The finite element method can accurately simulate soft robot deformation, but its computational cost limits real-time applications. Model order reduction (MOR) lowers this cost by projecting the dynamics onto a low-dimensional space, usually via a linear basis from proper orthogonal decomposition (POD). This basis cannot adapt as the robot deforms, which costs accuracy under large nonlinear deformation. We propose a nonlinear MOR framework that learns a compact representation of deformation from simulation snapshots using kernel principal component analysis. The learned map provides a reduced basis that adapts to the robot's state while retaining the mechanical equations, actuation constraints, and sparse force evaluation. We investigate kernel formulations and computational approximations to balance accuracy and runtime. Evaluation across diverse simulated soft robots explores accuracy, computational efficiency, and data requirements, with applications to forward simulation and inverse control. Comparisons with linear and nonlinear reduced models show the potential of kernel-based representations to improve accuracy while remaining effective with limited training data. These results support learned deformation maps as a practical foundation for efficient simulation and model-based control of soft robots undergoing nonlinear deformation.
+
+有限元法可以准确模拟软体机器人的变形，但其计算成本限制了实时应用。模型降阶（MOR）通过将动力学投影到低维空间来降低这种成本，通常是通过来自适当正交分解（POD）的线性基来实现。这种基函数无法随着机器人的变形而自适应，因此在大范围非线性变形的情况下会牺牲精度。我们提出了一种非线性MOR框架，该框架使用核主成分分析从模拟快照中学习变形的紧凑表示。所学习的映射提供了一个降阶基，该基能够适应机器人的状态，同时保留力学方程、驱动约束和稀疏力评估。我们研究了核函数形式和计算近似，以在精度和运行时间之间取得平衡。通过对多种模拟软体机器人的评估，探讨了准确性、计算效率和数据要求，并将其应用于前向模拟和逆向控制。与线性和非线性降维模型的比较表明，基于核的表示方法有可能提高精度，同时在训练数据有限的情况下仍能保持有效性。这些结果表明，所学习的变形映射可作为高效模拟和基于模型的控制的实用基础，适用于发生非线性变形的软体机器人。
+
+</details>
+
+---
+
+## 15. MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model / MimicPhys：用于人形机器人的执行感知视频动作捕捉，采用可微分世界模型
+
+**Date**: 2026-12-08 | **arXiv**: [2612.12622v1](http://arxiv.org/abs/2612.12622v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12622v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Monocular motion capture recovers 3D human movement from video, providing whole-body demonstrations that humanoid robots can imitate. The robot's controller tracks a reference motion, a sequence of target poses inferred from the video. Even when the targets match the person in the video, the robot can miss a gesture or fall. Each action changes the state from which the controller tracks the next pose, so a later error can originate in an earlier target. MimicPhys uses a differentiable world model to predict the motion produced by a fixed controller. We compare predicted poses with synchronized motion capture and propagate pose and balance losses through the controller and world model to the video generator's output layer. The same losses train RefHead, a plug-and-play adapter for each external generator's exported G1 motion. In MuJoCo Warp tests on 451 held-out dance clips from AIST++, MimicPhys achieves 8.438,cm pelvis-local link error, 6.1% below the best baseline, and ties for the fewest falls. RefHead reduces executed joint-angle and local link-position errors for all eight external generators.
+
+单目动作捕捉技术可从视频中还原人类的 3D 动作，提供人形机器人可以模仿的全身示范。机器人的控制器跟踪一个参考动作，即从视频中推断出的目标姿势序列。即使目标与视频中的人相匹配，机器人也可能错过一个手势或摔倒。每个动作都会改变控制器跟踪下一个姿势的状态，因此后来的误差可能源于先前的目标。MimicPhys 使用可微分的世界模型来预测固定控制器产生的运动。我们将预测的姿势与同步动作捕捉进行比较，并通过控制器和世界模型将姿势和平衡损失传播到视频生成器的输出层。同样的损失用于训练RefHead，这是一种即插即用的适配器，适用于每个外部生成器导出的G1运动。在对AIST++的451个留存舞蹈片段进行的MuJoCo Warp测试中，MimicPhys实现了8.438厘米的骨盆局部连杆误差，比最佳基线低6.1%，并与最少的跌倒次数持平。对于所有八个外部生成器，RefHead都减少了执行的关节角度和局部连杆位置误差。
+
+</details>
+
+---
+
+## 16. Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction / 作为类人机器人全身交互的统一世界模型接口的接触
+
+**Date**: 2026-12-08 | **arXiv**: [2612.12429v1](http://arxiv.org/abs/2612.12429v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12429v1)
+
+**Categories**: cs.RO, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models offer an efficient path to humanoid motion tracking compared to costly model-free reinforcement learning. However, existing humanoid world models observe only the robot state, or add local ground height and clearance, which describe static terrain but not movable objects. We introduce ContactWM, a world model that represents the environment through pairwise contact tokens. Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects. At each imagined state, a differentiable geometry query finds the nearest body-surface pairs among robot links, objects, and the scene, and encodes each pair as a token, including surfaces that are close but not yet touched. The world model can therefore anticipate contact before impact, predict robot and object states from the same tokens, and pass policy gradients through the approaching geometry. We hypothesize that contact tokens serve as a unified world-model interface across terrain, static scenes, and movable objects, while achieving substantially higher training efficiency than model-free reinforcement learning. We train one policy per dataset from scratch, using 2,031 OmniRetarget clips, 3,185 GRAIL clips, and 201 multi-object clips adapted from OmniRetarget. On OmniRetarget platform climbing, tracking success reaches 56.0% with contact tokens, compared with 38.6% with foot and pelvis clearance, 18.4% with a height grid, and 3.5% with geometry omitted from the world-model input. Across the full OmniRetarget training set, ContactWM achieves 80.3% success versus 26.4% for PPO at equal simulator steps.
+
+与成本高昂的无模型强化学习相比，世界模型为人形机器人运动跟踪提供了一条高效的途径。然而，现有的类人世界模型仅观察机器人的状态，或者添加局部地面高度和离地间隙，这些因素描述的是静态地形，而非可移动物体。我们推出了ContactWM，这是一种通过成对接触标记来表示环境的世界模型。我们的关键见解是，各种不同的交互都具有相同的局部身体-表面接触物理机制，从而实现了跨场景和物体的统一标记表示。在每个想象状态下，一个可导几何查询会在机器人连杆、物体和场景中找到最近的本体-表面对，并将每对本体-表面对编码为一个标记，包括那些接近但尚未接触的表面。因此，世界模型可以在碰撞之前预测接触，根据相同的标记预测机器人和物体状态，并通过接近的几何形状传递策略梯度。我们假设，接触标记在地形、静态场景和可移动物体之间充当统一的世界模型接口，同时实现比无模型强化学习高得多的训练效率。我们使用2,031个OmniRetarget片段、3,185个GRAIL片段以及201个改编自OmniRetarget的多物体片段，从头开始为每个数据集训练一个策略。在OmniRetarget平台攀爬中，使用接触标记的跟踪成功率达到56.0%，而使用足部和骨盆间隙的跟踪成功率为38.6%，使用……的跟踪成功率为18.4%。
+
+</details>
+
+---
+
+## 17. Kinodynamic Motion Diffusion via Temporal-Difference Learning / 通过时差学习实现运动动力学扩散
+
+**Date**: 2026-12-07 | **arXiv**: [2612.12040v1](http://arxiv.org/abs/2612.12040v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12040v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute. We introduce Temporal-Difference Motion Diffusion (TD-MD), which treats the world model as the transition of a goal-conditioned decision problem. Recorded motion provides reward only for goals that a clip itself reaches, and TD learning propagates this reward to the rest of the state space. The resulting value function steers the world model towards goals far beyond its prediction window, through its conditioning and through Rolling Value Guidance, a value-gradient step on its noisy frames. Since the value function carries the horizon, the world model can be small. Our kinematic world model, F$^2$OMO, has a fifth of the parameters of the state-of-the-art planner Ardy and 20 times lower latency, at comparable motion quality. Placing a whole-body tracker and the robot's physics inside the transition makes planning kinodynamic, since the value function is then learned on what the robot executes rather than on the generated plan. With start and goal drawn independently from BONES, a simulated Unitree G1 humanoid reaches 94.6% of the goals on flat ground within 10 cm and $10^\circ$ and 85.7% within 5 cm and $5^\circ$, against 85.0% and 54.6% for closed-loop Ardy with the same tracker. The gain holds across three trackers of different quality, and the method also learns to avoid obstacles in two furnished rooms and transfers to the real robot.
+
+自回归运动扩散模型充当运动学世界模型，通常通过分布内条件（例如同一条记录轨迹的未来姿态）进行控制。此类模型必须进行泛化，以合成在一次演示中不会同时出现的动作，并且它们的规划会忽略机器人能够执行的操作。我们引入了时差运动扩散（TD-MD），它将世界模型视为一个目标条件决策问题的转移。记录的运动仅为片段本身达到的目标提供奖励，而TD学习将这种奖励传播到状态空间的其余部分。由此产生的价值函数通过其条件约束以及滚动价值引导（一种在其噪声帧上的价值梯度步长）将世界模型引导至远远超出其预测窗口的目标。由于价值函数承载了视野，因此世界模型可以很小。我们的运动学世界模型F$^2$OMO的参数仅为最先进的规划器Ardy的五分之一，延迟低20倍，且运动质量相当。将全身跟踪器和机器人的物理特性置于转移过程中，使规划具有运动动力学特性，因为价值函数随后是根据机器人执行的内容而非生成的计划进行学习。在起点和目标均独立从BONES中抽取的情况下，模拟的宇树G1人形机器人能够在平地上达到94.6%的目标（误差在10厘米和$10^\circ$以内），以及85.7%的目标（误差在5厘米和$5^\circ$以内），而闭环方法对应的比例分别为85.0%和54.6%。
+
+</details>
+
+---
+
+## 18. One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models / 一次触摸，两种未来：针对接触式世界模型的反事实评估与校准
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11970v1](http://arxiv.org/abs/2612.11970v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11970v1)
+
+**Categories**: cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A contact world model can predict each action's outcomes and still give a touch too much weight when forecasting an untried action. SWAP (Shared World, Alternate Patch) tests that update using one observed touch and two replays of the same target action. Sharing or redrawing the local friction field at fixed bulk mechanics isolates local evidence while preserving action marginals. The paired score measures squared update error relative to its oracle. Lean verifies the population target and relates the score gap to fit variance and commitment regret. On registered ManiSkill holdouts, state and frozen V-JEPA~2.1 readouts detected local evidence and overstated its size. On fresh groups the factorized model still overshot, and adding the paired loss gave no clear improvement. Fitting the observation likelihood and gating the update by geometry each reduced update size and improved matched scores against their respective controls on all fresh splits. Recovery on the short-field shift remained poor. In live control, using the touch improved reward at fixed probe cost. Carrying beliefs helped with a simulator-supervised mechanics prior, while the joint model's learned bulk belief barely changed across contacts. These results show why contact world models need separate tests of update calibration and persistent beliefs.
+
+接触世界模型可以预测每个行动的结果，但在预测未尝试的行动时，仍然会给予接触过多的权重。SWAP（共享世界，替代补丁）测试使用一个观察到的触点和两次对同一目标动作的重放来进行更新。在固定的整体力学下共享或重绘局部摩擦场，既能隔离局部证据，又能保留行动边际。配对分数衡量的是相对于其预言机的平方更新误差。Lean验证总体目标，并将得分差距与拟合方差和承诺遗憾联系起来。在已注册的ManiSkill保留集上，状态和冻结的V-JEPA~2.1读出检测到局部证据，并夸大了其大小。在新组上，分解模型仍然存在超调，添加配对损失并未带来明显的改善。拟合观测似然性和按几何形状对更新进行门控，这两者均缩小了更新规模，并提高了所有新分割中与各自对照组的匹配分数。短场位移的恢复仍然很差。在实时控制中，使用触摸功能可在固定的探测成本下提高奖励。携带信念有助于模拟器监督的力学先验，而联合模型所学习的整体信念在不同接触之间几乎没有变化。这些结果表明，为什么接触世界模型需要对更新校准和持续信念进行单独的测试。
+
+</details>
+
+---
+
+## 19. Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots / 用于轮式四足机器人的统一SE(3)全身体轨迹优化和指令可调的敏捷运动模仿
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11864v1](http://arxiv.org/abs/2612.11864v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11864v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Agile motion control for wheeled-quadruped robots remains challenging in both trajectory generation and closed-loop tracking. Existing trajectory optimization (TO) methods often rely on simplified single rigid-body dynamics (SRBD) or require per-skill weight retuning, while imitation learning policies mostly replay fixed trajectories or incur high storage or runtime costs for continuous command coverage. We present a framework linking SE(3) whole-body TO with online differentiable world-model imitation learning. For motion generation, SE(3) Lie-group and tangent-space parameterizations are propagated through SRBD warm-starting, full-body dynamics residual correction, and full-body TO, paired with a tri-state contact template and physical quantity normalization to solve diverse motions under one frozen weight set. For motion imitation, we train two policies under the same world-model framework, one for eight continuous command-adjustable skills and one for three fixed long-horizon composite skills, using online motion augmentation that combines analytical pose and velocity scaling with an offline precomputed bipedal inverse kinematics (IK) lookup table and linear interpolation. In MuJoCo simulation on the rigid-body model of our ZW1 robot, all 11 motions meet the feasibility and objective-stability stopping criteria under one weight set in 24.03 s total solve time, reducing solve time by 40.8% (1.69x speedup) over omitting the SRBD warm-start. Over 8,000 iterations, online motion augmentation cuts wall-clock training time from 41.4 to 16.2 min (2.56x end-to-end speedup; 2.90x steady-state throughput from 3.25 to 9.42 it/s) versus real-time GPU online IK, achieving 100% rollout completion across all tested settings with mean errors of 0.69-1.45 cm on translational jumps, 0.61-0.75 deg on yaw jumps, and 0.68 and 0.47 mm on bipedal handstand and wheelstand height control.
+
+对于轮式四足机器人，敏捷运动控制在轨迹生成和闭环跟踪方面仍然存在挑战。现有的轨迹优化（TO）方法通常依赖于简化的单刚体动力学（SRBD），或者需要对每项技能的权重进行重新调整，而模仿学习策略大多是重现固定的轨迹，或者为了实现连续的指令覆盖而产生高昂的存储或运行时成本。我们提出了一种将SE(3)全躯体TO与在线可微世界模型模仿学习相结合的框架。对于运动生成，SE(3) 李群和切空间参数化通过 SRBD 热启动、全身体动力学残差校正和全身体 TO 进行传播，并与三态接触模板和物理量归一化相结合，以在一组冻结权重下求解各种运动。对于运动模仿，我们在相同的世界模型框架下训练两种策略，一种用于八种连续命令可调技能，另一种用于三种固定的长视界复合技能。我们使用在线运动增强，将分析姿态和速度缩放与离线预先计算的双足逆运动学（IK）查表和线性插值相结合。在ZW1机器人的刚体模型上进行的MuJoCo模拟中，所有11个运动均在总求解时间为24.03秒的情况下，在一组权重下满足可行性和目标稳定性停止标准，与省略SRBD热启动相比，求解时间缩短了40.8%（提速1.69倍）。经过8,000多次迭代，在线
+
+</details>
+
+---
+
+## 20. WorldTruth: Benchmarking Failure Fidelity in Robotic World Models / WorldTruth：机器人世界模型中对失败忠实度的基准测试
+
+**Date**: 2026-12-07 | **arXiv**: [2612.11851v1](http://arxiv.org/abs/2612.11851v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.11851v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robotic world models simulate action consequences for planning and policy evaluation. When they simulate successful outcomes for failed robot actions, this success hallucination obscures risks and leads to overly optimistic policy assessments. To address this problem, we introduce a benchmark for evaluating whether world models faithfully simulate robot action failures. We propose a failure mode taxonomy comprising approach and localization failures, contact and grasping failures, motion and bimanual coordination failures, and placement failures. Scenarios cover object handling, bimanual manipulation, and other tabletop operations. Building on this taxonomy, an agent-driven harness constructs and reviews robot executions through iterative task-program refinement, yielding a benchmark of 506 task-specific failure-mode templates. We then establish an evaluation framework covering visual fidelity, temporal stability, action consistency, physical consistency, and failure-event consistency. We evaluate text-conditioned and action-conditioned world models on our benchmark alongside successful scenarios for comparison, and analyze the limitations of existing world models.
+
+机器人世界模型模拟动作后果，用于规划和策略评估。当它们模拟机器人动作失败的成功结果时，这种成功幻觉会掩盖风险，导致对策略的评估过于乐观。为了解决这个问题，我们引入了一个基准，用于评估世界模型是否忠实地模拟了机器人动作的失败。我们提出了一种故障模式分类法，包括接近和定位故障、接触和抓取故障、运动和双手协调故障以及放置故障。场景包括物体处理、双手操作和其他桌面操作。在此分类法的基础上，一个由代理驱动的测试工具通过迭代的任务-程序优化来构建和审查机器人的执行情况，从而形成了一个包含506个任务特定故障模式模板的基准。然后，我们建立了一个评估框架，涵盖视觉保真度、时间稳定性、动作一致性、物理一致性以及故障事件一致性。我们在基准上评估了文本条件世界模型和动作条件世界模型，并与成功场景进行了比较，同时分析了现有世界模型的局限性。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-08 (27 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-08
