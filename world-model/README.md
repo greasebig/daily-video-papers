@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-11](papers/2026-12-11.md) - 17 papers
 - [2026-12-10](papers/2026-12-10.md) - 16 papers
 - [2026-12-09](papers/2026-12-09.md) - 20 papers
 - [2026-12-08](papers/2026-12-08.md) - 27 papers
@@ -207,6 +208,294 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-11 (17 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-11
+
+**Paper Count**: 17
+
+---
+
+## 1. CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids / CanonMimic：对看不见的人形机器人进行零射击运动跟踪的规范接口
+
+**Date**: 2026-12-10 | **arXiv**: [2612.17317v1](http://arxiv.org/abs/2612.17317v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.17317v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.
+
+全身运动跟踪是人形运动技能和控制的核心基础。然而，随着人形硬件的迅速多样化，现有的跟踪器仍然需要对每个机器人进行训练，从而激发了一种单一的策略，该策略可以概括各种形态并将零样本转移到看不见的人形机器人。先前的跨实施方法在真实或生成的身体上训练一种条件策略，以吸收机器人之间的所有变化。然而，类人机器人不仅在控制运动的物理属性上有所不同，而且在任意界面约定上也有所不同，例如动作缩放、参考系和默认姿势。如果不对齐，这些约定就会与真实的动态纠缠在一起，阻碍零样本转移到看不见的类人生物。我们提出了 CanonMimic，它将观察、动作和身体描述映射到一个规范界面中，其中每个量在整个类人机器人中都具有一致的物理意义，从而隔离了真正的物理差异。在此规范接口的基础上，我们将跨物理属性和关节布局的程序体生成与通过可微世界模型训练的形态条件策略相结合。在 16 个看不见的类人机器人上，CanonMimic 的零样本跟踪成功率达到 94.4%，而在相同身体上训练的形态条件基线的成功率为 69.9%。
+
+</details>
+
+---
+
+## 2. Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead / 视频和世界模型应该理解时间之箭，但可以用压缩伪影秘密作弊
+
+**Date**: 2026-12-10 | **arXiv**: [2612.17284v1](http://arxiv.org/abs/2612.17284v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.17284v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG
+
+**Code**: https://github.com/gmum/aot-cheat.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.
+
+判断视频是向前还是向后播放，即时间之箭 (AoT)，是对视频和世界模型中时间理解的自然测试。我们重新审视 AoT 的评估，发现视频及其嵌入中持续存在非对称视频编解码器伪影，为解决 AoT 提供了捷径。为了调查对这些线索的依赖，我们引入了两种互补的方法：COCOCHAOS 测量对视频编解码器信息的敏感度，AoT Codec-Free 评估视频编解码器线索不可用时的性能。使用两种常见的评估范式（探测和违反期望），我们发现 AoT 评估对视频编解码器伪影敏感，这表明之前归因于语义 AoT 理解的一些性能可能来自视频编解码器快捷方式。代码可在 https://github.com/gmum/aot-cheat 获取。
+
+</details>
+
+---
+
+## 3. FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong / 事实：当大多数日志错误时，为 MPPI 策划学习动态
+
+**Date**: 2026-12-10 | **arXiv**: [2612.17272v1](http://arxiv.org/abs/2612.17272v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.17272v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A dynamics model trained on consistently wrong logs can make MPPI confidently unsafe. When faulty logs form a majority in a regime, the logs alone cannot reliably identify which group matches the deployed robot. FACT (Failure-Anchored Curation of Training logs) uses a short trusted trajectory from that robot, typically a failure, as an attribution target. It removes every log whose mean gradient-alignment score opposes the reference and retrains, with no removal count to tune. On a quadrotor simulated from real NeuroBEM logs, with 67% of descent data faulty, one crash dive lowers the crash rate from 99% to 3.1%; robust fitting leaves 97-98%, and adding the crash leaves 71-95%. A supervisor's takeover also supplies the reference. A gradient-free score obtains similar crash rates, but gradient-based curation improves safe completion on the look-alike fault by 9.3 percentage points. A further 3,240 simulated dives on a thrust-gain fault vary the planner's obstacle penalty with frozen corrected models: learning to reweight completes more dives safely, but its crash rate stays at 7.2-11.1% from half to sixteen times the default penalty, while FACT reaches 1.4-1.9%. The result is a safety-completion tradeoff, alongside FACT's lower measured correction cost and explicit curated dataset. On a battery fault in real Crazyflie logs, curation alone fails and three crashes help mainly as data; on a car whose model cannot represent ice, curation acts as a regime filter. All closed-loop tests are simulated.
+
+在持续错误的日志上训练的动态模型可以使 MPPI 确信不安全。当错误日志在一个体系中占大多数时，仅凭日志无法可靠地识别哪个组与部署的机器人匹配。 FACT（基于失败的训练日志管理）使用来自该机器人（通常是失败）的短可信轨迹作为归因目标。它会删除平均梯度对齐分数与参考相反的每个日志并重新训练，无需调整删除计数。在根据真实 NeuroBEM 日志模拟的四旋翼飞行器上，67% 的下降数据有错误，一次紧急俯冲可将事故率从 99% 降低到 3.1%；稳健的拟合叶 97-98%，添加碰撞叶 71-95%。监管者的接管也提供了参考。无梯度分数获得类似的崩溃率，但基于梯度的管理将相似故障的安全完成率提高了 9.3 个百分点。在推力增益故障上进行的另外 3,240 次模拟潜水通过冻结校正模型改变了计划者的障碍惩罚：学习重新配重可以安全地完成更多潜水，但其崩溃率保持在 7.2-11.1%，从默认惩罚的一半到十六倍，而 FACT 达到 1.4-1.9%。结果是安全性与完成性的权衡，同时 FACT 的测量校正成本较低，并且数据集明确。在真实的 Crazyflie 日志中出现电池故障时，仅管理会失败，并且三个崩溃主要作为数据提供帮助；在模型无法代表冰的汽车上，策展起到了制度过滤器的作用。所有闭环测试均经过模拟。
+
+</details>
+
+---
+
+## 4. Model-Based Reinforcement Learning Through Hybrid Transitions / 通过混合过渡进行基于模型的强化学习
+
+**Date**: 2026-12-10 | **arXiv**: [2612.17195v1](http://arxiv.org/abs/2612.17195v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.17195v1)
+
+**Categories**: cs.RO, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition. Hybrid systems theory accounts for shifted transition times with the saltation matrix, which in recent work was chained through open-loop trajectories. We extend this correction to closed-loop policies and show that it reduces to a local change in backpropagation at each transition, applying in principle to any method that differentiates through a simulator. Every quantity needed for the correction is extracted directly from MuJoCo MJX and inserted strictly in the backward pass, leaving the forward physics unchanged. We regularize the correction at grazing and resting contacts, and an ablation study was conducted to show that this regularization is necessary. We demonstrate the method on two commercial robots in simulation. On the Unitree Go1 quadruped and G1 humanoid, the short-horizon actor-critic algorithm (SHAC) reaches about 20% higher mean return with the corrected gradient than with the standard one, and none of its runs fail, against a quarter of the standard runs on the G1. It reaches similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC. Project page: https://mbrl-through-hybrid-transitions.netlify.app
+
+基于一阶模型的强化学习 (MBRL) 通过可微分模拟器传播梯度，有效地训练机器人策略。然而，富含接触的动力学是混合的，甚至像 MuJoCo 这样的软接触模拟器在接触啮合时也会突然切换接触力。对于给定的策略，参数的微小变化会导致操作的微小变化，但会触发接触时间的相应变化。标准自动微分忽略这种影响并保持每个接触时间固定。这会在每次转换时丢弃一阶项。混合系统理论用跳跃矩阵解释了转移时间的变化，在最近的工作中，跳跃矩阵通过开环轨迹链接起来。我们将这种修正扩展到闭环策略，并表明它减少了每次转换时反向传播的局部变化，原则上适用于通过模拟器进行区分的任何方法。校正所需的每个量都直接从 MuJoCo MJX 中提取，并严格插入后向传递中，使前向物理保持不变。我们对放牧和休息接触处的校正进行规范化，并进行消融研究以表明这种规范化是必要的。我们在两个商用机器人上模拟演示了该方法。在 Unitree Go1 四足动物和 G1 类人机器人上，短视距演员批评算法 (SHAC) 在校正梯度下的平均回报比标准算法高出约 20%，并且没有一次运行失败，而 G1 上标准运行的四分之一。它达到了类似的回报，但样本比 PPO 少 21-64 倍，比 SAC 少 3-8 倍。项目页面：https://mbrl-through-hybrid-transitions.netlify.app
+
+</details>
+
+---
+
+## 5. Real-Time VLAs with World Model Foresight / 具有世界模型预见能力的实时 VLA
+
+**Date**: 2026-12-10 | **arXiv**: [2612.17132v1](http://arxiv.org/abs/2612.17132v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.17132v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.
+
+视觉-语言-动作（VLA）策略的高推理延迟仍然是实时机器人控制的主要障碍。异步动作分块将 VLA 推理与机器人执行重叠，但每个新块仍然是根据陈旧的视觉观察来规划的，导致观察与执行不一致。我们提出了 WM4VLA，这是一种实时 VLA 推理框架，可以通过预测执行时观察来减轻这种不一致。 WM4VLA 遵循与执行一致的计划，该计划通过顺序世界模型预测和 VLA 推理来协调正在进行的机器人执行。当机器人执行承诺的动作时，世界模型首先预测执行时间观察，然后 VLA 根据该预测计划下一个块。由于预测先于 VLA 推理，因此世界模型的每一毫秒延迟都会延长所需的预测范围，从而将预测准确性和速度紧密耦合。 WM4VLA 通过两个关键设计解决了这种耦合问题，即地平线条件世界模型，该模型可学习动作条件动力学并直接预测预定地平线的观察结果，而不生成中间帧；以及端到端加速方案，可将单个消费级 NVIDIA RTX 4090 GPU 上的延迟从 4.18 秒减少至 31.3 毫秒。为了评估 WM4VLA，我们在 Kinetix 和 Meta-World 上进行了具有挑战性的模拟实验，并在现实世界的动态传送带拣选任务中进行了实验。我们的方法在没有和有策略再训练的情况下都优于实时异步 VLA 基线，证明了世界模型预见用于高保真实时控制的可行性。
+
+</details>
+
+---
+
+## 6. Boosting Driving World Models with LiDAR Supervision / 利用 LiDAR 监控提升驾驶世界模型
+
+**Date**: 2026-12-10 | **arXiv**: [2612.17126v1](http://arxiv.org/abs/2612.17126v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.17126v1)
+
+**Categories**: cs.CV, cs.AI
+
+**Code**: https://github.com/stephecw/JoLI.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.
+
+驾驶世界模型在生成以自我车辆动作为条件的现实未来框架方面取得了重大进展。有效的方法依赖于图像衍生的几何监督，然而，忽略了许多自动驾驶设置中可用的精确的 360^\circ$ LiDAR 测量。据我们所知，我们推出了 JoLI，这是第一个联合生成 RGB 视频和 LiDAR 距离图像的开放驾驶世界模型。我们的双流架构使用基于光线的跨模态注意力来利用 LiDAR 测量来改进视频生成，而无需在推理时进行 LiDAR 观察。我们进一步提出了轨迹对齐的 AdaLN，具有用于空间显式运动引导的基于轴素的调节，以及用于跨模态几何对齐的射线局部坐标系。大量实验表明，nuScenes 具有最先进的视频质量和轨迹依从性，与最强的竞争基线相比，FVD 达到 59，平均 ADE 降低了 43%。我们的方法还展示了跨驾驶数据集和竞争性 LiDAR 生成的强大的零样本泛化能力。代码可在 https://github.com/stephecw/JoLI 获取。
+
+</details>
+
+---
+
+## 7. DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation / DriveVerse：用于生成、模拟和评估的代理驾驶世界建模
+
+**Date**: 2026-12-10 | **arXiv**: [2612.17071v1](http://arxiv.org/abs/2612.17071v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.17071v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.
+
+可控视频生成合成高保真驾驶视图，为交互式驾驶模拟提供了良好的基础。然而，交通事件和参与者行为仍然编码在外部提供的布局和轨迹中，而不是随着世界的发展自动生成。我们推出了 DriveVerse，一种代理驾驶世界模型，可自主构建安全关键场景并支持与驾驶策略的闭环交互。 DriveVerse 围绕共享线束构建，集成了基于 VLM 的子代理、流量执行层和可控多视图视频生成器。其内部交互循环耦合了事件组合、在线参与者控制、状态更新和多视图合成，而其外部细化循环使用基于参考的可解性评估和经验记忆来指导场景构建。使用此框架，我们构建了 90 个以 Waymo 为基础的场景的 DriveVerse 基准，这些场景具有复合交通冲突的特点，每个场景都有成功的参考部署的支持。在 720 个闭环部署中，八种驱动策略配置的成功率仅为 20--50%，暴露出巨大的能力差距。进一步的实验验证了有针对性的在线参与者控制、参考策略能力和经验引导的场景细化。我们的管道和基准将公开发布。
+
+</details>
+
+---
+
+## 8. PersistentMem: Continual 3D Memory for Long-Horizon Video World Models / PersistentMem：用于长视野视频世界模型的连续 3D 内存
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16990v1](http://arxiv.org/abs/2612.16990v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16990v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video world models predict future states through video generation conditioned on scene history and interactive controls.Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory mechanisms have improved generation consistency, yet their effectiveness degrades as generation extends. We present PersistentMem, a continual 3D memory mechanism for long-horizon video world models. Our method maintains a persistent RGB-D memory through geometric alignment and constructs 3D geometry for subsequent video generation. We further introduce a training strategy to effectively integrate this memory into long-term video generation. Extensive experiments demonstrate that PersistentMem maintains more stable spatial consistency than existing methods over extended rollouts.
+
+视频世界模型通过以场景历史和交互控制为条件的视频生成来预测未来状态。从长远来看，保持空间一致性仍然具有挑战性，特别是在重新访问先前建立的场景时。记忆机制的最新进展提高了代的一致性，但其有效性随着代的延长而降低。我们提出了 PersistentMem，一种用于长视野视频世界模型的连续 3D 内存机制。我们的方法通过几何对齐维护持久的 RGB-D 内存，并为后续视频生成构建 3D 几何结构。我们进一步引入了一种训练策略，可以有效地将这种记忆整合到长期视频生成中。大量实验表明，在长期部署过程中，PersistentMem 比现有方法保持更稳定的空间一致性。
+
+</details>
+
+---
+
+## 9. PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation / PhysDuo：学习组合多对象仿真的自接触动力学和成对接触动力学
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16958v1](http://arxiv.org/abs/2612.16958v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16958v1)
+
+**Categories**: cs.CV, cs.AI, cs.GR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Neural rigid-body simulation offers the flexibility and efficiency of learned dynamics, but often falls short of classical physics simulation in compositionality and fine-grained collision modeling. To bridge this gap, we introduce PhysDuo, a compositional neural point-cloud simulator that combines the strengths of both paradigms by learning reusable self-dynamics and pairwise contact dynamics from single-object and two-object trajectories, respectively. The timestep-conditioned self-dynamics model autoregressively predicts each object's motion under gravity and floor contact. With this model frozen, the pairwise contact model learns coupled motion responses, constrained by linear momentum and controlled by learned contact gating. During pairwise training and rollout, collision detection identifies contact along the self-predicted motion, and learned pairwise responses revise the predicted positions and angular velocities for autoregressive propagation. During multi-object inference, these responses sequentially update the states of interacting objects, allowing subsequent pair evaluations to account for earlier responses. PhysDuo enables generalization to unseen numbers of objects, while timestep conditioning supports simulation across different time-step sizes. Experiments on MOVi benchmarks demonstrate improved multi-object simulation accuracy and physical plausibility compared with existing neural simulators. We further demonstrate zero-shot generalization to complex scenes containing up to 1,219 objects without additional training.
+
+神经刚体模拟提供了学习动力学的灵活性和效率，但在组合性和细粒度碰撞建模方面往往达不到经典物理模拟的水平。为了弥补这一差距，我们引入了 PhysDuo，这是一种组合神经点云模拟器，它通过分别从单对象和双对象轨迹学习可重用的自动力学和成对接触动力学，结合了两种范式的优点。时间步条件自动力学模型自回归预测每个物体在重力和地板接触下的运动。冻结该模型后，成对接触模型学习耦合运动响应，受线性动量约束并由学习的接触门控控制。在成对训练和推出期间，碰撞检测识别沿着自预测运动的接触，并且学习的成对响应修正自回归传播的预测位置和角速度。在多对象推理过程中，这些响应会依次更新交互对象的状态，从而允许后续的对评估考虑到早期的响应。 PhysDuo 能够泛化到未见过的数量的对象，而时间步长条件支持跨不同时间步长大小的模拟。 MOVi 基准测试的实验表明，与现有的神经模拟器相比，多目标模拟精度和物理合理性得到了提高。我们进一步演示了对包含多达 1,219 个对象的复杂场景的零样本泛化，无需额外训练。
+
+</details>
+
+---
+
+## 10. When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models / 当好的计划排名较低时：视觉世界模型的几何引导规划器
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16738v1](http://arxiv.org/abs/2612.16738v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16738v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A visual world-model planner can rank a route that fails to clear an obstacle above one that clears it, even when both outcomes can be read from its predicted endpoints. We identify such cases in TwoRoom, PointMaze, and Wall by replaying the same candidate action sequences in simulation and checking whether a linear position readout distinguishes their outcomes. We introduce a geometry-guided planner that scores direct motion in a position-sensitive subspace of the frozen model's predictions and uses visible openings to guide detours. The controller executes short action segments and replans from new observations. Across 1,152 paired trials in nine task-model combinations, the planner raises the goal-reaching rate from 61.1% to 100.0% and takes 10.7 fewer environment steps on average across the 704 trials that both planners solve.
+
+视觉世界模型规划器可以将无法清除障碍的路线排列在清除障碍的路线之上，即使这两个结果都可以从其预测端点读取。我们通过在模拟中重播相同的候选动作序列并检查线性位置读数是否区分它们的结果来识别 TwoRoom、PointMaze 和 Wall 中的此类情况。我们引入了一种几何引导规划器，它可以在冻结模型预测的位置敏感子空间中对直接运动进行评分，并使用可见的开口来引导绕道。控制器执行短动作段并根据新的观察结果重新计划。在 9 个任务模型组合的 1,152 个配对试验中，规划器将目标达成率从 61.1% 提高到 100.0%，并且在两个规划器解决的 704 个试验中平均减少了 10.7 个环境步骤。
+
+</details>
+
+---
+
+## 11. AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning / AssetWeave：关闭资产到数据循环，实现接触丰富的机器人学习
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16464v1](http://arxiv.org/abs/2612.16464v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16464v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Simulation scales contact-rich manipulation data, yet prevailing workflows often fix assets and sensors upfront and feed rollouts one-way into training. Simplified assets may omit internal load paths, costly tactile models do not necessarily improve task-state recovery, and data collection may overlook evolving learning needs. We investigate how simulation can efficiently acquire task-relevant physical information and present AssetWeave, an asset-to-data framework that treats simulated assets as configurable physical experiments. AssetWeave constructs parameterized assets to elicit informative mechanical responses, decouples contact physics from sensory readout to characterize information recoverability, and couples a privileged world model with a target learner to adapt subsequent experiments. Experiments show that coupled load paths expose mechanical responses absent from simplified assets, tactile recoverability depends on the target physical variable rather than modeling complexity or resolution alone, and WeaveLab's feedback-guided acquisition improves downstream dynamics prediction and policy generalization under matched interaction budgets, pointing from static data generation toward an adaptive virtual laboratory.
+
+模拟可扩展接触丰富的操作数据，但流行的工作流程通常会预先修复资产和传感器，并将单向部署引入训练中。简化的资产可能会省略内部负载路径，昂贵的触觉模型不一定会改善任务状态恢复，并且数据收集可能会忽略不断变化的学习需求。我们研究了模拟如何有效地获取与任务相关的物理信息，并提出了 AssetWeave，这是一种将模拟资产视为可配置物理实验的资产到数据框架。 AssetWeave 构建参数化资产以引发信息丰富的机械响应，将接触物理与传感读数分离以表征信息可恢复性，并将特权世界模型与目标学习器结合起来以适应后续实验。实验表明，耦合负载路径暴露了简化资产中不存在的机械响应，触觉可恢复性取决于目标物理变量，而不是单独建模复杂性或分辨率，WeaveLab 的反馈引导采集改进了匹配交互预算下的下游动态预测和策略泛化，从静态数据生成转向自适应虚拟实验室。
+
+</details>
+
+---
+
+## 12. TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback / TrackBack：通过闭环执行反馈提高人形运动的可执行性
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16392v1](http://arxiv.org/abs/2612.16392v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16392v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition. However, because reference estimation is decoupled from closed-loop control, even kinematically accurate video estimates frequently drift or lose balance during execution. We introduce TrackBack, a lightweight refinement module that improves the physical executability of humanoid reference motions by backpropagating closed-loop tracking dynamics through a differentiable world model. By locking the estimated root trajectory and refining only joint commands in a single forward pass, TrackBack reveals a striking physical mechanism: subtle reference joint edits alone can substantially improve executed root tracking and global path accuracy. Across real-world video benchmarks, non-RGB robot motions, and zero-shot transfer to an unseen controller, TrackBack achieves excellent performance at minimal pose cost and millisecond refinement latency. Together, these results demonstrate a practical, portable bridge from monocular video to physics-ready humanoid execution. Project page is available at TrackBack.
+
+从单眼视频中恢复物理上可执行的人形运动为机器人技能获取提供了一条可扩展的路径。然而，由于参考估计与闭环控制分离，即使是运动学上精确的视频估计在执行过程中也会经常漂移或失去平衡。我们引入了 TrackBack，这是一个轻量级的细化模块，它通过可微的世界模型反向传播闭环跟踪动力学，从而提高了人形参考运动的物理可执行性。通过锁定估计的根轨迹并在单次前向传递中仅细化关节命令，TrackBack 揭示了一个惊人的物理机制：仅细微的参考关节编辑就可以显着提高执行的根跟踪和全局路径精度。在现实世界的视频基准、非 RGB 机器人运动以及到看不见的控制器的零镜头传输中，TrackBack 以最小的姿势成本和毫秒细化延迟实现了出色的性能。总之，这些结果展示了从单目视频到物理就绪的人形执行的实用、便携式桥梁。项目页面可在 TrackBack 上找到。
+
+</details>
+
+---
+
+## 13. Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video / 方程，而不是网络：法学硕士编写的机器人模型，可通过一个视频进行数据高效控制
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16265v1](http://arxiv.org/abs/2612.16265v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16265v1)
+
+**Categories**: cs.RO, cs.AI, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We investigate a third approach in which a large language model (LLM) observes a short demonstration video and writes a compact, differentiable physical model of the robot as equations in code. The model's physical constants are identified from a few short trajectories on the target robot, after which standard controllers (reinforcement learning or sampling-based planning) are trained or run inside the resulting surrogate. Reusing initial equations and recordings from earlier tasks, the same framework also supports behavior extrapolation from a single-sentence description without a video. To isolate the effect of the dynamics model, every other component (reference trajectory, reward or planner, hyperparameters, and evaluation) is frozen per task and shared across all methods. Across 6 locomotion and manipulation tasks on a simulated Unitree Go2 quadruped and a Franka Panda arm, controllers using the LLM-written models achieve median scores of 0.80-1.00, compared to 0.86-1.00 for the same controllers trained in the true physics simulator. They require 3.0k-37.5k environment steps on the target robot, whereas model-free reinforcement learning in true physics requires 88M-610M steps to match those scores (16,521 to 65,132 times fewer steps). As an ablation, a neural-network dynamics ensemble fitted to the exact same recordings and paired with the same controllers scores at most 0.02. Although the neural network fits the recorded data more closely, its out-of-distribution (OOD) prediction error grows sharply on states visited during closed-loop execution, while the equation-based model degrades little.
+
+机器人控制器通常在高保真物理模拟器中或通过与物理系统的广泛在线交互进行训练。我们研究了第三种方法，其中大型语言模型（LLM）观察简短的演示视频，并以代码方程的形式编写紧凑的、可微分的机器人物理模型。该模型的物理常数是从目标机器人上的一些短轨迹中确定的，之后标准控制器（强化学习或基于采样的规划）在生成的代理内部进行训练或运行。重复使用早期任务中的初始方程和记录，同一框架还支持在没有视频的情况下从单句描述中进行行为推断。为了隔离动力学模型的影响，每个其他组件（参考轨迹、奖励或规划器、超参数和评估）都按任务冻结并在所有方法之间共享。在模拟的 Unitree Go2 四足动物和 Franka Panda 手臂上的 6 个运动和操纵任务中，使用 LLM 编写的模型的控制器获得了 0.80-1.00 的中位分数，而在真实物理模拟器中训练的相同控制器的中位分数为 0.86-1.00。它们需要目标机器人上的 3.0k-37.5k 环境步骤，而真实物理中的无模型强化学习需要 88M-610M 步骤来匹配这些分数（步骤少 16,521 到 65,132 倍）。作为一种消融，神经网络动力学集成适合完全相同的录音并与相同的控制器配对，得分最多为 0.02。尽管神经网络更紧密地拟合记录的数据，但其分布外（OOD）预测误差在闭环执行期间访问的状态上急剧增加，而基于方程的模型几乎没有退化。
+
+</details>
+
+---
+
+## 14. Learning Latent Skills for Hierarchical World Models / 学习分层世界模型的潜在技能
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16244v1](http://arxiv.org/abs/2612.16244v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16244v1)
+
+**Categories**: cs.CV, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Skills provide reusable behavioral templates that humans draw on to guide their behavior while adapting their movements to different contexts. Learning such skills from videos without action labels remains challenging because latent actions capture local visual transitions, while task instructions describe goals over longer time horizons. Existing approaches often require action labels or learn skills without jointly grounding them in language and action dynamics. We introduce a latent skill model that aligns a bottom-up encoder of video-derived latent action sequences with a top-down policy conditioned on instructions. This alignment jointly learns instruction-aligned latent skills and variable-length segmentation. We integrate the learned policy with a latent action world model to build $\textbf{WISH}$, a hierarchical $\textbf{W}$orld model with $\textbf{I}$nstruction-aligned latent $\textbf{S}$kills for $\textbf{H}$ierarchical generation of videos through instructions, skills, and latent actions. Experiments on human and robot manipulation datasets show that $\textbf{WISH}$ enables skill-controlled and language-conditioned generation, improves human-to-robot video transfer, and yields stronger downstream policies on held-out datasets. These results suggest that latent skills bridge language and detailed dynamics, enabling temporally extended, transferable control of world-model generation.
+
+技能提供了可重复使用的行为模板，人类可以利用这些模板来指导他们的行为，同时使他们的动作适应不同的环境。从没有动作标签的视频中学习此类技能仍然具有挑战性，因为潜在动作捕捉局部视觉转换，而任务指令描述了较长时间范围内的目标。现有的方法通常需要动作标签或学习技能，而没有将它们共同建立在语言和动作动态的基础上。我们引入了一种潜在技能模型，该模型将视频衍生的潜在动作序列的自下而上编码器与以指令为条件的自上而下策略相结合。这种对齐方式共同学习指令对齐的潜在技能和可变长度分段。我们将学习到的策略与潜在动作世界模型相结合，构建$\textbf{WISH}$，这是一个分层$\textbf{W}$orld模型，具有$\textbf{I}$nstruction-aligned潜在$\textbf{S}$kills，通过指令、技能和潜在动作以$\textbf{H}$分层方式生成视频。对人类和机器人操作数据集的实验表明，$\textbf{WISH}$ 能够实现技能控制和语言条件生成，改善人机到机器人的视频传输，并针对保留数据集产生更强大的下游策略。这些结果表明，潜在技能将语言和细节动态联系起来，从而实现对世界模型生成的时间扩展、可转移控制。
+
+</details>
+
+---
+
+## 15. ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models / ExFlow：通过跨不同世界模型的基于部署的培训学习可执行的控制计划
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16079v1](http://arxiv.org/abs/2612.16079v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16079v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow through complete candidate rollouts, combining soft best-of-$N$ optimization with Flow Matching and paired-teacher regularization. At inference, ExFlow generates candidates in parallel, evaluates their predicted consequences, and executes the lowest-cost plan with observation feedback. On PushT, interface grounding reduces held-out recursive trajectory and endpoint errors by 59.8% and 74.7%, respectively. With the grounded interface fixed, proposal grounding raises Reacher success from 90.0% to 98.8%, averaged equally over candidate budgets $N \in \{2, 4, 8, 16, 32\}$. Across five LeWM tasks, ExFlow achieves 98.37% macro-average success, outperforming all compared methods on every task. On four tasks, it delivers $61.8\times$ to $84.0\times$ speedups over LeWM+CEM in batch-amortized cumulative online inference time. Adaptations to DINO-WM and JEPA-WM further demonstrate strong control performance and substantially reduced inference costs across diverse world-model architectures.
+
+在候选人预算有限的情况下进行有效的视觉规划需要可执行的控制计划和以目标为条件的建议，以产生有利的结果。我们提出了 ExFlow，这是一个用于冻结动作条件世界模型的两阶段部署框架。第一阶段通过轨迹识别器和历史感知解码器学习紧凑的可执行计划，并通过动作重建和递归多步推出进行监督。固定此接口后，第 2 阶段通过完整的候选展示来训练目标条件流，将软最佳 $N$ 优化与流匹配和配对教师正则化相结合。在推理时，ExFlow 并行生成候选，评估其预测结果，并根据观察反馈执行成本最低的计划。在 PushT 上，接口接地将保留的递归轨迹和端点错误分别减少了 59.8% 和 74.7%。固定接地界面后，提案接地将 Reacher 成功率从 90.0% 提高到 98.8%，平均候选人预算 $N \in \{2, 4, 8, 16, 32\}$。在五项 LeWM 任务中，ExFlow 实现了 98.37% 的宏观平均成功率，在每项任务上都优于所有比较方法。在四项任务上，它在批量摊销累计在线推理时间上比 LeWM+CEM 提供了 61.8\times$ 到 $84.0\times$ 的加速。对 DINO-WM 和 JEPA-WM 的适应进一步展示了强大的控制性能，并大大降低了跨不同世界模型架构的推理成本。
+
+</details>
+
+---
+
+## 16. BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy / BodyHarness：实现通用人形自治的有效途径
+
+**Date**: 2026-12-10 | **arXiv**: [2612.16041v1](http://arxiv.org/abs/2612.16041v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.16041v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Enabling humanoid robots to perform diverse real-world tasks autonomously often requires carefully designed control hierarchies and large-scale model training, making it costly to deploy these capabilities on new humanoid embodiments. Building on the perception and planning capabilities of pretrained vision-language models (VLMs), we introduce BodyHarness, a simple, unified two-level framework that pairs a pretrained VLM with efficiently trained motor experts for diverse whole-body tasks. Given an instruction and the current observation, the VLM identifies task-relevant objects, decomposes the task into subgoals, and invokes a motor expert for each subgoal with arguments grounded in the scene. These experts share a pretrained generative controller backbone and learn their skills through lightweight task-specific adapters, which are efficiently trained using rollouts in a differentiable world model. For subtasks that require precise execution, BodyHarness uses the same world model to preview the expert's proposed motion, allowing the VLM to revise selected motor tokens before the robot acts. Our BodyHarness achieves success rates of 96.7% and 85% on simulation benchmarks and real-world tasks, respectively. With only 100 A800 GPU-hours to train its motor experts, BodyHarness offers a practical path to whole-body autonomy on new humanoid embodiments.
+
+使人形机器人能够自主执行各种现实世界任务通常需要精心设计的控制层次结构和大规模模型训练，这使得在新的人形机器人上部署这些功能的成本高昂。基于预训练视觉语言模型 (VLM) 的感知和规划能力，我们引入了 BodyHarness，这是一个简单、统一的两级框架，它将预训练 VLM 与经过高效训练的运动专家配对，以执行各种全身任务。给定指令和当前观察，VLM 识别与任务相关的对象，将任务分解为子目标，并根据场景中的参数为每个子目标调用运动专家。这些专家共享一个预训练的生成控制器主干，并通过轻量级的特定于任务的适配器学习他们的技能，这些适配器使用可微世界模型中的推出进行有效的训练。对于需要精确执行的子任务，BodyHarness 使用相同的世界模型来预览专家建议的运动，从而允许 VLM 在机器人动作之前修改选定的电机标记。我们的 BodyHarness 在模拟基准和现实任务中分别实现了 96.7% 和 85% 的成功率。 BodyHarness 只需 100 个 A800 GPU 小时即可培训其运动专家，为新的人形实体提供了一条实现全身自主的实用途径。
+
+</details>
+
+---
+
+## 17. Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles / 展望未来，说一次：从长期视觉谜题的特权求解器计划中提取的潜在推理
+
+**Date**: 2026-12-10 | **arXiv**: [2612.15943v1](http://arxiv.org/abs/2612.15943v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.15943v1)
+
+**Categories**: cs.CL, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.
+
+视觉语言智能体在行动前推理时可以更好地解决长视野视觉难题，但明确的推理每次移动都会产生数千个标记，而微调智能体以写出推理的概括性很差。潜在推理的成本要低得多，但尚不清楚潜在步骤应包含哪些内容，并且智能体经常忽略它们。然而，在谜题和游戏中，训练期间可以进行正确的推理：游戏引擎知道真实状态，并且精确的求解器知道最佳计划。我们引入 PLAR，它将这种特权推理机提炼为视觉代理的潜在推理。每组潜伏者都经过训练，在一次计划好的移动后解码棋盘，形成多步前瞻。潜在的瓶颈，即让行动只关注潜在的注意力掩模，迫使代理通过它采取行动。对于仅在第一个屏幕上显示整个棋盘的谜题，例如地图在开始时可见但随后仅在智能体周围可见的迷宫，一些潜在变量会作为记忆跨动作进行，强化学习会根据智能体自身的玩法来完善智能体。在训练中未见过的更难的难题上，使用 Qwen3-VL-4B 的 PLAR 在每次移动仅 10 个潜在变量的情况下达到了 60% 的成功率，而仅动作微调的成功率为 49%，每次移动写入 486 个标记的文本世界模型的成功率为 32%，并且在来自三个系列的五个模型中，其性能优于没有步骤目标（例如椰子）和预测未来屏幕特征的潜在推理的潜在推理。在相同数量的潜在变量的情况下，增益来自于前瞻：仅对当前板进行编码的潜在变量几乎没有帮助，并且成功会随着测试时更多的前瞻步骤而增长。在记忆谜题中，与没有记忆的相同训练相比，记忆将成功率从 34% 提高到 72%，强化学习将更难的谜题从 60% 提升到 67%。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-10 (16 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-10
