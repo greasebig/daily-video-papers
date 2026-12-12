@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-12](papers/2026-12-12.md) - 1 papers
 - [2026-12-11](papers/2026-12-11.md) - 3 papers
 - [2026-12-10](papers/2026-12-10.md) - 2 papers
 - [2026-12-09](papers/2026-12-09.md) - 3 papers
@@ -144,6 +145,34 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-12 (1 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-12
+
+**Paper Count**: 1
+
+---
+
+## 1. The Hidden Gamma in SSIM: Contrasts and Contrast Thresholds behind a Pixel-Value Metric / SSIM 中的隐藏伽玛：像素值度量背后的对比度和对比度阈值
+
+**Date**: 2026-12-04 | **arXiv**: [2612.06758v1](http://arxiv.org/abs/2612.06758v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06758v1)
+
+**Categories**: eess.IV, cs.CV, cs.HC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+SSIM is computed on the pixel values, as the product of a mean factor and a variance factor. This~paper shows what the two factors compute in terms of the luminance of a display. The~mean factor compares the logarithms of the mean luminances of the reference and distorted patches. The variance factor compares their luminance contrasts against a contrast threshold. The threshold is the constant $K_2$ of SSIM, multiplied by the gamma of the display and divided by the mean pixel value relative to white. The gamma is the slope of its transfer characteristic on logarithmic axes. The same constant therefore sets different thresholds on different displays. We propose formulas for the constants that set the same contrast thresholds on every display: those that the constants of the SSIM paper set on an SDR display with white at $100$ cd/m$^2$. The formulas cover SDR displays of any peak luminance and black level, the SMPTE ST 2084 quantizer (PQ) and hybrid log-gamma (HLG). For HDR content, these formulas make SSIM significantly more accurate. On a public set of subjectively rated HDR images, they raise its rank correlation with the subjective scores from $0.660$ to $0.745$ on PQ values and from $0.654$ to $0.720$ on HLG values.
+
+SSIM 是根据像素值计算的，作为平均因子和方差因子的乘积。本文展示了这两个因素对显示器亮度的计算结果。平均因子比较参考块和失真块的平均亮度的对数。方差因子将它们的亮度对比度与对比度阈值进行比较。阈值是 SSIM 的常数 $K_2$，乘以显示器的伽玛值并除以相对于白色的平均像素值。伽玛是其传输特性在对数轴上的斜率。因此，相同的常数在不同的显示器上设置不同的阈值。我们提出了在每个显示器上设置相同对比度阈值的常数公式：SSIM 论文的常数在 SDR 显示器上设置，白色为 100$ cd/m$^2$。这些公式涵盖任何峰值亮度和黑电平的 SDR 显示器、SMPTE ST 2084 量化器 (PQ) 和混合对数伽玛 (HLG)。对于 HDR 内容，这些公式使 SSIM 更加准确。在一组公开的主观评分 HDR 图像上，他们将 PQ 值与主观分数的排名相关性从 0.660 美元提高到 0.745 美元，将 HLG 值从 0.654 美元提高到 0.720 美元。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-11 (3 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-11
