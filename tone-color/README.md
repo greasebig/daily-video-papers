@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-13](papers/2026-12-13.md) - 2 papers
 - [2026-12-12](papers/2026-12-12.md) - 1 papers
 - [2026-12-11](papers/2026-12-11.md) - 3 papers
 - [2026-12-10](papers/2026-12-10.md) - 2 papers
@@ -145,6 +146,50 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-13 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-13
+
+**Paper Count**: 2
+
+---
+
+## 1. EvECam: Joint Frame Synthesis and Exposure Fusion with Events and Video Diffusion / EvECam：结合事件和视频扩散的联合帧合成与曝光融合
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10375v1](http://arxiv.org/abs/2612.10375v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10375v1)
+
+**Categories**: eess.IV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present the first video diffusion model (VDM) that reconstructs high dynamic range (HDR) video jointly from sparse, alternating-exposure low dynamic range (LDR) keyframes and the event-camera measurements between them. This capture setup is attractive for applications requiring HDR video acquisition under limited frame rates or communication bandwidth. Existing event-based interpolation methods recover only LDR frames, while HDR video recovery methods either require dense frame observations or struggle to incorporate events effectively due to a lack of generative priors. We address these limitations by fine-tuning a pretrained video diffusion model conditioned on sparse LDR keyframes and intermediate events. We condition the VDM jointly on inputs from both modalities and introduce learned offsets to rotary positional embeddings to encode their modality and exposure. Training with randomized input configurations enables both interpolation and extrapolation, while joint denoising of overlapping windows supports generating long videos. We outperform existing baselines on two public HDR video datasets and demonstrate generalization without additional fine-tuning on real data captured using our custom-built hardware prototype.
+
+我们提出了首个视频扩散模型（VDM），该模型能够从稀疏的、交替曝光的低动态范围（LDR）关键帧以及它们之间的事件相机测量结果中，共同重建高动态范围（HDR）视频。对于在有限帧率或通信带宽下需要采集HDR视频的应用，这种采集设置具有吸引力。现有的基于事件的插值方法只能恢复LDR帧，而HDR视频恢复方法要么需要密集的帧观测，要么由于缺乏生成性先验知识而难以有效整合事件。我们通过对预训练的视频扩散模型进行微调来解决这些局限性，该模型以稀疏的LDR关键帧和中间事件为条件。我们将VDM共同以来自两种模态的输入为条件，并引入学习到的偏移量到旋转位置嵌入中，以编码它们的模态和曝光。使用随机输入配置进行训练，既可以实现插值，也可以实现外推，而重叠窗口的联合去噪则支持生成长视频。我们在两个公开的HDR视频数据集上优于现有基准，并展示了使用我们定制的硬件原型捕获的真实数据在无需额外微调的情况下实现泛化。
+
+</details>
+
+---
+
+## 2. Streaming across viewing conditions - The effect of viewing distance and display luminance on video quality / 跨观看条件流媒体——观看距离和显示器亮度对视频质量的影响
+
+**Date**: 2026-11-15 | **arXiv**: [2611.20226v1](http://arxiv.org/abs/2611.20226v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.20226v1)
+
+**Categories**: eess.IV, cs.CV, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The visibility of streamed video distortions is affected by the user's display and viewing conditions, such as their display's luminance or the viewing distance. Distortions become less visible at lower luminance levels or farther viewing distances. However, most image and video quality metrics assume fixed optimal display and viewing conditions, making them insensitive to the viewing conditions. In this work, we demonstrate how existing metrics can be adapted to account for both factors and compare such an adaptation with the metrics that natively model viewing conditions. First, we collected a new video quality dataset, HDR-VDC, which contains streaming distortions in 4K HDR videos. The dataset consists of 12 4K and 4 FHD HDR source video content, each distorted with AV1 encoding and Lanczos upscaling from a lower resolution. The quality loss due to the distortions was measured at two viewing distances, corresponding to 60 and 120 pixels per visual degree, and two display mean luminance levels, varying by a factor of 8 in terms of luminance. Next, we developed a pre-processing framework that lets us adapt many quality metrics so that they can evaluate content across the viewing distances and luminance levels. The framework employs a display model and perceptually uniform encoding, PU21, to account for the effect of display luminance, and perspective projection scaling (PPS) to account for the effect of viewing distance. We used the framework to compare the performance of 35 state-of-the-art metrics. This allowed us to identify a selection of existing quality metrics that can be effectively adapted to account for the viewing conditions.
+
+流媒体视频失真的可见性受到用户显示器和观看条件的影响，例如显示器的亮度或观看距离。在较低的亮度水平或较远的观看距离下，失真变得不那么明显。然而，大多数图像和视频质量指标都假定存在固定的最佳显示和观看条件，因此对观看条件不敏感。在本文中，我们展示了如何调整现有指标以同时考虑这两个因素，并将这种调整与原生建模观看条件的指标进行了比较。首先，我们收集了一个新的视频质量数据集HDR-VDC，其中包含4K HDR视频中的流式传输失真。该数据集包含 12 个 4K 和 4 个 FHD HDR 源视频内容，每个内容都经过 AV1 编码和从较低分辨率的 Lanczos 升频处理，从而产生失真。在两个观看距离（分别对应于每视觉度60像素和120像素）和两个显示平均亮度水平（亮度相差8倍）下测量了由于失真导致的质量损失。接下来，我们开发了一个预处理框架，使我们能够调整许多质量指标，以便它们可以评估不同观看距离和亮度水平下的内容。该框架采用显示器模型和感知均匀编码 PU21 来考虑显示器亮度的影响，并采用透视投影缩放 (PPS) 来考虑观看距离的影响。我们使用该框架比较了
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-12 (1 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-12
