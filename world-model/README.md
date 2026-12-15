@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-16](papers/2026-12-16.md) - 18 papers
 - [2026-12-11](papers/2026-12-11.md) - 17 papers
 - [2026-12-10](papers/2026-12-10.md) - 16 papers
 - [2026-12-09](papers/2026-12-09.md) - 20 papers
@@ -208,6 +209,310 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-16 (18 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-16
+
+**Paper Count**: 18
+
+---
+
+## 1. SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning / SuperSafe：通过约束强化学习实现安全的人形全身控制
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22962v1](http://arxiv.org/abs/2612.22962v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22962v1)
+
+**Categories**: cs.RO, cs.LG, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/
+
+通用且富有表现力的人形全身控制需要跟踪不同的人体运动，同时保持物理世界的安全。在这项工作中，我们提出了 SuperSafe，一种全身人形控制框架，它联合合成了安全跟踪策略及其候选前向不变量集作为安全证书。 SuperSafe 将人形运动跟踪表述为安全约束最优控制问题，并通过双层优化解决其题词形式。在内部问题中，我们通过可微的世界模型学习预算条件的跟踪策略。预算指定了为确保安全可能牺牲多少跟踪性能。在外部问题中，我们寻找最优预算。我们的实验表明，所提出的方法使得单一策略能够跟踪物理人形机器人上高度敏捷的人体运动，同时保持动态环境中的安全性。演示位于 https://supersafe- humanoid.github.io/
+
+</details>
+
+---
+
+## 2. Provenance Tracing for World Models: Was This Agent Trained in My World Model? / 世界模型的来源追踪：该代理是否在我的世界模型中接受过训练？
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22953v1](http://arxiv.org/abs/2612.22953v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22953v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents.
+
+世界模型已成为代理训练的基础环境，因为想象力的训练比收集昂贵的现实世界交互更有效。然而，没有现有的机制可以验证部署的代理是否源自特定的世界模型。我们提出了 DreamPrint，这是第一种将智能体追踪到它们所训练的世界模型的方法。我们通过将依赖于密钥的信号植入其中训练的智能体的策略来给世界模型加水印。稍后可以通过单独查询代理以确定代理是否在给定的世界模型中进行训练来恢复水印。为了嵌入水印，世界模型的所有者使用密钥来选择某些潜在状态（称为锚潜在状态），并将每个潜在锚与锚动作配对。每当代理在潜在锚点附近采取锚点操作时，世界模型就会略有偏差。通过普通的强化学习，代理吸收了对那些潜在变量附近的锚定动作的偏好。我们在五个最先进的世界模型中评估我们的方法，并以低误报率获得高检测率，同时保留标记代理的任务性能。
+
+</details>
+
+---
+
+## 3. Just-in-Time Worlds: An Agentic World Model That Grows Where You Go / 即时世界：无论你走到哪里，代理世界模型都会增长
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22951v1](http://arxiv.org/abs/2612.22951v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22951v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.
+
+我们的目标是创造一个不是预先创作的世界，而是随着用户的走到而不断成长的世界。这样一个即时世界必须在用户到达之前创建新区域，响应交互，并在当前视图之外不断发展。视频模型生成真实的细节，但不保留显式的世界状态来保存此类变化，而编码代理可以构建和更新显式的世界，但实际上无法实时建模每个表面和运动。将两者结合起来需要一个接口，代理可以足够快地构建以保持领先于用户，视频模型可以从中学习，但现有的代理（例如粗网格）在线构建速度很慢，并且与真实视频配对进行训练的成本很高。我们的主要见解是，智能体只需要指定对象级空间意图，将详细的几何形状、外观和运动留给视频先验。基于这一见解，我们提出了 JiT-World，这是一种通过 2D 盒子连接编码代理和流视频模型的代理世界模型。代理根据需要为 NPC 构建 3D 盒子和程序，世界引擎执行它们并将盒子在用户的相机下投影为 2D。视频模型从这些 2D 框中生成每个剪辑以及通过相机姿势检索的过去剪辑。由于可以从野外视频中跟踪 2D 框，因此视频模型无需昂贵的 3D 注释或场景重建即可学习这一点。实验表明，JiT-World 将按需世界构建、持续的用户和 NPC 交互以及视线外动态带入一个持续探索的世界，而视频模型和编码代理都无法单独实现这一目标。通过将世界构建和行为委托给编码代理，将视觉实现委托给视频模型，JiT-World 可以直接从这两个方面的未来进展中受益，更强大的代理可以构建更丰富、更具交互性的世界，而更强大的视频模型则可以使其更加真实。
+
+</details>
+
+---
+
+## 4. Operator Language Model: a world model of PDEs with the precision of numerical solvers / 算子语言模型：具有数值求解器精度的偏微分方程世界模型
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22806v1](http://arxiv.org/abs/2612.22806v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22806v1)
+
+**Categories**: cs.LG, cs.AI, math.NA, physics.comp-ph
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes itself by the characteristics of the equations without any labels. Since this space identifies the governing equation of each problem, OLM operates as a predictor-corrector: it returns a fast prediction, which a classical solver then corrects by imposing the identified equation, lowering the error from a few percent to as low as $10^{-11}$. This scheme can be read as a Bayesian update, in which the operator latent space is the prior over PDEs and the solver gives the posterior. As a result, OLM reaches solver precision at a small fraction of the time and cost of frontier LLM agents, identifies the equation even when it changes in time, recovers coupled fields that were never observed, and reconstructs experimental flows, from the wake of a cylinder to the motion of cerebrospinal fluid in the brain of a living mouse. These results suggest that AI for the physical world should embed its equations rather than only describe them, combining the reliability of numerical solvers with the accessibility of written descriptions and measurements.
+
+偏微分方程 (PDE) 表达了自然法则，它以多种形式传递给我们：书面描述、稀疏测量和示例解决方案。从这些形式中获得 PDE 解决方案需要专家或大型语言模型 (LLM) 为每个问题编写专用代码，这是一个成本高昂且容易出错的过程。在这里，我们介绍算子语言模型 (OLM)，这是一种偏微分方程的世界模型，可以直接从书面描述、稀疏测量或一些示例中获得 30 个方程族的解。 OLM 在联合嵌入预测架构 (JEPA) 下进行训练，学习一个算子潜在空间，该算子潜在空间通过方程的特征进行自我组织，无需任何标签。由于该空间识别每个问题的控制方程，OLM 充当预测校正器：它返回快速预测，然后经典求解器通过施加识别的方程来校正该预测，将误差从几个百分点降低到低至 10^{-11}$。该方案可以理解为贝叶斯更新，其中算子潜在空间是偏微分方程的先验，求解器给出后验。因此，OLM 以前沿 LLM 代理的一小部分时间和成本即可达到求解器精度，即使方程随时间变化也能识别，恢复从未观察到的耦合场，并重建实验流（从圆柱体的尾流到活体小鼠大脑中脑脊液的运动）。这些结果表明，物理世界的人工智能应该嵌入其方程，而不仅仅是描述它们，将数值求解器的可靠性与书面描述和测量的可访问性结合起来。
+
+</details>
+
+---
+
+## 5. Direct Text-Driven Humanoid Control as Motion Diffusion / 直接文本驱动的人形控制作为运动扩散
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22772v1](http://arxiv.org/abs/2612.22772v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22772v1)
+
+**Categories**: cs.CV, cs.GR, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment. We eliminate the separate tracking policy with DIRECT, training a direct text-driven humanoid controller in motion space as a motion diffusion model. Combining a denoising Transformer, a closed-loop proprioceptive action head, and a SuperMimic-style differentiable world model into one composite denoiser allows closed-loop actions to be learned implicitly without tracking teachers or action demonstrations. Operating in motion space further unlocks training and post-training in a pretrained motion representation space: frozen text-to-motion retrieval (TMR) perceptual and text-alignment supervision accelerates convergence by 3x in motion quality (FID) and over 5x in text alignment, while extending Representation Distribution Matching (RDM) to the motion domain enables teacher-free post-training for direct one-step generation from text. In practice, DIRECT cuts training compute by over 1,000x relative to two-stage pipelines while supporting both fast generation and zero-shot tracking. On BONES-SEED, one-step DIRECT substantially outperforms UniPhys and surpasses KIMODO + SONIC across train-only (156.6 vs. 205.4 FID; 72.7% vs. 58.5% whole-set R@3) and held-out evaluators (92.0% vs. 88.3% full-data and 87.3% vs. 86.2% test-only R@3). DIRECT also deploys zero-shot on a real Unitree G1 and extends to the physics-based SOMA character, while the zero-noise base model achieves 99.3% zero-shot tracking success with lower local pose error than SONIC (21.0 vs. 28.7 mm MPJPE).
+
+文本驱动的人形控制要么将运动生成器与单独的跟踪策略配对，要么通过教师模仿训练直接动作空间策略。这两种范式仍然依赖于单独训练的跟踪器，当无法跟踪计划时，会导致大量计算和语义退化，或者无法保证物理稳定性和文本对齐的模仿错误。我们使用 DIRECT 消除了单独的跟踪策略，在运动空间中训练直接文本驱动的人形控制器作为运动扩散模型。将降噪 Transformer、闭环本体感受动作头和 SuperMimic 风格的可微世界模型组合成一个复合降噪器，允许隐式学习闭环动作，而无需跟踪教师或动作演示。在运动空间中进行操作进一步解锁了预训练运动表示空间中的训练和后训练：冻结的文本到运动检索 (TMR) 感知和文本对齐监督将运动质量 (FID) 的收敛速度提高了 3 倍，文本对齐速度提高了 5 倍以上，同时将表示分布匹配 (RDM) 扩展到运动域，实现了无需教师的后训练，可直接从文本一步生成。在实践中，DIRECT 相对于两级管道将训练计算量减少了 1,000 倍以上，同时支持快速生成和零样本跟踪。在 BONES-SEED 上，one-step DIRECT 在仅训练（156.6 vs. 205.4 FID；72.7% vs. 58.5% 整组 R@3）和保留评估器（92.0% vs. 88.3% 全数据和 87.3% vs. 86.2% 仅测试）方面明显优于 UniPhys 并超越 KIMODO + SONIC R@3)。 DIRECT 还在真正的 Unitree G1 上部署了零镜头，并扩展到基于物理的 SOMA 角色，而零噪声基础模型实现了 99.3% 的零镜头跟踪成功率，且局部姿态误差低于 SONIC（21.0 与 28.7 mm MPJPE）。
+
+</details>
+
+---
+
+## 6. ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling / ReWAM：以表示为中心的世界动作建模分析的统一框架
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22746v1](http://arxiv.org/abs/2612.22746v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22746v1)
+
+**Categories**: cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through action recovery, appearance-agnostic world-action consistency, and planning, revealing aligned representation trends and an advantage for visual foundation representations. Within the same framework, we further compare world-action interaction paradigms and introduce a new method that directs world-prediction supervision to action generation during training while retaining action-only inference. ReWAM achieves strong planning performance, reaching 91.6 PDMS on navtest and 39.3 EPDMS on navhard. Its efficient variant retains 91.6 PDMS on navtest at 59 ms, 3.6x faster than inference with future-world generation.
+
+世界动作模型（WAM）学习未来场景动态以及自动驾驶的动作，但世界表征如何影响规划仍不清楚。我们提出了 ReWAM，一个用于研究世界表征如何塑造规划的统一框架。在通用架构下，ReWAM 跨 VAE 潜伏、视觉基础特征和驾驶特定 BEV 特征的九种表示实例化逆动力学模型、世界模型和世界动作模型，同时甚至使隐式基础潜伏可以作为视频进行视觉检查。我们通过动作恢复、与外观无关的世界动作一致性和规划逐步评估这些模型，揭示一致的表示趋势和视觉基础表示的优势。在同一框架内，我们进一步比较世界-动作交互范式，并引入一种新方法，将世界预测监督引导到训练期间的动作生成，同时保留仅动作推理。 ReWAM 实现了强大的规划性能，在 navtest 上达到 91.6 PDMS，在 navhard 上达到 39.3 EPDMS。其高效变体在 navtest 上以 59 毫秒的速度保留了 91.6 PDMS，比未来一代的推理速度快 3.6 倍。
+
+</details>
+
+---
+
+## 7. I-HWM: Identifiable Phase Space for Hamiltonian World Models / I-HWM：哈密顿世界模型的可识别相空间
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22529v1](http://arxiv.org/abs/2612.22529v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22529v1)
+
+**Categories**: cs.AI, cs.LG
+
+**Code**: https://github.com/Stellaris167/I-HWM.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models learn latent coordinates for prediction and control, whereas canonical Hamiltonian dynamics require position and momentum coordinates. Rotations, mixtures, and rescalings can preserve predictions while changing the Hamiltonian operator in the learned coordinates. Chart contraction and unobserved dynamics can also lower geometric losses without improving the physical vector field. We introduce an identifiable Hamiltonian world model (I-HWM) that anchors an exact-dimensional phase chart to observed configuration and velocity. It defines momentum through a positive-definite metric, fits a one-step port-Hamiltonian transition, and calibrates predicted velocity during training. Experiments on linear and nonlinear systems recover the physical vector field after coordinate identification. Across DreamSAC, TD-MPC2, and GIT-STORM, I-HWM improves return or motion prediction while using the native world-model representations. These architectures span latent imagination, model-predictive control, and Transformer-based visual dynamics, showing that the approach transfers across world models. Our code is available at https://github.com/Stellaris167/I-HWM.
+
+世界模型学习用于预测和控制的潜在坐标，而规范哈密顿动力学需要位置和动量坐标。旋转、混合和重新缩放可以保留预测，同时更改学习坐标中的哈密顿算子。图表收缩和未观察到的动态也可以在不改善物理矢量场的情况下降低几何损失。我们引入了一个可识别的哈密顿世界模型（I-HWM），它将精确维度的相图锚定到观察到的配置和速度。它通过正定度量定义动量，拟合一步端口哈密尔顿转变，并在训练期间校准预测速度。线性和非线性系统的实验在坐标识别后恢复物理矢量场。在 DreamSAC、TD-MPC2 和 GIT-STORM 中，I-HWM 在使用本机世界模型表示的同时改进了返回或运动预测。这些架构跨越潜在想象力、模型预测控制和基于 Transformer 的视觉动态，表明该方法可以跨世界模型转移。我们的代码可在 https://github.com/Stellaris167/I-HWM 获取。
+
+</details>
+
+---
+
+## 8. MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection / MRAS-WM：用于预测动作选择的冻结世界模型的测试时适应
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22378v1](http://arxiv.org/abs/2612.22378v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22378v1)
+
+**Categories**: cs.RO, cs.LG, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models (WMs) predict the effects of actions. In predictive action selection, as in generative predictive control (GPC), a WM ranks a frozen policy's action candidates by predicted outcomes, and the best is executed. Predictions err under a physics shift (changed friction or mass distribution) and through model mismatch even under the training physics. Both differ across candidates, so the ranking flips. We propose MRAS-WM, a test-time adaptation correcting WM predictions from executed action chunks alone, without retraining, exploration, or calibration. As in model reference adaptive systems (MRAS), the real system is the reference and the frozen WM with a linear corrector the adjustable model. Its parameters are shared across candidates and its regressors depend on each candidate's contact geometry, so one executed candidate corrects all candidates differently. In simulated pushing, it lowered the ranking regret of GPC in all 30 conditions (by 38%) and out-ranked the same corrector calibrated offline, at nearly equal coverage. On a UR3e with payload and friction changes, maximum coverage rose from 0.70 to 0.81, and more trials reached high coverage within the same time. Project page: https://mras-wm.github.io/
+
+世界模型 (WM) 预测行动的效果。在预测动作选择中，就像在生成预测控制 (GPC) 中一样，WM 根据预测结果对冻结策略的候选动作进行排名，并执行最好的动作。即使在训练物理条件下，由于物理变化（摩擦力或质量分布改变）以及模型不匹配，预测也会出错。两者在候选人之间有所不同，因此排名会发生翻转。我们提出了 MRAS-WM，一种测试时自适应，仅根据执行的动作块校正 WM 预测，无需重新训练、探索或校准。与模型参考自适应系统 (MRAS) 一样，真实系统是参考系统，带有线性校正器的冻结 WM 是可调节模型。其参数在候选者之间共享，其回归量取决于每个候选者的接触几何形状，因此一个执行的候选者以不同的方式纠正所有候选者。在模拟推送中，它在所有 30 种条件下降低了 GPC 的排名遗憾（降低了 38%），并且在几乎相同的覆盖率下，排名超过了离线校准的相同校正器。在改变有效负载和摩擦力的 UR3e 上，最大覆盖范围从 0.70 上升到 0.81，并且更多的试验在同一时间内达到了高覆盖范围。项目页面：https://mras-wm.github.io/
+
+</details>
+
+---
+
+## 9. Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning / Drift-JEPA：用于长视野视觉规划的漂移感知联合嵌入预测世界模型
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22331v1](http://arxiv.org/abs/2612.22331v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22331v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Action-conditioned latent world models enable visual planning without pixel reconstruction, but their long-horizon predictions suffer from a mismatch between training and autoregressive inference. The predictor is trained on clean encoder features and must then consume its own increasingly drifted predictions during planning. This mismatch causes errors to accumulate throughout autoregressive rollouts, preventing accurate prediction of distant future states. To address this problem, we present Drift-JEPA, a drift-aware latent world model for robust long-horizon prediction. Drift-JEPA combines a drift experience pool that captures model-specific self-conditioning drift with a drift risk estimator that identifies state-dependent vulnerabilities from the current context and actions. The recovery training built on these two components further teaches the predictor to forecast future states from observations affected by autoregressive drift, thereby reducing cumulative error during long-horizon autoregressive inference and improving future-prediction accuracy. As a result, Drift-JEPA substantially improves inference-time planning success across six goal-conditioned navigation and manipulation tasks while retaining the same planner and adding no inference-time module.
+
+动作条件潜在世界模型无需像素重建即可实现视觉规划，但其长期预测会受到训练和自回归推理之间不匹配的影响。预测器接受干净编码器特征的训练，然后必须在规划过程中消耗其自身日益漂移的预测。这种不匹配会导致错误在自回归部署过程中累积，从而无法准确预测遥远的未来状态。为了解决这个问题，我们提出了 Drift-JEPA，这是一种用于稳健的长范围预测的漂移感知潜在世界模型。 Drift-JEPA 将捕获特定于模型的自调节漂移的漂移经验池与从当前上下文和操作中识别与状态相关的漏洞的漂移风险估计器相结合。基于这两个组件的恢复训练进一步教会预测器根据受自回归漂移影响的观测来预测未来状态，从而减少长范围自回归推理期间的累积误差并提高未来预测的准确性。因此，Drift-JEPA 显着提高了六个目标条件导航和操作任务的推理时间规划成功率，同时保留相同的规划器并且不添加推理时间模块。
+
+</details>
+
+---
+
+## 10. Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models / 从模仿开始规划：JEPA 世界模型的缓慢特征和符合政策的数据
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22322v1](http://arxiv.org/abs/2612.22322v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22322v1)
+
+**Categories**: cs.LG, cs.RO
+
+**Code**: https://github.com/rzh-98/planning-from-imitation.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint-embedding predictive architecture (JEPA) world models learn latent dynamics from offline trajectories without reconstruction, and reach a goal by searching for actions whose predicted embedding approaches the goal embedding. However, the same trajectories can also train a goal-conditioned imitation policy without search, and the standard protocol does not show in which cases planning outperforms such a policy. In experiments with LeWM on four tasks, we observe that imitation can outperform the planner by a wide margin under this protocol, in which the start and the goal lie on one training trajectory; on PushT, both fail on most episodes once the goal is taken from another trajectory, where planning is expected to help. We attribute these failures to two problems: the latent $L_2$ distance saturates beyond a short range and provides no search direction toward distant goals, and the learned predictor is optimistic about the plans that the search selects. To address both problems, we propose Planning from Imitation, a planner that initializes its search from the imitation policy, scores plans with a closed-form slow-feature distance on the frozen latent, and refines its predictor and policy on its own trajectories. At the planning cost of LeWM, it solves 84.6% of official and 59.4% of cross-trajectory goals on PushT, against 69.8% and 8.2% for imitation trained on the same data; it outperforms imitation in every PushT setting and is the best planner in every PushT and Cube setting. Code is available at https://github.com/rzh-98/planning-from-imitation.
+
+联合嵌入预测架构（JEPA）世界模型无需重建即可从离线轨迹中学习潜在动态，并通过搜索预测嵌入接近目标嵌入的动作来达到目标​​。然而，相同的轨迹也可以在不进行搜索的情况下训练目标条件模仿策略，并且标准协议没有显示在哪些情况下规划优于此类策略。在 LeWM 的四项任务实验中，我们观察到，在该协议下，模仿可以大幅优于规划器，其中起点和目标位于同一个训练轨迹上；在 PushT 上，一旦目标偏离了另一个轨迹（预计规划会有所帮助），大多数情况下两者都会失败。我们将这些失败归因于两个问题：潜在的 $L_2$ 距离在短范围之外饱和，并且没有提供朝向遥远目标的搜索方向，并且学习的预测器对搜索选择的计划持乐观态度。为了解决这两个问题，我们提出了模仿规划，这是一种规划器，它从模仿策略中初始化搜索，在冻结潜在变量上使用封闭形式的慢特征距离对计划进行评分，并根据自己的轨迹细化其预测器和策略。在 LeWM 的规划成本下，它解决了 PushT 上 84.6% 的官方目标和 59.4% 的跨轨迹目标，而在相同数据上训练的模仿则分别为 69.8% 和 8.2%；它在每个 PushT 设置中都优于模仿，并且是每个 PushT 和 Cube 设置中的最佳规划器。代码可在 https://github.com/rzh-98/planning-from-imitation 获取。
+
+</details>
+
+---
+
+## 11. When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials / 患者模型何时可以支持虚拟控制臂？ 72 项肿瘤学试验的世界模型和临床语言模型
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22219v1](http://arxiv.org/abs/2612.22219v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22219v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy. We propose a patient world model that simulates monthly laboratory values, progression and death. We combine it with a hybrid design in which a few real controls correct the risk level of the model. We test both on public oncology trials from Project Data Sphere. The data cover 72 trials (43,793 patients), each hidden from training, and ten randomized trials among them provide the real hazard ratios. We further perform zero-shot testing on R0, a 4B-parameter clinical language model pretrained on IQVIA patient health records that contain no clinical-trial data. As a fully virtual control, the world model gives the most accurate hazard ratios for progression-free survival (median bias 0.098 against 0.327 for gradient boosting). With 10% of the real controls, its 95% intervals are 26% narrower than with these controls alone, the bias is lower, and coverage is 100%. Without fine-tuning, R0 ranks patients by overall survival as well as the models trained on the trials, and its intervals in the hybrid design are 11% narrower. A patient model can thus sharpen the estimate of a treatment effect when only a few randomized controls are available.
+
+在试验早期，很少有对照患者可用，但治疗效果仍需估计。在本文中，我们研究了患者模型中的虚拟对照患者何时能提供可靠的治疗效果。我们根据试验的风险比而不是患者水平的准确性来判断它们。我们提出了一个模拟每月实验室值、进展和死亡的患者世界模型。我们将其与混合设计相结合，其中一些实际控制可以纠正模型的风险级别。我们在 Project Data Sphere 的公共肿瘤学试验中对这两种方法进行了测试。数据涵盖 72 项试验（43,793 名患者），每项试验都隐藏在训练中，其中 10 项随机试验提供了真实的风险比。我们进一步对 R0 进行零样本测试，R0 是一种 4B 参数临床语言模型，根据不包含临床试验数据的 IQVIA 患者健康记录进行预训练。作为完全虚拟的对照，世界模型给出了最准确的无进展生存风险比（梯度提升的中位偏差为 0.098，相对于 0.327）。使用 10% 的真实对照，其 95% 区间比单独使用这些对照窄 26%，偏差较低，覆盖率为 100%。在不进行微调的情况下，R0 根据总体生存率以及试验中训练的模型对患者进行排名，并且混合设计中的区间缩小了 11%。因此，当只有少数随机对照可用时，患者模型可以提高治疗效果的估计。
+
+</details>
+
+---
+
+## 12. A World-modelling Account of Long-term Theory of Mind in Humans and Machines / 人类和机器长期心理理论的世界模型解释
+
+**Date**: 2026-12-14 | **arXiv**: [2612.22006v1](http://arxiv.org/abs/2612.22006v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.22006v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Social coordination depends on tracking what others learn about the world and about one another. How accumulated social experience supports accurate and efficient judgements about other minds remains unclear. Here we investigate long-term theory of mind in people and language models across evolving social interactions. Even at a fixed order of attribution, language models are less accurate when they must combine more perspectives, and competing information further disrupts their judgements. By formulating world modelling and mental-state inference as sequential state estimation, we derive a cognitively inspired mental world model that continually updates a structured memory of others' perspectives. Reusing the memory improves accuracy and token efficiency across representative open and proprietary language models, with accuracy gains extending to multi-party conversations, human-authored dialogue and multi-agent gameplay. With the same base model, accuracy rises from 69.4% to 98.6% while token use per question falls by 72%. In a human pilot, participants who spontaneously record each update and its audience, mirroring the model's memory structure, outperform their peers on higher-order questions. Given a completed record, participants who filter evidence one perspective at a time, following the model's procedure, likewise outperform their peers. These findings provide a computational basis for understanding and building social intelligence, linking what individuals learn about other minds to what they can achieve collectively.
+
+社会协调取决于跟踪其他人对世界和彼此的了解。积累的社会经验如何支持对他人思想的准确有效的判断仍不清楚。在这里，我们研究了不断发展的社会互动中人们和语言模型的长期心理理论。即使在固定的归因顺序下，语言模型在必须结合更多观点时也不太准确，并且竞争信息进一步扰乱了他们的判断。通过将世界建模和心理状态推断制定为顺序状态估计，我们得出了一个受认知启发的心理世界模型，该模型不断更新他人观点的结构化记忆。重用内存可以提高代表性开放和专有语言模型的准确性和令牌效率，并将准确性增益扩展到多方对话、人工编写的对话和多代理游戏。使用相同的基本模型，准确率从 69.4% 上升到 98.6%，而每个问题的令牌使用量下降 72%。在人类飞行员中，自发记录每次更新及其受众（反映模型的记忆结构）的参与者在高阶问题上的表现优于同行。给定完整的记录，按照模型的程序一次过滤一个观点的证据的参与者同样会优于他们的同龄人。这些发现为理解和建立社会智能提供了计算基础，将个人对他人思想的了解与他们可以集体实现的目标联系起来。
+
+</details>
+
+---
+
+## 13. Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin / 物理感知世界模型和分组 MPPI 控制可实现辊道窑物理孪生中的产品烧制质量
+
+**Date**: 2026-12-14 | **arXiv**: [2612.21472v1](http://arxiv.org/abs/2612.21472v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.21472v1)
+
+**Categories**: cs.RO, cs.LG, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Industrial roller kilns exhibit strong multi-zone coupling, large thermal inertia, and unobservable internal product states, so conventional zone-wise PID controllers tracking fixed gas setpoints cannot directly optimize product firing quality. We propose a closed-loop framework combining a lightweight physics-aware spatio-temporal world model with grouped Model Predictive Path Integral (MPPI) control, evaluated on a 20-zone mechanistic kiln physics twin. The world model (617,417 trainable parameters) integrates a structured physical transport attention bias, a multi-scale 800 s horizon (terminal RMSE 5.22 K), and a three-head bootstrap ensemble whose uncalibrated dispersion penalizes out-of-distribution rollouts. Using 28-dimensional grouped temporal splines, the controller steers the slab core temperature, estimated by a mismatched two-node Eulerian soft sensor, into [1237.94, 1267.94] K while penalizing thermal gradients, gas excursions, and control jitter. Across n = 10 independent seeds with common random numbers, WM-MPPI reaches 0.787 +/- 0.088 core-window occupancy (inner-margin band 0.613 +/- 0.096, zero over-firing) vs. 0.649 (gas PID), 0.718 (cascade PID), and 0.695 (LQ-MPC), and cuts gradient exceedance gap44 to 0.51 K*min (98.0%-99.5% reduction, aided by a conservative soft-sensor bias), with per-metric Holm-corrected Wilcoxon p_holm = 0.0059 (m = 3), zero gas violations, no significant energy difference detected (p_holm = 0.1934, shifts < 0.4%), and a shared 8/10 hard-constraint pass rate across all arms (two extreme fuel-drift seeds). Gradient bias calibration yields 0/3 gate support yet exposes a core-gradient-gas physical trade-off. On a 4 GB GPU (K = 256), P99 latency is 4.64 s end-to-end and 5.29-5.85 s under synchronized profiling (1.7x-2.2x margin in the 10 s cycle). All results are simulation-only and not plant-ready.
+
+工业辊道窑具有较强的多区域耦合、较大的热惯性和不可观察的内部产品状态，因此跟踪固定气体设定值的传统分区PID控制器无法直接优化产品烧成质量。我们提出了一个闭环框架，将轻量级物理感知时空世界模型与分组模型预测路径积分 (MPPI) 控制相结合，并在 20 区机械窑物理孪生上进行评估。世界模型（617,417 个可训练参数）集成了结构化物理传输注意力偏差、多尺度 800 秒视野（最终 RMSE 5.22 K）和三头引导集成，其未校准的色散会惩罚分布外的推出。使用 28 维分组时间样条，控制器将由不匹配的两节点欧拉软传感器估计的板坯核心温度控制为 [1237.94, 1267.94] K，同时惩罚热梯度、气体偏移和控制抖动。在 n = 10 个具有公共随机数的独立种子中，WM-MPPI 达到 0.787 +/- 0.088 核心窗口占用率（内边缘带 0.613 +/- 0.096，零过射），而 0.649（气体 PID）、0.718（级联 PID）和 0.695（LQ-MPC），并减少了梯度超出间隙44至0.51 K*min（98.0%-99.5%减少，由保守的软传感器偏差辅助），每度量Holm校正的Wilcoxon p_holm = 0.0059（m = 3），零气体违规，未检测到显着的能量差异（p_holm = 0.1934，位移<0.4%），以及共享的8/10硬约束通过率所有武器（两个极端燃料漂移种子）。梯度偏差校准产生 0/3 门支持，但暴露了核心-梯度-气体物理权衡。在 4 GB GPU (K = 256) 上，P99 端到端延迟为 4.64 秒，同步分析时为 5.29-5.85 秒（10 秒周期中的裕度为 1.7 倍至 2.2 倍）。所有结果仅供模拟，不可用于工厂。
+
+</details>
+
+---
+
+## 14. WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them / WorldEdit：代理编辑权重，可微分的世界模型检查并细化它们
+
+**Date**: 2026-12-14 | **arXiv**: [2612.21440v1](http://arxiv.org/abs/2612.21440v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.21440v1)
+
+**Categories**: cs.AI, cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A control policy trained on one robot usually fails on a changed one. Two recent ideas repair such a policy from opposite ends: language-model agents that edit its weights, and gradient-based optimisation through a learned, differentiable world model. WorldEdit combines them. Agents write short edit programs for the source policy. A world model, relabelled from the source robot and fine-tuned on twenty seconds of target data, checks their hypotheses about the target's interface without a simulator step, ranks every program in imagination, and supplies gradients. We move a Unitree Go2 walking policy to eight changed quadrupeds in MuJoCo with 30,000 simulator steps per run. After a third of that budget WorldEdit reaches 70% of the source return, against at most 50% for agents alone, gradient loops alone, CMA-ES and a random-edit control; a replication on fresh seeds, read by rules fixed in advance, reproduced all five claims it tested. Not everything holds up: given the whole budget, training from scratch catches up (90% against 85%), on pure changes of dynamics random programs do as well as the agents, and one mixed target defeats the method in most runs. Unchanged on a Unitree G1 humanoid (six targets), WorldEdit reaches 61% after a third of the budget and 87% at its end (other methods: at most 33% and 35%). On a Sharpa Wave dexterous hand with 22 joints that turns an object in its fingers (seven targets) it reaches 62% and 79% (other methods: at most 49% and 62%), restores the source return on both interface targets in every run, and fails on an object of another shape. A brief side check found that the unchanged code also runs on four small systems that are not robots. All experiments are small and in simulation.
+
+在一台机器人上训练的控制策略通常会在更换后的机器人上失败。最近的两个想法从相反的两端修复了这样的策略：编辑其权重的语言模型代理，以及通过学习的、可微的世界模型进行基于梯度的优化。 WorldEdit 将它们结合起来。代理为源策略编写简短的编辑程序。一个世界模型，从源机器人重新标记，并根据二十秒的目标数据进行微调，无需模拟器步骤即可检查他们对目标界面的假设，对想象中的每个程序进行排名，并提供梯度。我们将 Unitree Go2 步行策略转移到 MuJoCo 中的 8 个已更改的四足动物上，每次运行 30,000 个模拟器步。在预算的三分之一之后，WorldEdit 达到了 70% 的源回报，而单独代理、单独梯度循环、CMA-ES 和随机编辑控件最多只能达到 50%；对新鲜种子的复制，按照预先确定的规则进行阅读，复制了它测试的所有五种说法。并非一切都成立：考虑到整个预算，从头开始训练可以赶上（90% 对 85%），在动态的纯粹变化上，随机程序的表现与代理一样好，并且在大多数运行中，一个混合目标击败了该方法。在 Unitree G1 人形机器人（六个目标）上保持不变，WorldEdit 在预算三分之一后达到 61%，在结束时达到 87%（其他方法：最多 33% 和 35%）。在具有 22 个关节的 Sharpa Wave 灵巧手上，用手指转动物体（七个目标）时，它达到 62% 和 79%（其他方法：最多 49% 和 62%），在每次运行中恢复两个界面目标上的源返回，并在其他形状的物体上失败。简短的侧面检查发现，未更改的代码也可以在四个非机器人的小系统上运行。所有实验都是小型的并且是模拟的。
+
+</details>
+
+---
+
+## 15. From Pixels to Structure: Compact State-Space Memory for Video World Models / 从像素到结构：视频世界模型的紧凑状态空间存储器
+
+**Date**: 2026-12-14 | **arXiv**: [2612.21326v1](http://arxiv.org/abs/2612.21326v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.21326v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video world models predicting agent views should have effective memory of the space. Past image views offer abundant visual evidence for the world but each capturing only a partial view, requiring the world model to extract the underlying shared environment: its layout, appearance, and geometry: these are naturally compacted. However, existing DiT-based world models might be limited by transformer algorithm capacity, with no prior designed for such compact nature. A question comes: can these models be augmented with light and compressed representations that offer extracted and useful information about the environment? We introduce state-space memory to learn such an accumulated representation implicitly and use it to condition a diffusion world model alongside visual context. Context frames provide detailed visual evidence, while state-space memory learns to represent the underlying environment structure shared across views. We evaluate our approach across video world modeling settings and observe improved generation quality. These findings point toward video world models that learn to remember the shared world behind their observations, motivating memory representations grounded in the underlying structure of visual experience.
+
+预测代理视图的视频世界模型应该对空间具有有效的记忆。过去的图像视图为世界提供了丰富的视觉证据，但每个图像仅捕获部分视图，需要世界模型提取底层共享环境：其布局、外观和几何形状：这些都是自然压缩的。然而，现有的基于 DiT 的世界模型可能会受到 Transformer 算法容量的限制，并且之前没有针对这种紧凑性质进行设计。问题来了：这些模型是否可以通过轻量和压缩的表示来增强，以提供有关环境的提取的有用信息？我们引入状态空间记忆来隐式地学习这种累积的表示，并用它来调节扩散世界模型和视觉上下文。上下文框架提供详细的视觉证据，而状态空间记忆则学习表示跨视图共享的底层环境结构。我们在视频世界建模设置中评估我们的方法，并观察生成质量的提高。这些发现指出视频世界模型可以学习记住观察背后的共享世界，激发基于视觉体验底层结构的记忆表征。
+
+</details>
+
+---
+
+## 16. Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models / 不要从一端射击：《冰雪奇缘》JEPA 世界模型的赛前规划器
+
+**Date**: 2026-12-14 | **arXiv**: [2612.21260v1](http://arxiv.org/abs/2612.21260v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.21260v1)
+
+**Categories**: cs.RO, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Pretrained JEPA world models predict latent dynamics accurately, yet planning with them fails on long-horizon tasks that require a detour. The cause lies in how planning is posed: existing planners fix only the current state and push the predicted future toward the goal, but latent distance does not measure reachability, so paths that must first move away from the goal lose to staying stuck at the obstacle. Fixing both the current state and the goal removes this bias but raises a harder question: in a frozen, unlabeled latent space, which transitions can actually be executed? We introduce Preplay, a planner built around a world-model-consistent feasibility test: a lightweight inverse dynamics model proposes the action for a latent step, and the frozen world model verifies whether it reaches its target. This one test lets Preplay stitch training trajectories into a graph of executable transitions, plan without backpropagating through the world model, and detect and replan around obstacles that are invisible in the image, using a single planner configuration shared across all environments and world models. Across four benchmarks and two families of world models, Preplay raises long-detour success from 8.0% to 85.0% with about 1,400x fewer world-model calls than sampling-based planning, outperforms a planner trained jointly with its world model, and lifts success under invisible obstacles from near zero to up to 66%.
+
+预训练的 JEPA 世界模型可以准确预测潜在动态，但使用它们进行规划却无法完成需要绕道而行的长期任务。原因在于规划的提出方式：现有的规划者仅修复当前状态并将预测的未来推向目标，但潜在距离并不能衡量可达性，因此必须首先远离目标的路径会因为停留在障碍物上而失败。修复当前状态和目标可以消除这种偏差，但提出了一个更难的问题：在冻结的、未标记的潜在空间中，哪些转换实际上可以执行？我们介绍 Preplay，一个围绕世界模型一致的可行性测试构建的规划器：轻量级逆动力学模型提出潜在步骤的操作，冻结的世界模型验证它是否达到目标。这一测试让 Preplay 将训练轨迹拼接成可执行转换图，在不通过世界模型反向传播的情况下进行规划，并使用在所有环境和世界模型中共享的单一规划器配置来检测和重新规划图像中不可见的障碍物。在四个基准和两个世界模型系列中，Preplay 将长绕道成功率从 8.0% 提高到 85.0%，世界模型调用次数比基于采样的规划少约 1,400 倍，优于与其世界模型联合训练的规划器，并将隐形障碍下的成功率从接近零提升到高达 66%。
+
+</details>
+
+---
+
+## 17. I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens / I-WAM：使用监督交互令牌从人类视频中进行数据高效的上下文学习
+
+**Date**: 2026-12-13 | **arXiv**: [2612.21000v1](http://arxiv.org/abs/2612.21000v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.21000v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the interaction region (hand and object locations and appearances), interaction state (binary hand opening), and interaction relation (pairwise relative positions and their temporal changes). Each token group is trained with a dedicated auxiliary head using labels generated automatically from paired recordings, requiring no manual annotation. Conditioned on these global tokens together with progress-aligned local demonstration frames, the world model predicts robot dynamics and decodes closed-loop actions. To encourage reliance on cross-embodiment prompts, we use a progressive training schedule that transitions from robot to human prompts, masks the demonstrator's hand, up-weights contact regions, and swaps demonstrations across target locations, so deployment requires only a single human RGB video. Main training uses approximately 4.4K paired human-robot videos with no extra robot trajectories. After shared platform-specific post-training, I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos; removing interaction supervision lowers success by 18.4 points, with larger drops as paired data shrinks. On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks.
+
+上下文中的机器人模仿要求策略在其自己的工作空间内执行单个人类视频中显示的操作任务，而无需在测试时更新权重。当前的世界动作模型直接以原始人类视频为条件，并且仅通过未来帧和动作损失间接推断所展示的交互，这迫使它们依赖于大型机器人预训练语料库和广泛的人机配对数据集。我们引入了 I-WAM，这是一种明确监督这些交互的世界行动模型。在给出人类演示的情况下，I-WAM 提取涵盖交互区域（手和物体位置和外观）、交互状态（二进制手张开）和交互关系（成对相对位置及其时间变化）的结构化标记。每个标记组都使用专用辅助头进行训练，使用从配对录音自动生成的标签，无需手动注释。以这些全局令牌以及与进度一致的本地演示框架为条件，世界模型可以预测机器人动力学并解码闭环动作。为了鼓励对跨实体提示的依赖，我们使用渐进式训练计划，从机器人提示过渡到人类提示，遮盖演示者的手，增加接触区域的权重，并在目标位置之间交换演示，因此部署只需要一个人类 RGB 视频。主要训练使用大约 4.4K 配对的人机视频，没有额外的机器人轨迹。经过共享平台特定的后期训练后，I-WAM 在由录制的人类视频提示的未见过的 RoboTwin 2.0 任务上取得了 51.7% 的成功率；取消交互监督会使成功率降低 18.4 个百分点，并且随着配对数据的缩小，下降幅度会更大。在实体机器人上，I-WAM 在 10 项看不见的操作任务中平均成功率达到 57.4%。
+
+</details>
+
+---
+
+## 18. Can a Driving World Model Take Both Exits? Shortcut Certificates, Interaction Thresholds, and Observer Error / 驾驶世界模型可以同时选择两种出口吗？快捷方式证书、交互阈值和观察者错误
+
+**Date**: 2026-12-13 | **arXiv**: [2612.20678v1](http://arxiv.org/abs/2612.20678v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.20678v1)
+
+**Categories**: cs.CV, cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+If a driving model takes either exit on request, did it need to see the road? A camera-blind rule solves all 60 paired histories at every travel distance from 29.67 to 82.49 metres. We test which inputs a task requires, which interactions its scores imply, and how motion is measured. The same limit applies at both ends. Identical detections with opposite targets defeat every deterministic box-only predictor on all 70 public sites. At two night sites the fitted motion record is identical for a drive and its stationary replay, defeating every deterministic reader of that record. Between these limits we derive sharp thresholds for ruling out additive explanations and for passing all four decisions when either branch can be blocked. Editing Vista films after generation exposes a trade-off. A temporal median reduces binary changes from 46 to 17 of 280, yet falsely rules out a monotone response to a sum at 20 sites versus 17. It eliminates 44 false crossings on 70 frozen cameras while misses on real drives rise from 3 to 9. Together, these bounds define a three-stage counterfactual identifiability audit separating channel sufficiency, decision interaction, and observer reliability.
+
+如果驾驶模型根据要求选择任一出口，它是否需要看到道路？相机盲规则可解决从 29.67 米到 82.49 米的每个行驶距离的所有 60 条配对历史记录。我们测试任务需要哪些输入、其分数暗示哪些交互以及如何测量运动。两端均适用相同的限制。具有相反目标的相同检测击败了所有 70 个公共站点上的每个确定性仅框预测器。在两个夜间地点，安装的运动记录对于驱动器及其静态重放来说是相同的，击败了该记录的每个确定性读取器。在这些限制之间，我们得出了明确的阈值，用于排除附加解释，并在任一分支可以被阻止时通过所有四个决策。一代又一代地编辑 Vista 电影暴露了一种权衡。时间中位数将 280 个站点中的二进制变化从 46 个减少到 17 个，但错误地排除了 20 个站点对 17 个站点的总和的单调响应。它消除了 70 个冻结摄像机上的 44 个错误交叉，而真实驱动器上的缺失从 3 个增加到 9 个。这些边界共同定义了一个三阶段的反事实可识别性审核，将通道充足性、决策交互和观察者可靠性分开。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-11 (17 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-11
