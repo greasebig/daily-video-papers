@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-17](papers/2026-12-17.md) - 3 papers
 - [2026-12-16](papers/2026-12-16.md) - 2 papers
 - [2026-12-14](papers/2026-12-14.md) - 5 papers
 - [2026-12-13](papers/2026-12-13.md) - 2 papers
@@ -148,6 +149,68 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-17 (3 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-17
+
+**Paper Count**: 3
+
+---
+
+## 1. A Benchmark and Physics-Aware Framework for Joint UAV Low-Light Enhancement and Deblurring with Flight-State Priors / 用于联合无人机弱光增强和飞行状态先验去模糊的基准和物理感知框架
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26193v1](http://arxiv.org/abs/2612.26193v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26193v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Low-light UAV imaging couples insufficient illumination with motion blur, as longer exposures amplify motion blur and produce spatially varying blur governed by viewing geometry and flight states. Despite advances in joint low-light enhancement and deblurring, UAV-specific benchmarks remain scarce, and existing restoration methods largely overlook readily available flight states. We introduce UAV-DarkBlur, the first benchmark for joint low-light enhancement and deblurring of UAV images with frame-aligned flight logs. It comprises 20,901 synthetic image pairs and 1,048 real images covering diverse scenes and flight conditions. Building on this benchmark, we propose UAV-DBIR, a lightweight physics-aware network combining frequency-aware enhancement with flight-state-guided deblurring. Its Dual-Band Amplitude Modulator (DBAM) independently adjusts global luminance and local contrast, followed by low-rank denoising to suppress amplified noise. For deblurring, flight-state parameters inform a directional blur kernel set and image-specific geometry maps encoding depth-dependent translational and position-dependent rotational image motion. These complementary priors guide spatially adaptive inverse filtering through a Geometry Kernel Modulator (GKM). Experiments demonstrate superior restoration on the synthetic subset with the fewest parameters among the compared state-of-the-art methods, alongside competitive restoration on real captures. Improved downstream vehicle detection further supports flight-state-guided restoration as a new paradigm for UAV vision.
+
+低光无人机成像将照明不足与运动模糊结合起来，因为较长的曝光会放大运动模糊并产生受观看几何形状和飞行状态控制的空间变化的模糊。尽管在联合弱光增强和去模糊方面取得了进展，但无人机特定的基准仍然稀缺，并且现有的恢复方法在很大程度上忽略了现成的飞行状态。我们推出了 UAV-DarkBlur，这是第一个利用帧对齐飞行日志对无人机图像进行联合低光增强和去模糊的基准。它包含 20,901 个合成图像对和 1,048 个真实图像，涵盖不同的场景和飞行条件。在此基准的基础上，我们提出了 UAV-DBIR，这是一种轻量级物理感知网络，将频率感知增强与飞行状态引导去模糊相结合。其双频带幅度调制器 (DBAM) 独立调整全局亮度和局部对比度，然后进行低阶降噪以抑制放大的噪声。对于去模糊，飞行状态参数通知方向模糊内核集和编码依赖于深度的平移和依赖于位置的旋转图像运动的图像特定的几何图。这些互补的先验通过几何核调制器 (GKM) 指导空间自适应逆滤波。实验表明，在比较最先进的方法中，以最少的参数对合成子集进行了出色的恢复，同时对真实捕获进行了竞争性恢复。改进的下游车辆检测进一步支持飞行状态引导恢复作为无人机视觉的新范例。
+
+</details>
+
+---
+
+## 2. DTS2: A Decoupled Two-Stage Semantic Alignment Framework for Nighttime Infrared and Visible Image Fusion / DTS2：用于夜间红外和可见光图像融合的解耦两级语义对齐框架
+
+**Date**: 2026-12-16 | **arXiv**: [2612.25844v1](http://arxiv.org/abs/2612.25844v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.25844v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/Vegetvigbird/DTS2
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Constrained by the scarcity of paired low-light and normal-light images in the infrared and visible image fusion domain, existing nighttime image fusion methods often rely on unsupervised strategies, frequently leading to color distortion and detail loss. To address this issue, We propose a Decoupled Two-Stage Semantic Alignment Framework. First, we design a Decoupled Two-Stage Semantic Alignment mechanism (DTS2). In Stage 1, a visible encoder is trained on low-light enhancement datasets to restore details and suppress darkness. In Stage 2, an infrared encoder and a fusion decoder are trained to integrate thermal radiation and complementary features. During inference, these components are cascaded into an end-to-end model, enabling simultaneous enhancement and fusion without paired data. Furthermore, we introduce a Multi-Scale Texture Refinement Module (MSTRM) and a Darkness-Aware Feature Enhancement Module (DAFEM) to improve texture contrast and dark-region details. Extensive experiments demonstrate that our method achieves superior performance, outperforming state-of-the-art algorithms across multiple metrics. The code will be available at \href{https://github.com/Vegetvigbird/DTS2}
+
+受红外和可见光图像融合领域中配对低光和正常光图像稀缺的限制，现有的夜间图像融合方法通常依赖于无监督策略，经常导致颜色失真和细节丢失。为了解决这个问题，我们提出了一个解耦的两阶段语义对齐框架。首先，我们设计了一种解耦两阶段语义对齐机制（DTS2）。在第一阶段，可见光编码器在低光增强数据集上进行训练，以恢复细节并抑制黑暗。在第二阶段，红外编码器和融合解码器经过训练以集成热辐射和互补特征。在推理过程中，这些组件被级联成端到端模型，无需配对数据即可同时增强和融合。此外，我们引入了多尺度纹理细化模块（MSTRM）和黑暗感知特征增强模块（DAFEM）来改善纹理对比度和暗区细节。大量的实验表明，我们的方法实现了卓越的性能，在多个指标上都优于最先进的算法。该代码可在 \href{https://github.com/Vegetvigbird/DTS2} 获取
+
+</details>
+
+---
+
+## 3. The Hidden Gamma in SSIM: Contrasts and Contrast Thresholds behind a Pixel-Value Metric / SSIM 中的隐藏伽玛：像素值度量背后的对比度和对比度阈值
+
+**Date**: 2026-12-04 | **arXiv**: [2612.06758v1](http://arxiv.org/abs/2612.06758v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.06758v1)
+
+**Categories**: eess.IV, cs.CV, cs.HC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+SSIM is computed on the pixel values, as the product of a mean factor and a variance factor. This~paper shows what the two factors compute in terms of the luminance of a display. The~mean factor compares the logarithms of the mean luminances of the reference and distorted patches. The variance factor compares their luminance contrasts against a contrast threshold. The threshold is the constant $K_2$ of SSIM, multiplied by the gamma of the display and divided by the mean pixel value relative to white. The gamma is the slope of its transfer characteristic on logarithmic axes. The same constant therefore sets different thresholds on different displays. We propose formulas for the constants that set the same contrast thresholds on every display: those that the constants of the SSIM paper set on an SDR display with white at $100$ cd/m$^2$. The formulas cover SDR displays of any peak luminance and black level, the SMPTE ST 2084 quantizer (PQ) and hybrid log-gamma (HLG). For HDR content, these formulas make SSIM significantly more accurate. On a public set of subjectively rated HDR images, they raise its rank correlation with the subjective scores from $0.660$ to $0.745$ on PQ values and from $0.654$ to $0.720$ on HLG values.
+
+SSIM 是根据像素值计算的，作为平均因子和方差因子的乘积。本文展示了这两个因素对显示器亮度的计算结果。平均因子比较参考块和失真块的平均亮度的对数。方差因子将它们的亮度对比度与对比度阈值进行比较。阈值是 SSIM 的常数 $K_2$，乘以显示器的伽玛值并除以相对于白色的平均像素值。伽玛是其传输特性在对数轴上的斜率。因此，相同的常数在不同的显示器上设置不同的阈值。我们提出了在每个显示器上设置相同对比度阈值的常数公式：SSIM 论文的常数在 SDR 显示器上设置，白色为 100$ cd/m$^2$。这些公式涵盖任何峰值亮度和黑电平的 SDR 显示器、SMPTE ST 2084 量化器 (PQ) 和混合对数伽玛 (HLG)。对于 HDR 内容，这些公式使 SSIM 更加准确。在一组公开的主观评分 HDR 图像上，他们将 PQ 值与主观分数的排名相关性从 0.660 美元提高到 0.745 美元，将 HLG 值从 0.654 美元提高到 0.720 美元。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-16 (2 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-16
