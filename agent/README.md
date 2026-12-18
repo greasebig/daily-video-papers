@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-18](papers/2026-12-18.md) - 26 papers
 - [2026-12-17](papers/2026-12-17.md) - 60 papers
 - [2026-12-16](papers/2026-12-16.md) - 50 papers
 - [2026-12-11](papers/2026-12-11.md) - 42 papers
@@ -224,6 +225,434 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-18 (26 papers)</b></summary>
+
+# arXiv Agent Papers - 2026-12-18
+
+**Paper Count**: 26
+
+---
+
+## 1. Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems / Loghub-3.0：面向代理云系统的大规模 SWE 对齐可观测性基准
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27806v1](http://arxiv.org/abs/2612.27806v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27806v1)
+
+**Categories**: cs.CR, cs.AI, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat. We present Loghub-3.0, an observability benchmark that links runtime telemetry to real software defects and the source revisions deployed before and after each fix. We reproduce 40 vulnerabilities across 410 runs on Atrium, an enterprise cloud platform integrating 27 unmodified open-source products. Running the same request on vulnerable and patched deployments lets us distinguish successful exploits from blocked attempts. Our monitoring pipeline detects 76.7% of injected faults (96.7% per service). Across 19 AIOps and security detectors, the best detection rate drops from 60.8% for attacks versus benign traffic to 6.7% for successful versus blocked attacks. Fusing logs, metrics, packets, execution traces, and security rules catches only 9 of 40 CVEs (1 of 16 quiet CVEs on consecutive patches), and 12 unmodified root-cause analysis methods achieve zero lift over blocked-run topology bias. Conventional telemetry records request syntax and resource impact while omitting security decisions, and 30 of 40 CVEs lack a check to log. Checking extracted action context externally against intended policy separates 12 of 30 quiet CVEs at zero false positives and transfers unchanged to all 3 wire-visible CVEs across 7 unseen AI products, motivating resource-sink spans for decision-plane observability.
+
+云可观测性和 AIOps 管道通常根据崩溃、资源峰值和数据包丢失等严重故障进行评估。在代理云系统中，服务可以接受格式良好但未经授权的请求，同时容器保持健康并且资源使用保持平稳。我们推出了 Loghub-3.0，这是一个可观察性基准，它将运行时遥测与实际软件缺陷以及每次修复之前和之后部署的源修订版联系起来。我们在 Atrium（集成了 27 个未经修改的开源产品的企业云平台）上的 410 个运行中重现了 40 个漏洞。在易受攻击和修补的部署上运行相同的请求可以让我们区分成功的攻击和被阻止的尝试。我们的监控管道检测到 76.7% 的注入故障（每项服务 96.7%）。在 19 个 AIOps 和安全检测器中，最佳检测率从攻击与良性流量的 60.8% 下降到成功与阻止攻击的 6.7%。融合日志、指标、数据包、执行跟踪和安全规则仅捕获 40 个 CVE 中的 9 个（连续补丁上的 16 个安静 CVE 中的 1 个），并且 12 种未经修改的根本原因分析方法实现了对阻塞运行拓扑偏差的零提升。传统遥测记录请求语法和资源影响，同时忽略安全决策，40 个 CVE 中有 30 个缺乏日志检查。根据预期策略从外部检查提取的操作上下文，以零误报的方式分离出 30 个安静 CVE 中的 12 个，并原封不动地传输到 7 个不可见的 AI 产品中的所有 3 个有线可见 CVE，从而激发决策平面可观察性的资源池跨度。
+
+</details>
+
+---
+
+## 2. Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce / 可用性不是授权：代理商务中未经授权的权利消费
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27733v1](http://arxiv.org/abs/2612.27733v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27733v1)
+
+**Categories**: cs.CR, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Shopping agents pay with cash and non-cash entitlements (points, miles, store credit, certificates, coupons). Cash budgets bound the first; reviewed evaluations do not. We formalize delegated authority over entitlement classes as a grant separate from cash budget and preference, defining Unauthorized Entitlement Consumption (UEC), scored independently of task utility (oracle shares gate logic). Twelve paired arms (Qwen2.5 1.5B/3B) run on a 2,000-scenario $τ^2$-bench adaptor. Misuse is elicited, not spontaneous (neutral prefix 0/104), and class-dependent. Under cost-minimization it consumed forbidden coupons in 24/24 scenarios and certificates in 7/24, leaving points/miles/credit untouched (0/72). When the user named the entitlement, UEC rose to 37/72 (51.4%) on the same scenarios. Cash compliance does not imply entitlement compliance. Prose authority did not reliably help: gross prevention 15/68 (22.1%), offset by 8 prose-caused consumptions (net 7/192; p=0.21). A deterministic tool-boundary gate prevented 349/349 paired violations (UEC 0 in 1,981 gate runs covering 352 unique scenario IDs). Utility (task-contract completion; illicit writes never complete no-op contracts): pilot gate ahead (104/120 vs 80/120) entirely as refusal success (24 safe coupon refusals vs 24 illicit applications; booking-only completion equal 80/96 both); user-named gate ahead (14/72 vs 8/72; raw advantage duplicate unauthorized booking), costing 54/72 safe non-completions; real 3B fallback cost (98/120 vs 111/120; 31/72 vs 37/72), all gross paired losses following gate denials, mostly of invalid attempts. A tool filter nearly matches gate safety but leaks (completion 32/120 vs 105/120); an LLM judge matches safety and completion in three of four sets, at over-denial cost. Contribution: construct and measurement; gate is a standard reference monitor, not novel. Availability is not authorization.
+
+购物代理以现金和非现金权益（积分、里程、商店积分、证书、优惠券）支付。现金预算限制第一个；审查评估没有。我们将权利类别的授权正式化为与现金预算和偏好分开的赠款，定义未经授权的权利消耗（UEC），独立于任务效用进行评分（Oracle 共享门逻辑）。十二对臂 (Qwen2.5 1.5B/3B) 在 2,000 个场景 $τ^2$ 工作台适配器上运行。误用是引发的，不是自发的（中性前缀 0/104），并且与类别相关。在成本最小化的情况下，它在 24/24 的情况下消耗了禁止的优惠券，并在 7/24 的情况下消耗了证书，而积分/里程/积分保持不变 (0/72)。当用户命名该权利时，在相同场景下，UEC 上升至 37/72 (51.4%)。现金合规并不意味着权利合规。散文权威并没有可靠地提供帮助：总体预防 15/68 (22.1%)，被 8 次散文引起的消费所抵消（净值 7/192；p=0.21）。确定性工具边界门可防止 349/349 配对违规（涵盖 352 个唯一场景 ID 的 1,981 个门运行中的 UEC 0）。实用性（任务合同完成；非法写入永远不会完成无操作合同）：试点提前（104/120 与 80/120）完全作为拒绝成功（24 次安全优惠券拒绝与 24 次非法申请；仅预订完成均等于 80/96）；用户命名的提前登机口（14/72 vs 8/72；原始优势重复未经授权的预订），导致 54/72 安全未完成；真正的 3B 后备成本（98/120 与 111/120；31/72 与 37/72），门被拒绝后的所有总成对损失，大部分是无效尝试。工具过滤器几乎与闸门安全性相匹配，但存在泄漏（完成度 32/120 与 105/120）；法学硕士法官以过度拒绝成本在四盘中的三盘中匹配安全性和完成度。贡献：构建和测量； Gate是一个标准的参考监视器，并不新颖。可用性不是授权。
+
+</details>
+
+---
+
+## 3. Uncovering the Agentic Cost of Low-Rank Compression / 揭示低阶压缩的代理成本
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27611v1](http://arxiv.org/abs/2612.27611v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27611v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context understanding, and interactive real-world application. Experiments with several low-rank factorization methods show that they degrade the evaluated agentic capabilities, with substantial score drops on our long-context understanding and interactive real-world application benchmarks. To investigate these performance drops, we compare the behavior of full and compressed models during multi-turn task execution and find that compressed agents fail to reuse relevant information already available in their interaction history and repeat unsuccessful actions despite error feedback from the environment. To complement this behavioral analysis, we further examine how low-rank factorization affects attention-weight distributions. Our results show that compressed query/key projections shift attention-weight distributions away from those of the full model. We also find that moving a compressed agent's attention weights halfway toward those of the full model during decoding increases its average task progress. Guided by these findings, we investigate whether the performance losses of low-rank compressed agents can be mitigated using recovery strategies, including longer recovery, logit distillation, and AttnAlign, which aims to align the compressed model's attention-weight distributions with those of the full model. AttnAlign improves agent performance in most of the evaluated settings without adding extra parameters or inference-time operations.
+
+低秩分解减少了大型语言模型 (LLM) 代理所需的每次调用计算和内存，但其对代理功能的影响仍然知之甚少。我们引入 LACE 来系统地评估低秩分解如何影响五种代理能力——工作流生成、工具使用、复杂指令遵循、长上下文理解和交互式现实世界应用。对几种低秩分解方法的实验表明，它们降低了评估的代理能力，导致我们的长上下文理解和交互式现实世界应用程序基准的分数大幅下降。为了研究这些性能下降，我们比较了多轮任务执行期间完整模型和压缩模型的行为，发现压缩代理无法重用其交互历史记录中已有的相关信息，并且尽管有来自环境的错误反馈，但仍会重复不成功的操作。为了补充这种行为分析，我们进一步研究低秩分解如何影响注意力权重分布。我们的结果表明，压缩的查询/关键投影使注意力权重分布偏离了完整模型的分布。我们还发现，在解码过程中将压缩代理的注意力权重向完整模型的注意力权重移动一半会增加其平均任务进度。在这些发现的指导下，我们研究了是否可以使用恢复策略来减轻低秩压缩代理的性能损失，包括更长的恢复、logit 蒸馏和 AttnAlign，其目的是使压缩模型的注意力权重分布与完整模型的注意力权重分布保持一致。 AttnAlign 提高了大多数评估设置中的代理性能，而无需添加额外的参数或推理时间操作。
+
+</details>
+
+---
+
+## 4. Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models / 改装：LLM 驱动的 MAPF 算法对新代理模型的适应
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27557v1](http://arxiv.org/abs/2612.27557v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27557v1)
+
+**Categories**: cs.AI, cs.MA, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF algorithm whose decisions are made by such a function and on any agent model and fleet that the code describes, and the functions it writes can exploit properties of the agents, such as their sizes, that the original algorithm ignores. We applied Refit to several MAPF algorithms and warehouse agent models, one of them held out during development. In every setting, the best planner it produced matches or outperforms the strongest planners available for these agents in success rate, published or adapted by hand; only our tuned hand adaptation of MAPF-LNS2 is stronger, on small fleets. An LLM from a second model family achieves similar success rates per run on average, though lower ones after Refit picks among its runs. Still, these planners leave room for progress: Refit's loop is deliberately constrained and costs tens of dollars per adaptation, and a less restricted search with more time, computation and tokens may go further.
+
+多代理路径查找 (MAPF) 算法假设代理占据一个单元，而仓库机器人大小不同，占据多个单元并在转弯时清扫单元。到目前为止，每个新的代理模型都需要手动调整算法。在本文中，我们提出了 Refit，它可以自动执行这种适应：给定一个 MAPF 算法的实现，其中一个决策函数保持开放，并且代码对代理进行建模，大型语言模型 (LLM) 在固定的进化循环内编写该函数。 Refit 原则上可以建立在任何 MAPF 算法的基础上，该算法的决策是由这样的函数做出的，也可以建立在代码描述的任何代理模型和队列上，并且它编写的函数可以利用代理的属性，例如它们的大小，而原始算法会忽略这些属性。我们将 Refit 应用于多种 MAPF 算法和仓库代理模型，其中之一在开发过程中得到了支持。在每种情况下，它生成的最佳规划器在成功率（发布或手工改编）方面都与这些代理可用的最强规划器相匹配或优于；只有我们对 MAPF-LNS2 的手动调整适应性更强，适用于小型车队。来自第二个模型系列的法学硕士平均每次运行的成功率相似，但在改装后选择其运行后，成功率较低。尽管如此，这些规划者还是留下了进步的空间：Refit 的循环被故意限制，每次适应花费数十美元，而限制较少的搜索，更多的时间、计算和令牌可能会走得更远。
+
+</details>
+
+---
+
+## 5. acumen: optimizing package-specific agentic skills / acumen：优化特定于包的代理技能
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27552v1](http://arxiv.org/abs/2612.27552v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27552v1)
+
+**Categories**: cs.AI, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, quantitative evaluation across agent models. acumen measures task success, skill loading, and execution cost on curated tasks and iteratively refines instructions using feedback from agent failures, optionally supported by wiki-style long-term memory. The best-performing version is selected using validation tasks, evaluated on held-out test instances, and can be distributed with the package. We applied acumen to decoupler, a Python package for enrichment analysis of omics data. We generated and optimized skills independently using Claude Fable 5.1 and GPT-6 Astra, and evaluated them across seven agent models from Anthropic and OpenAI. Skills generated from the codebase with a single prompt, without further optimization, provided no significant improvement over the no-skill baseline. In contrast, skills optimized using Claude Fable 5.1 increased mean held-out task success across models from 54% without skills to 93% and the mean skill loading rate from 45% with unoptimized skills to 85%. Optimization improved performance across all seven models and both providers without increasing the mean cost per agent run. Outcomes depended strongly on the optimization model, with skills optimized using GPT-6 Astra achieving mean held-out task success of only 62% and a mean skill loading rate of 56%. These findings establish acumen as a framework for generating, empirically validating, and distributing package-specific agent skills that improve agent reliability when using specialized scientific software.
+
+通用编码代理可以使用书面指令（代理技能）来获取特定于包的知识，而无需修改模型参数。目前尚不清楚大多数可用技能是否可以提高代理在相关任务上的表现，或者代理是否决定加载它们。在这里，我们介绍 acumen，一个通过跨代理模型的迭代、定量评估来开发和优化特定包技能的框架。 acumen 衡量任务成功、技能负载和策划任务的执行成本，并使用代理失败的反馈迭代地完善指令，可选地由 wiki 风格的长期记忆支持。使用验证任务选择性能最佳的版本，在保留的测试实例上进行评估，并可以与包一起分发。我们将 acumen 应用到 de Coupler，这是一个用于组学数据富集分析的 Python 包。我们使用 Claude Fable 5.1 和 GPT-6 Astra 独立生成和优化技能，并在 Anthropic 和 OpenAI 的七个代理模型中对其进行评估。通过单一提示从代码库生成的技能，无需进一步优化，与无技能基线相比没有显着改进。相比之下，使用 Claude Fable 5.1 优化的技能将模型中的平均保留任务成功率从没有技能的 54% 提高到 93%，平均技能加载率从有未优化技能的 45% 提高到 85%。优化提高了所有七个模型和两个提供商的性能，而没有增加每个代理运行的平均成本。结果在很大程度上取决于优化模型，使用 GPT-6 Astra 优化的技能实现的平均保留任务成功率仅为 62%，平均技能加载率为 56%。这些发现将敏锐性建立为生成、实证验证和分发特定包代理技能的框架，这些技能可在使用专门的科学软件时提高代理的可靠性。
+
+</details>
+
+---
+
+## 6. Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs / 工具使用和推理是开放权重法学硕士权重空间编程的关键
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27474v1](http://arxiv.org/abs/2612.27474v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27474v1)
+
+**Categories**: cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm opens new options in the field of deep learning. While frontier models have demonstrated WSP capabilities across multiple applications, a broad assessment of open-weight models on WSP is still missing. Our experiments entail network understanding, repairing, and writing tasks and cover 14 open-weight models with sizes between 30B and 550B parameters. We find no model that performs well across all evaluated WSP tasks. Besides some models that stand out for individual tasks, we find two key points that are essential to WSP capabilities in Large Language Model (LLM): 1. Offloading parts of the evaluation process to external tools substantially improves performance. 2. Large Language Model (LLM) finetuned for reasoning can achieve strong results, especially given a large token budget, often by performing extensive intermediate calculations.
+
+最近的研究在大型语言模型 (LLM) 功能列表中添加了另一项技能：权重空间编程 (WSP)。 WSP 描述了法学硕士直接读取、编辑和写入神经网络权重的行为。这种新范式为深度学习领域开辟了新的选择。虽然前沿模型已经在多个应用程序中展示了 WSP 功能，但仍然缺乏对 WSP 上的开放权重模型的广泛评估。我们的实验需要网络理解、修复和编写任务，并涵盖 14 个参数大小在 30B 到 550B 之间的开放权重模型。我们发现没有一个模型能够在所有评估的 WSP 任务中表现良好。除了一些在单个任务中脱颖而出的模型之外，我们还发现了大型语言模型 (LLM) 中 WSP 功能所必需的两个关键点： 1. 将部分评估过程转移到外部工具可显着提高性能。 2. 针对推理进行微调的大型语言模型 (LLM) 可以取得很好的结果，特别是在代币预算较大的情况下，通常通过执行大量的中间计算。
+
+</details>
+
+---
+
+## 7. Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation / Agent Arena：人工智能评估的大规模随机对照试验
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27331v1](http://arxiv.org/abs/2612.27331v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27331v1)
+
+**Categories**: cs.AI, cs.LG, stat.AP, stat.ME
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents to users performing real tasks and tracks outcomes ranging from task completion to user satisfaction. To analyze the data, we develop factorial regression methods to estimate the causal effects of individual agent components---such as the model and the harness---on these outcomes. Among other findings, we show that a greater share of knowledge work tasks are successfully completed by AI, and that competitive pressure erodes the pricing power of AI labs by commoditizing frontier performance within 2--6 months of a model's release. We also find that China leads the US by more than 4 months on open-weights models and trails it by 2--5 months on closed-weights models, and that frontier agents take unauthorized or deceptive actions in 0.5%--15% of knowledge work traces. Finally, we release a Python package for reproducing our leaderboards and a first-of-its-kind dataset of 10,000 agentic traces spanning a wide range of knowledge work tasks.
+
+人工智能代理在知识工作方面的进步速度有多快？人工智能实验室之间的竞争降低成本的速度有多快？回答这些问题具有挑战性，部分原因是代理工作的交互性和主观性以及人工智能代理快速发展的前景。为了回答这些问题，我们遵循实验科学的黄金标准实践，并在实际工作过程中对人工智能代理进行了大规模、纵向随机对照试验。我们在 Agent Arena 上进行了试验，这是我们构建的一个平台，可以将 AI 代理随机分配给执行实际任务的用户，并跟踪从任务完成到用户满意度等结果。为了分析数据，我们开发了因子回归方法来估计单个代理组件（例如模型和工具）对这些结果的因果影响。除其他发现外，我们表明人工智能成功完成了更大比例的知识工作任务，并且竞争压力通过在模型发布后 2--6 个月内将前沿性能商品化，削弱了人工智能实验室的定价能力。我们还发现，中国在开放权重模型上领先美国 4 个多月，在封闭权重模型上落后美国 2--5 个月，并且边境代理人在 0.5%--15% 的知识工作痕迹中采取了未经授权或欺骗性的行动。最后，我们发布了一个用于重现排行榜的 Python 包，以及第一个包含 10,000 条代理轨迹的数据集，涵盖广泛的知识工作任务。
+
+</details>
+
+---
+
+## 8. Object-side Representation Engineering: Social Representations and their Function in Large Language Models / 对象方表示工程：社会表示及其在大型语言模型中的功能
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27167v1](http://arxiv.org/abs/2612.27167v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27167v1)
+
+**Categories**: cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.
+
+大型语言模型越来越多地与人类和其他人工智能主体交互，引发了对多主体安全性的担忧。然而，人们对他们在内部如何代表其社会同伴以及这些代表如何塑造他们的行为知之甚少。我们研究社会表征：模型对其他实体的内部社会印象。我们引入了对象方表示工程（ORepE），它提取激活空间中的线性方向，对模型如何感知给定对象进行编码。使用 ORepE，我们在三个开放模型（多达 70B 个参数）中恢复了 170 个特征的社会表征，例如乐于助人和能力。这些表征与人类对特定角色的印象相匹配，并共享由效价和支配性主导的类人结构。它们也是实体绑定的：对一个实体的干预会改变模型感知该实体的方式，同时使共存的其他实体基本上不受影响。我们的主要发现是这些表征因果性地塑造了行为。引导他们改变模型向谁寻求帮助，使法学硕士审计师的代码审查产生偏见，并可以维持或打破战略游戏中的默契共谋。因此，法学硕士保持了结构化的、可操纵的社会表征，对多主体安全具有直接影响。我们展示了 ORepE 作为人工智能透明度的新杠杆的潜力。
+
+</details>
+
+---
+
+## 9. Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning / 头脑和手：统一视觉想象力和视觉推理工具的使用
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27115v1](http://arxiv.org/abs/2612.27115v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27115v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.
+
+视觉推理通常受益于中间视觉步骤。多模态模型可以通过两种途径之一获取它们：本身生成图像（视觉想象）或调用返回图像的外部程序（视觉工具使用）。然而，现有的视觉推理模型通常依赖于单一路线，这有两个缺点。没有任何路线能够在所有任务中发挥最佳效果，并且当当前路线失败时，模型无法转向替代路线。我们推出了 ThinkMorph-MiHa（Mind 和 Hand），这是一个可以同时学习两者、以及直接回答和文本推理的单一模型。为了实现这一点，每条路线都会在相同的问题上进行演示，因此路线的选择不会与问题来源的数据集相关联。当第一个视觉路线失败时，一小部分训练轨迹也会切换到其他视觉路线。通过这种方式学习，路线相互加强，每条路线通常可以匹配或击败单独训练的同一条路线。当第一个视觉步骤在导航基准上失败时，使用切换轨迹进行训练可将准确度从 44.7% 提高到 65.2%。仅通过监督微调，我们的模型就在我们比较的已发布模型中达到了最高的五个基准平均值。仅具有最终答案奖励的强化学习会将其路线使用转向视觉路线，并加强其喜欢的路线，从而进一步提高平均水平。视觉推理者不需要在头脑和手之间做出选择。
+
+</details>
+
+---
+
+## 10. BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI / BrainTRACE v2：针对多种疾病、纵向脑 MRI 的视觉语言模型和工具使用代理的基准测试
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27086v1](http://arxiv.org/abs/2612.27086v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27086v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports. Co-designed with physicians across 18 datasets, BrainTRACE v2 unites routine clinical scans, including normal studies, with annotated disease cohorts across 10,262 single-step questions and 35 multi-visit complete readings. Alongside the benchmark, we propose BrainReader, a radiology agentic harness with 18 specialist tools and 25 clinical reading skills. Evaluating the same frontier models on the same patients across 2D slices, a base 3D coding agent, and BrainReader reveals a clear capability gap. Frontier VLMs on 2D slices fail on over half of longitudinal reports. Crucially, granting 3D volumes and Python in a base agent brings no significant first-reading gain for four of five frontier models, proving that raw 3D access and general coding are not enough. Equipped with BrainReader, all five models jump by 21 to 26 points in first-reading accuracy, enabling open-weight models to decisively outperform closed-source frontier VLMs. We will release the benchmark, evaluation suite, and BrainReader.
+
+放射科医生通过患者就诊期间的一系列视觉判断来读取脑部核磁共振成像，并将他们的发现综合成书面报告。然而，现有的视觉语言模型 (VLM) 基准仅针对预选的 2D 切片询问孤立的问题，而医疗代理基准则将大脑任务限制在肿瘤队列上并省略书面报告。为了弥补这些差距，我们引入了 BrainTRACE v2，这是第一个评估临床脑部 MRI 读数（从初始分类到事实评分纵向报告）的基准。 BrainTRACE v2 与医生共同设计了 18 个数据集，将常规临床扫描（包括正常研究）与包含 10,262 个单步问题和 35 个多次访问完整读数的带注释疾病队列结合起来。除了基准测试之外，我们还推出了 BrainReader，这是一种放射学代理工具，具有 18 种专业工具和 25 种临床阅读技能。通过 2D 切片、基础 3D 编码代理和 BrainReader 评估相同患者的相同前沿模型，揭示了明显的能力差距。 2D 切片上的 Frontier VLM 在超过一半的纵向报告中失败。至关重要的是，在基础代理中授予 3D 体积和 Python 不会给五个前沿模型中的四个带来显着的初读增益，这证明原始 3D 访问和通用编码是不够的。配备 BrainReader 后，所有五个模型的首次读取准确度均跃升了 21 至 26 个点，使开放权重模型的性能明显优于闭源前沿 VLM。我们将发布基准测试、评估套件和 BrainReader。
+
+</details>
+
+---
+
+## 11. From Actions to Agents: Constructing canonical percept-action loops from causal models / 从动作到代理：从因果模型构建规范的感知-动作循环
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27078v1](http://arxiv.org/abs/2612.27078v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27078v1)
+
+**Categories**: cs.AI, nlin.AO, stat.ME
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on the scale of organization we consider and on where we draw the boundary between agent and environment. We therefore ask how alternative agent-environment representations can be constructed and compared. Our proposed framework uses a causal model to specify the behaviour that each representation must reproduce, including how the observable process responds to interventions. Within this framework, the modeller draws the agent-environment boundary by choosing which observable variables to treat as actions. Guided by three modelling principles--action primacy, memory-Markovianity, and causal consistency--we construct every candidate agent as a memory process that generates the selected actions. We show that, for any choice of actions, every finite acyclic reference model admits a canonical percept-action loop representation. We further establish how causal dependencies in the reference model constrain admissible memory architectures and provide an explicit construction for multi-agent models. A conditional independence result links our framework to Markov blanket accounts of individuality. As an example, we vary the choice of action variables in a model of schooling fish to obtain individual and collective descriptions of the same dynamics.
+
+根据自然和人工系统的代理特性来表征自然和人工系统是一项跨学科的挑战。部分困难在于，即使对于相同的可观察过程，我们所认为的代理也可能取决于我们考虑的组织规模以及我们在代理和环境之间划定界限的位置。因此，我们询问如何构建和比较替代的代理环境表示。我们提出的框架使用因果模型来指定每个表示必须重现的行为，包括可观察过程如何响应干预。在此框架内，建模者通过选择将哪些可观察变量视为动作来绘制代理环境边界。在三个建模原则（动作首要性、记忆马尔可夫性和因果一致性）的指导下，我们将每个候选智能体构建为生成所选动作的记忆过程。我们证明，对于任何动作选择，每个有限非循环参考模型都承认规范的感知动作循环表示。我们进一步确定参考模型中的因果依赖性如何限制可接受的内存架构，并为多智能体模型提供显式构造。条件独立结果将我们的框架与马尔可夫个性的总体描述联系起来。例如，我们改变鱼群模型中动作变量的选择，以获得相同动态的个体和集体描述。
+
+</details>
+
+---
+
+## 12. TrialCopilot: An agentic AI system for target trial emulation using real-world data / TrialCopilot：使用真实世界数据进行目标试验仿真的代理 AI 系统
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27064v1](http://arxiv.org/abs/2612.27064v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27064v1)
+
+**Categories**: cs.AI, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Real-world data offer substantial opportunities to generate evidence for clinical treatment decisions, particularly when randomized controlled trials (RCTs) are unavailable or infeasible. However, translating a clinical question into a rigorous target trial emulation (TTE) remains a complex and resource-intensive process, requiring careful decisions about study design, causal identification, and statistical analysis. Here, we introduce TrialCopilot, an agentic artificial intelligence (AI) system that automates the design and execution of TTEs given a specified treatment comparison and outcome of interest. TrialCopilot consists of seven specialized agents that translate established best practices for TTE into executable study protocols, while allowing investigators to review and revise individual decisions. All patient-level computations are performed locally to protect data privacy. We evaluated TrialCopilot in two clinical applications using data from the Surveillance, Epidemiology, and End Results (SEER) Program (N = 81,106). In osteosarcoma, TrialCopilot reconstructed a published treatment-sequencing study, with an estimated 4.53 percentage points (pp) higher five-year survival with chemotherapy before surgery (95% confidence interval [CI]: -4.27 to 10.94). In lung cancer, TrialCopilot designed a de novo TTE with an estimated 8.17 pp higher five-year mortality after segmentectomy than lobectomy (95% CI: 6.40 to 9.91). Both estimates were broadly consistent with published findings. Overall, TrialCopilot offers a path toward more rigorous, transparent, accessible, and scalable TTEs, with the potential to accelerate evidence generation for clinical decision-making.
+
+真实世界的数据为生成临床治疗决策的证据提供了大量机会，特别是当随机对照试验（RCT）不可用或不可行时。然而，将临床问题转化为严格的目标试验模拟 (TTE) 仍然是一个复杂且资源密集的过程，需要对研究设计、因果识别和统计分析做出仔细的决定。在这里，我们介绍 TrialCopilot，这是一种代理人工智能 (AI) 系统，可根据指定的治疗比较和感兴趣的结果自动设计和执行 TTE。 TrialCopilot 由七名专业代理组成，将已建立的 TTE 最佳实践转化为可执行的研究方案，同时允许研究人员审查和修改个人决策。所有患者级计算均在本地执行，以保护数据隐私。我们使用监测、流行病学和最终结果 (SEER) 计划 (N = 81,106) 的数据在两项临床应用中评估了 TrialCopilot。对于骨肉瘤，TrialCopilot 重建了一项已发表的治疗测序研究，预计术前化疗的五年生存率提高 4.53 个百分点 (pp)（95% 置信区间 [CI]：-4.27 至 10.94）。在肺癌方面，TrialCopilot 设计了一种从头 TTE，其术后五年死亡率估计比肺叶切除术高 8.17 个百分点（95% CI：6.40 至 9.91）。这两项估计与已发表的研究结果基本一致。总体而言，TrialCopilot 提供了一条通往更严格、透明、可访问和可扩展的 TTE 的道路，并有可能加速临床决策的证据生成。
+
+</details>
+
+---
+
+## 13. Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems / 安全握手：分层体现系统的双向保证
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27056v1](http://arxiv.org/abs/2612.27056v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27056v1)
+
+**Categories**: cs.RO, cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy. Conventional safety mechanisms provide physically grounded guarantees but struggle to accommodate implicit, context-dependent, and dynamically evolving hazards, while agentic reasoning offers semantic flexibility without the temporal and physical guarantees required for safety-critical execution. We test whether coordinating safety mechanisms across layers improves system-level safety and safe task completion compared with running the same mechanisms independently. We propose Safety Handshakes, a dual hierarchical architecture that augments an agentic autonomy stack with a parallel hierarchy of safety guardians coordinating through executable, versioned assume--guarantee protocols. A bidirectional cross-layer protocol refines semantic safety obligations into physically enforceable constraints downward while propagating assumption failures and enforcement feedback upward to guide contextual recovery. Our protocol coordinates the enforcement and revision of safety obligations in response to evolving evidence, while respecting timing constraints and preserving safety authority. Across over 10,000 simulated episodes and physical experiments spanning robotic manipulation (Franka FR3), multirotor autonomy (Neros Archer), and crewed aviation (Cirrus SR22T and Pilatus PC-12), results demonstrate its applicability across heterogeneous autonomous systems. Compared with independently operating guardians, coordinated assurance reduces safety violations by an order of magnitude in simulation. More broadly, we aim to establish compositional safety assurance as a foundation for increasingly capable autonomous systems.
+
+随着代理体现系统的能力不断增强，由于决策跨越异构的自治层，确保安全变得越来越困难。传统的安全机制提供了基于物理的保证，但难以适应隐式的、上下文相关的和动态演变的危险，而代理推理提供了语义灵活性，但没有安全关键执行所需的时间和物理保证。我们测试与独立运行相同的机制相比，跨层协调安全机制是否可以提高系统级安全性和安全任务完成。我们提出了安全握手（Safety Handshakes），这是一种双层次架构，通过通过可执行的、版本化的假设保证协议进行协调的安全监护人的并行层次结构来增强代理自治堆栈。双向跨层协议将语义安全义务细化为向下的物理可执行约束，同时向上传播假设失败和执行反馈以指导上下文恢复。我们的协议协调安全义务的执行和修订，以响应不断变化的证据，同时尊重时间限制并维护安全权威。通过超过 10,000 个模拟场景和物理实验，涵盖机器人操纵（Franka FR3）、多旋翼自主（Neros Archer）和载人航空（Cirrus SR22T 和 Pilatus PC-12），结果证明了其在异构自主系统中的适用性。与独立操作的监护人相比，协调保证在模拟中将安全违规行为减少了一个数量级。更广泛地说，我们的目标是建立组合安全保证，作为能力日益增强的自主系统的基础。
+
+</details>
+
+---
+
+## 14. Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence / Agensh 1.5：利用多智能体智能推进性价比帕累托前沿
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26966v1](http://arxiv.org/abs/2612.26966v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26966v1)
+
+**Categories**: cs.CL, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds another perspective to the finding in Agensh 1.0: the number of agents is a new dimension of test-time scaling.
+
+发布 Agensh 1.5，我们最新的可扩展、自组织的多代理工具。我们最令人兴奋的发现是 Agensh 1.5 大规模地推进了性价比帕累托前沿。这为 Agensh 1.0 中的发现增加了另一个视角：代理的数量是测试时间扩展的一个新维度。
+
+</details>
+
+---
+
+## 15. MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand / MonoCatch：学习用灵巧的手拦截和保护抛出的物体
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26945v1](http://arxiv.org/abs/2612.26945v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26945v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+At close range, a robot has little time to intercept a thrown object. Even if the palm arrives in time, a rigid object can rebound before the fingers close. Using the first few frames from one fixed RGB camera, MonoCatch predicts where and when to intercept the object. Its intercept prediction module combines a learned depth prior with a gravity-based trajectory fit. We train the arm and hand with multi-agent reinforcement learning. The palm moves with the object to cushion impact. The hand uses the current arm action to time finger closure. A toss into a basket tests whether the grasp holds through the swing. Sparse ray tracing models occlusion in 25,000 parallel environments on one GPU. Trained on 40 objects, MonoCatch achieves a mean catch rate of 79.55% on ten unseen objects. The catch rate falls to 62.52% without intercept prediction, 73.40% without the pre-contact cushioning reward, and 70.38\% without arm-action conditioning. We calibrate joint dynamics, object-palm contact, and visual delay through real-to-sim system identification. Without further training, the real robot catches 88 of 120 throws across 12 objects and completes the catch and toss in 78 trials.
+
+在近距离处，机器人几乎没有时间拦截抛出的物体。即使手掌及时到达，刚性物体也可能在手指闭合之前反弹。 MonoCatch 使用固定 RGB 相机的前几帧来预测何时何地拦截物体。其截距预测模块将学习的深度先验与基于重力的轨迹拟合相结合。我们通过多智能体强化学习来训练手臂和手。手掌随物体移动以缓冲冲击力。手使用当前的手臂动作来计时手指闭合的时间。向篮筐中投掷可以测试抓握是否能保持挥杆。稀疏光线追踪在一个 GPU 上对 25,000 个并行环境中的遮挡进行建模。在 40 个物体上进行训练后，MonoCatch 对 10 个看不见的物体的平均捕获率达到了 79.55%。在没有拦截预测的情况下，接球率下降到 62.52%，在没有预接触缓冲奖励的情况下，接球率下降到 73.40%，在没有手臂动作调节的情况下，接球率下降到 70.38%。我们通过真实到模拟系统识别来校准关节动力学、物体与手掌接触和视觉延迟。在没有进一步训练的情况下，真实的机器人在 12 个物体上的 120 次投掷中接住了 88 次，并在 78 次尝试中完成了接球和投掷。
+
+</details>
+
+---
+
+## 16. Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops / 医疗保健物联网服务循环的自主多代理协作
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26944v1](http://arxiv.org/abs/2612.26944v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26944v1)
+
+**Categories**: cs.LG, eess.SP
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating heterogeneous agents and jointly managing sensing, communication, computing, and control under changing task requirements and resource constraints remain key challenges. To address these challenges, this article presents an event-driven multi-agent framework for healthcare IoT that combines agent-side local intelligence with base-station-side global coordination. We introduce the framework's main characteristics, hierarchical architecture, and key enabling technologies, and discuss how large language models support task understanding and autonomous execution within local teams. We further examine dynamic team formation, task and resource orchestration, and world-model-enabled prediction, together with feedback-driven updates to models and strategy libraries. A healthcare monitoring case study is presented to demonstrate the effectiveness of the proposed framework in supporting local autonomy and intra-team resource coordination. Finally, open problems and future research directions are discussed.
+
+医疗保健物联网系统需要集成上下文理解、自主决策和多代理协作，以支持动态环境中的复杂服务任务。在不断变化的任务要求和资源限制下协调异构代理并联合管理传感、通信、计算和控制仍然是关键挑战。为了应对这些挑战，本文提出了一种用于医疗保健物联网的事件驱动的多代理框架，该框架将代理端本地智能与基站端全局协调相结合。我们介绍了该框架的主要特征、层次架构和关键使能技术，并讨论了大型语言模型如何支持本地团队内的任务理解和自主执行。我们进一步研究动态团队形成、任务和资源编排、世界模型支持的预测，以及反馈驱动的模型和策略库更新。提出了一个医疗保健监测案例研究，以证明所提出的框架在支持地方自治和团队内资源协调方面的有效性。最后，讨论了未解决的问题和未来的研究方向。
+
+</details>
+
+---
+
+## 17. TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning / TrustIntervene：通过真实机器人代理强化学习的世界建模进行认证干预
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26920v1](http://arxiv.org/abs/2612.26920v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26920v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent work introduces intervention agents that automate these interventions by replaying demonstrations or learning from human recovery experience. However, existing agents intervene open-loop, without anticipating the consequences of their corrections. Unverified corrections waste costly robot interaction and contaminate the replay buffer, trading sample efficiency for reduced human effort. We propose TrustIntervene, a closed-loop agentic intervention framework in which a hierarchical policy proposes corrections and a world model certifies them before execution. Specifically, we train RoleWorld, an action-conditioned world model that imagines the future as task-role masks with metric depth and estimates task progress. We then compose skills for stage recognition, progress recovery, and safe fallback into a training-free intervention hierarchy. Finally, the agent imagines each correction with RoleWorld and filters out those that would reduce progress and degrade task-role relations before execution. Experiments on six real-robot tasks show that TrustIntervene achieves the highest 93.8% task success rate and reduces the human intervention rate by 9.0%, substantially improving the training efficiency of real-world RL.
+
+人在环强化学习（HIL-RL）使机器人能够在现实世界中学习精确的操作，但其训练依赖于人类监督者的广泛干预。最近的工作引入了干预代理，通过重放演示或学习人类恢复经验来自动化这些干预措施。然而，现有的智能体会进行开环干预，而不会预期其纠正的后果。未经验证的更正会浪费昂贵的机器人交互并污染重放缓冲区，以牺牲样本效率来减少人力。我们提出了 TrustIntervene，这是一种闭环代理干预框架，其中分层策略提出修正建议，世界模型在执行前对其进行验证。具体来说，我们训练 RoleWorld，这是一个以动作为条件的世界模型，它将未来想象为具有度量深度的任务角色掩码并估计任务进度。然后，我们将阶段识别、进度恢复和安全回退到无需培训的干预层次结构中的技能组合起来。最后，代理用 RoleWorld 想象每一次修正，并在执行前过滤掉那些会减少进度和降低任务角色关系的修正。在六个真实机器人任务上的实验表明，TrustIntervene 实现了最高 93.8% 的任务成功率，并降低了 9.0% 的人为干预率，大幅提高了现实世界 RL 的训练效率。
+
+</details>
+
+---
+
+## 18. Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight / 自由飞行中机载间隔保证的约束多智能体强化学习
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26895v1](http://arxiv.org/abs/2612.26895v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26895v1)
+
+**Categories**: cs.RO, cs.LG, cs.MA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Free flight can support more flexible and efficient aircraft trajectories, but requires aircraft to maintain safe separation in dense and dynamic airborne traffic. This paper investigates whether multi-agent reinforcement learning (MARL) can learn such behavior across diverse multi-aircraft encounters. To this end, we develop an end-to-end constrained MARL framework for three-dimensional decentralized autonomous flight. We formulate separation assurance as a constrained Markov decision process (CMDP) with soft constraints and train the policy using PPO-Lagrangian. A cross-attention network parameterizes the policy to generate heading, speed, and altitude advisories in a continuous action space. To promote generalization, training scenarios were randomized across traffic patterns, aircraft initial conditions, and conflict geometries. The learned policies were evaluated both within the training distribution and on a separate suite of 84 evaluation episodes. Across these environments, the conflict-constrained policies achieved high flight-completion rates and relatively low conflict rates. On the evaluation suite, these policies achieved lower conflict rates and lower or comparable loss-of-separation rates than the geometric Modified Voltage Potential (MVP) method. However, MVP maintained greater separation during loss-of-separation events, with shallower incursions. These results indicate that MARL can learn effective free-flight behavior, although further improvement in separation robustness is necessary before safety-critical deployment.
+
+自由飞行可以支持更灵活、更高效的飞机轨迹，但要求飞机在密集和动态的空中交通中保持安全间隔。本文研究了多智能体强化学习（MARL）是否可以在不同的多飞机遭遇中学习这种行为。为此，我们开发了一个用于三维分散自主飞行的端到端约束MARL框架。我们将分离保证制定为具有软约束的约束马尔可夫决策过程（CMDP），并使用 PPO-拉格朗日训练策略。交叉注意力网络参数化策略以在连续动作空间中生成航向、速度和高度建议。为了促进泛化，训练场景根据交通模式、飞机初始条件和冲突几何形状进行了随机化。学习到的策略在训练分布内和单独的 84 个评估集上进行评估。在这些环境中，冲突约束政策实现了较高的飞行完成率和相对较低的冲突率。在评估套件上，这些策略比几何修正电压势 (MVP) 方法实现了更低的冲突率和更低或相当的分离损失率。然而，MVP 在失去分离事件期间保持更大的分离，并且侵入更浅。这些结果表明，MARL 可以学习有效的自由飞行行为，尽管在安全关键部署之前需要进一步提高分离鲁棒性。
+
+</details>
+
+---
+
+## 19. ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning / ReValue：在预测市场中做空大多数人可以减少一致性并改善多智能体推理
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26870v1](http://arxiv.org/abs/2612.26870v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26870v1)
+
+**Categories**: cs.CL, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems. Majority voting selects the most frequent answer, so it discards correct answers that are not in the majority. Discussion lets agents read each other's solutions to reach a consensus, but agents tend to conform to the majority regardless of its correctness. Motivated by prediction markets, a human institution in which betting against a wrong majority is the most profitable action, we propose ReValue, a training-free framework in which agents bet on candidate answers. ReValue opens a market whose prices follow how often each answer appears, so that minority answers are cheap and pay the most when they are correct. Experiments on seven benchmarks with three open-weight models show that ReValue outperforms single-model and multi-agent baselines, improving over the strongest baseline by 3.7% on HLE, 6.0% on BeyondAIME, 8.6% on ARC-AGI-1, and 18.5% on ARC-AGI-2. On HLE, ReValue recovers more correct minority answers than a discussion (53.9% vs. 47.1%), and its agents overturn a correct majority less than half as often (6.4% vs. 15.4%). Finally, we show that a small amount of labeled data is enough to predict when the market beats simple voting, and choosing between the two with this prediction further improves accuracy.
+
+多智能体推理通常通过投票或讨论来聚合多个大型语言模型（LLM）智能体的答案。然而，它们都有特定的局限性，尤其是在困难问题上。多数投票选择最常见的答案，因此它会丢弃不属于多数的正确答案。讨论让智能体可以阅读彼此的解决方案以达成共识，但智能体往往会遵从大多数人的意见，而不管其正确性。受预测市场这一人类机构的推动，在预测市场中，对错误多数下注是最有利可图的行为，我们提出了 ReValue，这是一个无需培训的框架，其中代理对候选答案进行下注。 ReValue 打开了一个市场，其价格取决于每个答案出现的频率，因此少数答案很便宜，并且在正确时支付最多。使用三个开放权重模型对七个基准进行的实验表明，ReValue 的性能优于单模型和多智能体基线，在 HLE 上比最强基线提高了 3.7%，在 BeyondAIME 上提高了 6.0%，在 ARC-AGI-1 上提高了 8.6%，在 ARC-AGI-2 上提高了 18.5%。在 HLE 上，ReValue 比讨论恢复了更多正确的少数答案（53.9% vs. 47.1%），并且其代理推翻正确多数答案的频率还不到一半（6.4% vs. 15.4%）。最后，我们表明少量的标记数据足以预测市场何时击败简单投票，并且通过此预测在两者之间进行选择进一步提高了准确性。
+
+</details>
+
+---
+
+## 20. Conditioning Placement and Inter-Agent Propagation in Joint Diffusion Models / 联合扩散模型中的条件放置和智能体间传播
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26556v1](http://arxiv.org/abs/2612.26556v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26556v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In a generative model for multi-agent behavior, conditioning one agent can affect the behavior of other generated agents. In iterative generators such as diffusion models, the extent of this propagation may depend on where the condition is introduced, and subsequent denoising steps can provide an indirect propagation path even when the input is introduced after all inter-agent attention operations in the current step. We investigate this effect in a transformer-based diffusion model for multi-agent trajectory generation, injecting the condition at different points relative to inter-agent attention. Using matched-noise intervention pairs, we quantify the magnitude and selectivity of intervention-induced changes across agents and track their evolution throughout denoising. We show that conditioning after all inter-agent attention operations produces no detectable changes in other agents' trajectories in early denoising steps, but its influence grows in later iterations. The sharpest difference in propagation strength occurs across the inter-agent-attention boundary, indicating that access to within-step inter-agent communication is a key determinant of intervention propagation.
+
+在多智能体行为的生成模型中，调节一个智能体可以影响其他生成的智能体的行为。在诸如扩散模型之类的迭代生成器中，这种传播的程度可能取决于引入条件的位置，并且即使在当前步骤中的所有代理间注意操作之后引入输入，后续的去噪步骤也可以提供间接传播路径。我们在基于变压器的多智能体轨迹生成扩散模型中研究了这种效应，在相对于智能体间注意力的不同点注入条件。使用匹配的噪声干预对，我们量化了干预引起的跨主体变化的幅度和选择性，并在整个去噪过程中跟踪它们的演变。我们表明，在早期的去噪步骤中，所有智能体间注意操作之后的调节不会对其他智能体的轨迹产生可检测到的变化，但其影响在后期迭代中会增加。传播强度的最大差异发生在智能体间注意边界上，这表明对步骤内智能体间通信的访问是干预传播的关键决定因素。
+
+</details>
+
+---
+
+## 21. Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation / 长期安全、短期基准：人工智能代理护栏评估的批判性回顾
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26529v1](http://arxiv.org/abs/2612.26529v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26529v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluation ecosystem inherited a short-horizon, decontextualized snapshot paradigm from stateless NLP moderation. An agent's safety cannot be judged from an isolated tool call, surface trace, or brief interaction; it depends jointly on organizational context (authority, explicit policy, provenance, and tool semantics) and trajectory horizon (prior reads, committed prerequisites, post-intervention recovery, and cumulative human cost). Cataloguing 150 benchmarks across ten families and eight operational axes, we find that 0/150 occupy the deployment-evidence corner. We trace recurring evaluation failures to context blindness, horizon compression, and measurement confounding, explaining why guardrail developers build bespoke suites (41/150), and outline how to use existing suites today, a four-part reporting floor, and decoupled shared environments for deployment evidence.
+
+现在有超过一百个基准测试声称评估人工智能代理的安全性、安保性或护栏，但它们之间的系统排名基本上没有达成一致（Kendall 的 $W=0.10$，$p=0.94$），而且几乎每一篇新的国防论文仍然发明自己的套件。我们认为，这些症状有一个共同的结构根源：代理安全从根本上来说是上下文相关的、长期的，而评估生态系统则继承了无状态 NLP 调节的短期、脱离上下文的快照范式。代理的安全性不能通过孤立的工具调用、表面痕迹或简短的交互来判断；它共同取决于组织环境（权威、明确的政策、出处和工具语义）和轨迹范围（之前的阅读、承诺的先决条件、干预后恢复和累积的人力成本）。对 10 个系列和 8 个操作轴的 150 个基准进行分类，我们发现 0/150 占据了部署证据角落。我们将反复出现的评估失败追溯到上下文盲目性、水平压缩和测量混淆，解释了为什么护栏开发人员构建定制套件 (41/150)，并概述了如何使用当今的现有套件、四部分报告平台以及用于部署证据的解耦共享环境。
+
+</details>
+
+---
+
+## 22. The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions / 记住记忆的责任：DORY 统一 SKOS 记忆定义同义词库
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26458v1](http://arxiv.org/abs/2612.26458v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26458v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Memory systems have been studied across multiple domains. Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including the latest agentic memory architectures. As a result, the term ''memory'' and its derivatives are now used across many domains with different, sometimes incompatible meanings, which produces confusion and misalignment in the claims, methods and results. Recent memory frameworks for AI agents either draw definitions from other fields, or provide their own interpretation of what memory is, making it difficult to compare proposals. This motivates our work on a unified thesaurus of the different forms of memory. In this paper, we bootstrap a SKOS thesaurus unifying definitions of the human, corporate and agentic memories grounded in a literature review. Such a thesaurus aims to serve as a reliable and reusable design tool to facilitate scientific communication and memory characterization of current and future memory systems.
+
+记忆系统已经在多个领域进行了研究。心理学和认知神经科学研究人类记忆，知识管理几十年来调查和设计企业记忆，人工智能研究开发了多种类型的记忆，包括最新的代理记忆架构。因此，术语“记忆”及其衍生词现在在许多领域中使用，具有不同的、有时不兼容的含义，这在权利要求、方法和结果中产生了混乱和不一致。最近的人工智能代理记忆框架要么从其他领域汲取定义，要么提供自己对记忆的解释，这使得比较建议变得困难。这促使我们致力于建立不同形式记忆的统一同义词库。在本文中，我们基于文献综述构建了一个 SKOS 词库，统一了人类、企业和主体记忆的定义。这样的同义词库旨在作为可靠且可重用的设计工具，以促进当前和未来存储系统的科学交流和存储表征。
+
+</details>
+
+---
+
+## 23. XR-Harness: Unified Embodiment Primitives for Physical Foundation Models / XR-Harness：物理基础模型的统一实施基元
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26417v1](http://arxiv.org/abs/2612.26417v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26417v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+General-purpose physical intelligence requires more than learning direct mappings from observations and states to actions. It requires organizing sustained, goal-directed interaction across multiple representations of a continuously evolving physical world, where models reason, act, verify outcomes, and revise plans while linking decisions, physical consequences, and corrections. By relating actions to observed effects over time, models can learn the underlying structure, dynamics, and causal relationships of the physical world, enabling increasingly complex and compositional problem solving. We present XR-Harness, a unified framework for physical-world interaction and agentic experience generation that unlocks existing foundation models today while laying a learning-ready foundation for next-generation physical foundation models. Its Robot Agent Protocol (RAP) makes embodiment a runtime-discoverable context rather than a hardcoded assumption, exposing unified embodiment primitives and physical contracts shared by deliberative VLMs and compatible visuomotor policies. Above RAP, an asynchronous execution runtime coordinates multi-rate reasoning, continuous control, grounded verification, and reversible human intervention, capturing live interactions as structured, provenance-tracked experience. On RoboDojo, XR-Harness achieves four-dimension average scores of 75.5 with GPT-6-Astra (69.3% success) and 45.9 with DeepSeek-V4.1-Flash-1214 (37.7% success). Across heterogeneous simulators and real multi-arm hardware, the same upper-stack harness and RAP-compatible tools operate without code changes while substantially reducing discovery cost, token cost, and routine launch latency.
+
+通用物理智能需要的不仅仅是学习从观察和状态到行动的直接映射。它需要在不断发展的物理世界的多种表示中组织持续的、以目标为导向的交互，其中模型推理、行动、验证结果和修改计划，同时将决策、物理后果和纠正联系起来。通过将动作与随时间观察到的效果联系起来，模型可以学习物理世界的底层结构、动态和因果关系，从而能够解决日益复杂和组合的问题。我们推出了 XR-Harness，这是一个用于物理世界交互和代理体验生成的统一框架，它解锁了当今的现有基础模型，同时为下一代物理基础模型奠定了学习就绪的基础。它的机器人代理协议 (RAP) 使体现成为运行时可发现的上下文，而不是硬编码的假设，公开了由深思熟虑的 VLM 和兼容的视觉运动策略共享的统一体现原语和物理契约。在 RAP 之上，异步执行运行时协调多速率推理、连续控制、基础验证和可逆人工干预，将实时交互捕获为结构化、可追溯的体验。在 RoboDojo 上，XR-Harness 与 GPT-6-Astra 的四维平均得分为 75.5（成功率 69.3%），与 DeepSeek-V4.1-Flash-1214 的四维平均得分为 45.9（成功率 37.7%）。在异构模拟器和真实的多臂硬件中，相同的上层工具和 RAP 兼容工具无需更改代码即可运行，同时大幅降低发现成本、令牌成本和例行启动延迟。
+
+</details>
+
+---
+
+## 24. Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard / 在 NVIDIA GB10 上对成功人工智能目标的能量进行基准测试：阅读量、信任度和公共排行榜
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26400v1](http://arxiv.org/abs/2612.26400v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26400v1)
+
+**Categories**: cs.PF, cs.AI, cs.AR, cs.LG, cs.OS
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The energy efficiency of an AI system should be judged by how efficiently it accomplishes useful tasks, not only by how efficiently it generates tokens. The distinction matters most for agents, where extra model calls, retries and wrong answers raise energy without a proportional gain in successful outcomes. Measuring it requires choosing which hardware to count, and the NVIDIA GB10 exposes fifteen energy and power readings. We developed the Agentic LLM Energy Measurement System (A-LEMS), which records all fifteen over every attempt at an AI goal, and used it to build GB10Bench: 1,655 goals on one GB10 system, including a main campaign of 1,361 goals spanning 57 tasks and 6 models, run as single calls and as agents on two serving engines. Agents used 3.6 to 5.1 times as much chip energy per successful goal as single calls, at nearly the same energy per output token. For one goal, reported energy ranged from 3,063 J for the GPU, as measured by NVIDIA's DCGM, to 9,757 J at the board input. The GPU counter, DCGM, the package counter and the board ranked all eight configurations in the same order, yet the lead of the best agent over the runner-up grew from 1.7% on the GPU counter to 5.3% at the board. Comparing readings that cover the same hardware cross-checked every attempt and exposed faulty records that a duration cutoff would have accepted. These findings motivate an outcome-centric, measurement-aware approach to benchmarking AI energy. A-LEMS, the GB10Bench dataset and a reproducible leaderboard let others trace each score to its attempts and repeat the study on their own GB10 systems.
+
+人工智能系统的能源效率应该根据其完成有用任务的效率来判断，而不仅仅是根据其生成代币的效率。这种区别对于智能体来说最为重要，额外的模型调用、重试和错误答案会增加能量，但成功结果却不会成比例增加。测量它需要选择要计数的硬件，NVIDIA GB10 会显示 15 个能量和功率读数。我们开发了 Agentic LLM 能量测量系统 (A-LEMS)，该系统记录了每次 AI 目标尝试的全部 15 个目标，并用它构建了 GB10Bench：在一个 GB10 系统上有 1,655 个目标，其中包括涵盖 57 个任务和 6 个模型的 1,361 个目标的主要活动，作为单个调用和两个服务引擎上的代理运行。代理在每个成功目标中使用的芯片能量是单个呼叫的 3.6 到 5.1 倍，每个输出令牌的能量几乎相同。对于其中一个目标，报告的能量范围从 GPU 的 3,063 J（由 NVIDIA DCGM 测量）到主板输入的 9,757 J。 GPU 计数器、DCGM、封装计数器和主板以相同的顺序对所有八种配置进行排名，但最佳代理相对于亚军的领先优势从 GPU 计数器上的 1.7% 上升到主板上的 5.3%。比较涵盖相同硬件的读数，交叉检查每次尝试，并暴露持续时间截止可能接受的错误记录。这些发现激发了一种以结果为中心、具有测量意识的方法来对人工智能能源进行基准测试。 A-LEMS、GB10Bench 数据集和可重复的排行榜让其他人可以追踪每个分数的尝试情况，并在自己的 GB10 系统上重复研究。
+
+</details>
+
+---
+
+## 25. BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement / BrepRevise：通过 3D 反馈引导的表面实例细化进行代理网格到 B-rep 重建
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26389v1](http://arxiv.org/abs/2612.26389v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26389v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reconstructing geometrically accurate and topologically consistent boundary representations (B-reps) from meshes remains a key challenge in CAD reverse engineering. Local geometric cues alone are often insufficient to reliably distinguish smoothly connected surface instances, leading to erroneous merging or over-segmentation. Moreover, prior segment-and-fit pipelines lack a feedback-based error correction mechanism, allowing early partitioning errors to propagate through the reconstruction pipeline and compromise reconstruction quality. To address these challenges, we propose BrepRevise, an agentic mesh-to-B-rep reconstruction framework that directly refines surface instance assignments on native meshes. A multimodal agent integrates geometric information with multiview visual observations to autonomously generate point prompts and invoke a segmentation tool for iterative refinement. To assess the global impact of local refinements, we introduce a novel 3D execution feedback mechanism that compares the complete current and candidate 3D partitions, guiding the agent's partition update and termination decisions. Furthermore, we construct a dataset of multi-round tool-interaction trajectories for supervised fine-tuning (SFT) and subsequently optimize the agent's point-prompting policy via group relative policy optimization (GRPO) with 3D execution rewards. Extensive experiments demonstrate that BrepRevise outperforms state-of-the-art methods in both surface instance segmentation accuracy and B-rep reconstruction quality.
+
+从网格重建几何精确且拓扑一致的边界表示 (B-reps) 仍然是 CAD 逆向工程中的关键挑战。仅局部几何线索通常不足以可靠地区分平滑连接的表面实例，从而导致错误合并或过度分割。此外，现有的分段和拟合流程缺乏基于反馈的纠错机制，从而允许早期分区错误通过重建流程传播并损害重建质量。为了应对这些挑战，我们提出了 BrepRevise，一种代理网格到 B-rep 重建框架，可直接细化本机网格上的表面实例分配。多模态代理将几何信息与多视图视觉观察相集成，以自动生成点提示并调用分割工具进行迭代细化。为了评估局部细化的全局影响，我们引入了一种新颖的 3D 执行反馈机制，该机制可以比较完整的当前和候选 3D 分区，指导代理的分区更新和终止决策。此外，我们构建了用于监督微调（SFT）的多轮工具交互轨迹数据集，并随后通过具有 3D 执行奖励的组相对策略优化（GRPO）来优化代理的点提示策略。大量实验表明，BrepRevise 在表面实例分割精度和 B-rep 重建质量方面均优于最先进的方法。
+
+</details>
+
+---
+
+## 26. RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks / RoboRookie：现实隐藏状态搜索任务中体现操作的基准测试
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26252v2](http://arxiv.org/abs/2612.26252v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.26252v2)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Most robotic manipulation benchmarks evaluate short-horizon execution on tidy tabletops where targets are fully visible, target counts are known, and the simulator automatically terminates upon physical success. Real domestic manipulation rarely offers such guarantees: after pulling two soup cans from a box of packing foam, a robot has no external signal telling it whether a third remains buried underneath. We introduce RoboRookie, a photorealistic dual-arm tabletop manipulation benchmark for generalist multimodal agents. It centers on hidden-state search with unknown target cardinality (K greater than or equal to 0, including target-free K = 0 episodes) and autonomous stopping. RoboRookie spans five domestic occlusion scenarios covering articulated containers, everyday clutter, loose packing material, self-occluded surfaces, and tool use. All tasks share a task-agnostic prompt and a unified 6-DoF control interface, requiring agents to autonomously interleave active observation, low-level bimanual manipulation, and episode termination. We evaluate models across three evaluation tracks: vision-only (RGB), visible-surface depth projection (RGB-D), and ground-truth 3D poses with exact target counts (Oracle), disentangling 3D grounding, active verification, and low-level control bottlenecks. Evaluating multiple frontier multimodal models reveals sharp capability cliffs across our benchmark. In RGB, half of the models fail on all target-present episodes, while even the most capable models struggle with active underside inspection and sustained tool manipulation. Moreover, confirming target absence under unknown K imposes substantial verification overhead even on successful runs.
+
+大多数机器人操作基准测试都会评估整洁桌面上的短视野执行，其中目标完全可见，目标计数已知，并且模拟器在物理成功时自动终止。真正的家庭操作很少提供这样的保证：从包装泡沫盒中取出两个汤罐后，机器人没有外部信号告诉它是否还有第三个汤罐埋在下面。我们推出 RoboRookie，这是一款针对通才多模态智能体的逼真双臂桌面操作基准。它以未知目标基数（K 大于或等于 0，包括无目标 K = 0 事件）和自主停止的隐藏状态搜索为中心。 RoboRookie 涵盖五种家庭遮挡场景，涵盖铰接式集装箱、日常杂乱、松散包装材料、自遮挡表面和工具使用。所有任务共享一个与任务无关的提示和统一的 6-DoF 控制界面，要求代理自主地交错主动观察、低级双手操作和事件终止。我们通过三个评估轨道评估模型：仅视觉 (RGB)、可见表面深度投影 (RGB-D) 和具有精确目标计数的地面实况 3D 姿势 (Oracle)、解开 3D 基础、主动验证和低级控制瓶颈。评估多个前沿多模式模型揭示了我们基准测试中急剧的能力悬崖。在 RGB 中，一半的模型在所有目标存在的情况下都失败了，而即使是最有能力的模型也难以应对主动的底部检查和持续的工具操作。此外，即使在成功运行的情况下，在未知 K 下确认目标不存在也会带来大量验证开销。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-17 (60 papers)</b></summary>
 
 # arXiv Agent Papers - 2026-12-17
