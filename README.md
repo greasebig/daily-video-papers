@@ -27,6 +27,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-18](papers/2026-12-18.md) - 16 papers
 - [2026-12-17](papers/2026-12-17.md) - 30 papers
 - [2026-12-16](papers/2026-12-16.md) - 8 papers
 - [2026-12-11](papers/2026-12-11.md) - 37 papers
@@ -238,6 +239,274 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-18 (16 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-18
+
+**Paper Count**: 16
+
+---
+
+## 1. Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings / 知道为什么不回答：评估视频特工在长时间以自我为中心的录音中的诊断性弃权
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27759v1](http://arxiv.org/abs/2612.27759v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27759v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as asked. We introduce EgoDIA, a diagnostic abstention benchmark over 211 long egocentric recordings totaling 503 hours from Ego4D and EgoLife. EgoDIA provides 2,340 human-verified queries comprising 1,638 unattested queries across three defect families and seven categories alongside 702 paired attested queries, scoring fine-grained defect diagnosis separately from binary refusal. We evaluate 14 video-agent and abstention methods on three shared multimodal large language model backbones, alongside 19 standalone models. The best method reaches only 34.4% diagnosis recall averaged over the three backbones. Providing annotated evidence windows to memory agents yields minimal diagnostic gains, pointing to post-retrieval query verification as a major bottleneck. Finally, test-time thinking mainly suppresses false refusals, while fine-tuning on EgoDIA raises diagnosis recall to 69.5% on seen defect types. Controlled ablations suggest reliance on question priors under mismatched evidence and poor transfer to a held-out defect family.
+
+可穿戴式人工智能眼镜可以连续记录数小时的第一人称视频，使个人记忆助手能够回答有关佩戴者过去的问题。由于用户在重复的日常生活中和有限的相机视野下从容易出错的记忆中查询他们的历史记录，他们的问题经常包含错误的前提、指称或时间上的模糊性或无法验证的细节。现有的视频 QA 基准和记忆代理几乎完全专注于寻找答案或做出二元拒绝决策，而未测试代理是否可以解释为什么无法按要求回答问题。我们推出了 EgoDIA，这是一个诊断戒断基准，涵盖来自 Ego4D 和 EgoLife 的 211 个以自我为中心的长录音，总计 503 小时。 EgoDIA 提供 2,340 个人工验证的查询，其中包括跨三个缺陷系列和七个类别的 1,638 个未经证明的查询以及 702 个配对的经过验证的查询，对细粒度缺陷诊断与二元拒绝分开进行评分。我们在三个共享多模态大型语言模型主干上评估了 14 种视频代理和弃权方法，以及 19 个独立模型。最好的方法在三个主干网络上的平均诊断召回率仅为 34.4%。向内存代理提供带注释的证据窗口只能产生最小的诊断收益，这表明检索后查询验证是一个主要瓶颈。最后，测试时思维主要抑制错误拒绝，而 EgoDIA 上的微调将所见缺陷类型的诊断召回率提高到 69.5%。受控消融表明，在证据不匹配的情况下依赖于问题先验，并且向坚持缺陷家庭的转移效果不佳。
+
+</details>
+
+---
+
+## 2. MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds / MoWorld-1.5：可导航 3D 世界的重建原生世界模型
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27264v1](http://arxiv.org/abs/2612.27264v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27264v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered methods constrain spatial consistency, geometric fidelity, and inference costs. In this work, we introduce a reconstruction-native world model, MoWorld-1.5, which unifies generative observation expansion and explicit 3D reconstruction, producing a persistent, navigable, and renderable spatial representation rather than transient video frames. Specifically, MoWorld-1.5 is realized through a multi-stage pipeline. First, we perform World Prior Initialization with MoPano-360 to enhance panorama fidelity and object richness, laying the foundation for the initial structure of the 3D scene. Next, MoLM carries out World Interpretation, grounding the world in semantic understanding and reasoning, upon which MoNav plans exploratory World Navigation. Then, in World Generation, we upgrade the geometric memory mechanism of MoWorld to explicitly enforce cross-view spatial consistency, expanding into unobserved regions. Finally, MoSpace performs World Reconstruction, lifting world observations into a 3D Gaussian Splatting representation with outlier correction, supporting real-time rendering. Extensive experiments across benchmarks show that MoWorld-1.5 delivers strong performance while achieving lower deployment costs than both open-source and commercial methods.
+
+从有限的观察中构建交互式和可模拟的 3D 世界是世界模型的核心目标。流行的以视频生成为中心的方法限制了空间一致性、几何保真度和推理成本。在这项工作中，我们引入了一种重建原生世界模型 MoWorld-1.5，它结合了生成观察扩展和显式 3D 重建，产生持久、可导航和可渲染的空间表示，而不是瞬态视频帧。具体来说，MoWorld-1.5是通过多级管道实现的。首先，我们使用MoPano-360进行世界优先初始化，以增强全景保真度和对象丰富度，为3D场景的初始结构奠定基础。接下来，MoLM 进行世界解释，将世界建立在语义理解和推理的基础上，MoNav 在此基础上计划探索性世界导航。然后，在世界生成中，我们升级了 MoWorld 的几何记忆机制，以明确强制跨视图空间一致性，扩展到未观察到的区域。最后，MoSpace 执行世界重建，将世界观测提升为具有异常值校正的 3D 高斯泼溅表示，支持实时渲染。跨基准的广泛实验表明，MoWorld-1.5 提供了强大的性能，同时实现了比开源和商业方法更低的部署成本。
+
+</details>
+
+---
+
+## 3. Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation / 用于少步自回归视频生成的因果并行解码蒸馏
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27215v1](http://arxiv.org/abs/2612.27215v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27215v1)
+
+**Categories**: cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd
+
+自回归、少步视频扩散模型通过逐块生成帧来实现低延迟流，并以先前帧的键值 (KV) 缓存为条件。然而，这种因果生成可能会受到长期视觉漂移和大背景要求的影响。虽然现有的方法试图通过匹配预训练教师在自我部署中的分布来减少误差积累，但它们依赖于额外的蒸馏阶段并以样本多样性来换取质量。为了解决这些问题，我们引入了因果并行解码蒸馏（Causal PDD），这是一种单阶段蒸馏框架，通过匹配因果教师的分块轨迹和双向教师的窗口分布来实现卓越的质量和多样性。为了限制长期的注意力成本，同时保留远处的细节，我们引入了一个可学习的 KV 压缩器和选择器，可以压缩旧帧并检索相关历史记录。通过文本到视频、摄像机控制的图像到视频以及视点重访以及深度调节的视频到视频生成，我们的方法实现了最先进的实时性能和长范围一致性。项目页面：https://research.nvidia.com/labs/genair/causal-pdd
+
+</details>
+
+---
+
+## 4. Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech / Skydive Duo：桥接，不要吞咽——用于 Frozen-LM 多模态和全双工语音的可微分潜在安全带
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27098v1](http://arxiv.org/abs/2612.27098v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27098v1)
+
+**Categories**: cs.CL, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent harness. Skydive Duo couples a 100% frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, the latent harness answers unseen spoken queries, bridges frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when a differentiable latent harness can grow and bridge specialist organs around frozen anchors.
+
+桥接方式很重要。它决定了大型语言模型 (LLM) 如何感知、推理和作用于连续的感官流，而不牺牲训练后的智能。然而，流行的设计要么迫使法学硕士通过强力对齐吞下原始令牌，这会降低推理能力，要么通过离散文本控制来链接冻结模型，这些文本控制会剥离副语言线索，切断梯度，并强制逐轮等待。观察到冻结的线性层反向传播精确的输入激活梯度，同时并发听和说在不同的因果历史中共享一个语言声学先验，我们引入了 Skydive Duo，一种可微的潜在工具。 Skydive Duo 通过逐层低秩加法投影将 100% 冻结的 LLM 与轻量级语音塔结合起来，并在四个状态隔离的锁步流上重复使用单个冻结的 LLM 和共享语音塔，这些流经过非破坏性静默门控的自然双轨对话训练。在冻结的 27B 和 313B 专家混合 (MoE) 主干中，它更新了不到 1% 的参数，文本路径漂移为零，实现 4.30 倍实时统一语音理解和合成，而全双工权重对称性将可训练参数减少了 44.7%，并提供 160 毫秒的第一声响应。即使在文本中继失败的聆听流文本发射关闭的情况下，潜在线束也会回答看不见的口头查询，桥接冻结的语音专家以超越 130B 整体 Chimera-130B，并将冻结的 Wan2.1 视频扩散与冻结的 pi0.5 策略结合起来（LIBERO 误差降低 15.0%），这表明当可微分的潜在线束可以生长并桥接冻结锚点周围的专业器官时，基础模型不需要吞并所有模态。
+
+</details>
+
+---
+
+## 5. Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR / 长波红外中无人机快速运动目标跟踪的性能评估
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27072v1](http://arxiv.org/abs/2612.27072v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27072v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The ability to track rapidly moving drones in real time using Long-Wave Infrared (LWIR) videos is crucial for civil and military applications. Unfortunately, the behavior of current algorithms on tiny, rapidly moving targets in thermal video has rarely been studied on embedded hardware. This work therefore evaluates 16 trackers, from correlation filters to Siamese networks and a Transformer. Due to the scarcity of representative LWIR drone footage at the time of writing, this work in a first step varies target size and, separately, simulates rapid motion by temporal sub-sampling on two custom LWIR videos. The evaluation uses OpenVOT, our public fork of the VOT toolkit, with a corrected expected average overlap, crash recovery and failure-rate heatmaps. To test the real-time (60 FPS) requirement, speed was measured on an NVIDIA Jetson Orin NX at 15W and 25W. As a first result, at the original frame rate the deep learning trackers lose the target at most once on our videos, whereas KCF, MOSSE and ASMS are re-initialized 20 to 65 times per sequence, and CSRT, MIL and Boosting crash when started on drones below a 6-pixel diagonal; from a 12-pixel diagonal, every tracker can report a box that fits the target. At 25W, NanoTrack is the only deep learning tracker above 60 FPS (65 FPS), but it follows the target only up to a sub-sampling rate of 12, whereas the correlation filters lose it at rates of 2 to 6. Of the deep learning trackers, only SiamRPN++, at 45 FPS, shows no track loss up to the highest rate tested, 15. We repeat the evaluation on four public thermal anti-UAV benchmarks (1,147 sequences, 687 distinct), where, without sub-sampling, the Siamese trackers lose the target about ten times as often above 0.8 diagonals of motion per frame as at 0.4 to 0.8. Rapid motion therefore remains the main open problem.
+
+使用长波红外 (LWIR) 视频实时跟踪快速移动的无人机的能力对于民用和军事应用至关重要。不幸的是，目前的算法对热视频中微小、快速移动目标的行为很少在嵌入式硬件上进行研究。因此，这项工作评估了 16 个跟踪器，从相关滤波器到连体网络和 Transformer。由于在撰写本文时缺乏代表性的长波红外无人机镜头，这项工作首先改变目标大小，并分别通过对两个自定义长波红外视频进行时间子采样来模拟快速运动。该评估使用 OpenVOT（我们的 VOT 工具包的公共分支），具有修正的预期平均重叠、崩溃恢复和故障率热图。为了测试实时 (60 FPS) 要求，在 NVIDIA Jetson Orin NX 上以 15W 和 25W 测量了速度。第一个结果是，在原始帧速率下，深度学习跟踪器在我们的视频中最多丢失一次目标，而 KCF、MOSSE 和 ASMS 每个序列会重新初始化 20 到 65 次，而 CSRT、MIL 和 Boosting 在低于 6 像素对角线的无人机上启动时会崩溃；从 12 像素对角线开始，每个跟踪器都可以报告适合目标的框。在 25W 时，NanoTrack 是唯一超过 60 FPS (65 FPS) 的深度学习跟踪器，但它仅在子采样率为 12 时跟踪目标，而相关滤波器在 2 至 6 的子采样率下丢失目标。在深度学习跟踪器中，只有 SiamRPN++ 在 45 FPS 下，在测试的最高速率 15 下没有显示跟踪丢失。我们在四个公共热反无人机基准测试中重复评估（1,147 个序列，687 个不同序列），其中，在没有子采样的情况下，连体跟踪器在每帧运动对角线超过 0.8 时丢失目标的频率约为 0.4 至 0.8 时的十倍。因此，快速运动仍然是主要的未决问题。
+
+</details>
+
+---
+
+## 6. OccSum: Occurrence-Based Keyframe Selection for Video Summarization / OccSum：基于出现次数的视频摘要关键帧选择
+
+**Date**: 2026-12-16 | **arXiv**: [2612.27054v1](http://arxiv.org/abs/2612.27054v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27054v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video summarization seeks compact keyframes that retain content and temporal organization across a video. We introduce OccSum, a training-free framework that constructs reusable video memory to organize video scenes and extract keyframes for downstream question answering. Two-stage HDBSCAN groups frozen visual descriptors without prescribing the cluster count. Temporal decomposition then forms occurrences: continuous appearances of each visual group on the sampled timeline. Occurrence representatives are supplemented by local detail selected through changes in cluster-relative membership strength. The resulting memory supports adaptive full readout and coverage-first readout under a frame budget. On Video-MME with Qwen3-VL-8B, full readout achieves 58.67% mean per-video compression of the uncapped nominal 1-fps candidate pool at 68.52% accuracy, comparable to the capped 1-fps Dense baseline's 68.44%. Under a 64-frame cap across three VideoQA benchmarks and four VLMs, OccSum outperforms Uniform in 9/12 model-benchmark combinations, with a mean gain of 0.76 percentage points across all 12, and exceeds each evaluated question-aware selector in 8/12 combinations. Results on two multi-question benchmarks support reusing one summary for different questions; a four-video efficiency case study further shows latency benefits from compatible video-prefix reuse. These results support compact, reusable video summarization on the evaluated tasks.
+
+视频摘要寻求紧凑的关键帧，以保留视频中的内容和时间组织。我们引入了 OccSum，这是一个免训练的框架，它构建可重​​用的视频内存来组织视频场景并提取下游问答的关键帧。两阶段 HDBSCAN 对冻结的视觉描述符进行分组，而不指定簇计数。然后时间分解形成事件：每个视觉组在采样时间线上连续出现。事件代表由通过改变簇相关成员强度而选择的局部细节来补充。由此产生的存储器支持帧预算下的自适应全读出和覆盖优先读出。在采用 Qwen3-VL-8B 的 Video-MME 上，完全读出以 68.52% 的准确度实现了无上限标称 1-fps 候选池的平均每个视频压缩率 58.67%，与有上限的 1-fps 密集基线的 68.44% 相当。在三个 VideoQA 基准和四个 VLM 的 64 帧上限下，OccSum 在 9/12 模型基准组合中优于 Uniform，在所有 12 个组合中平均增益为 0.76 个百分点，并在 8/12 组合中超过每个评估的问题感知选择器。两个多问题基准的结果支持对不同问题重复使用一个摘要；四视频效率案例研究进一步显示了兼容视频前缀重用带来的延迟优势。这些结果支持对评估任务进行紧凑、可重复使用的视频摘要。
+
+</details>
+
+---
+
+## 7. VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding / VideoScale：通过跟踪长视频理解中的证据平衡来发现决定性时刻
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26985v1](http://arxiv.org/abs/2612.26985v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26985v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multimodal large language models (MLLMs) often need to locate brief visual cues among thousands of frames to answer questions about long videos. Uniform sampling and token compression reduce processing costs but can discard these cues. Even when retrieval or iterative search locates the right scene, several answers may remain plausible. We introduce VideoScale, a training-free framework that tracks how visual evidence shifts the balance of support among candidate answers. VideoScale (i) partitions the video at visual transitions and links short previews to their source intervals, (ii) centers the model's logits across choices and previews and ranks intervals by the sum of positive shifts in relative support, and (iii) replays the selected intervals in chronological order alongside a global overview for joint reasoning. VideoScale improves on uniform sampling with three frozen MLLMs across four benchmarks. With Qwen2.5-VL-7B, VideoScale outperforms VLM relevance ranking by 3.0 to 3.7 percentage points on Video-MME, LongVideoBench and MLVU.
+
+多模态大语言模型 (MLLM) 通常需要在数千个帧中定位简短的视觉线索，以回答有关长视频的问题。统一采样和令牌压缩降低了处理成本，但可能会丢弃这些线索。即使当检索或迭代搜索找到正确的场景时，几个答案可能仍然是合理的。我们引入了 VideoScale，这是一个无需培训的框架，可以跟踪视觉证据如何改变候选答案之间的支持平衡。 VideoScale (i) 在视觉转换处对视频进行分区，并将短预览链接到其源间隔，(ii) 将模型的 logits 跨选择和预览居中，并根据相对支持度的正向变化总和对间隔进行排名，以及 (iii) 按时间顺序重播选定的间隔以及联合推理的全局概述。 VideoScale 在四个基准测试中使用三个冻结 MLLM 改进了均匀采样。借助 Qwen2.5-VL-7B，VideoScale 在 Video-MME、LongVideoBench 和 MLVU 上的表现比 VLM 相关性排名高出 3.0 到 3.7 个百分点。
+
+</details>
+
+---
+
+## 8. Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation / 时机不够：减少视频生成中的并发动作遗漏
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26978v1](http://arxiv.org/abs/2612.26978v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26978v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Text-to-video prompts ask one subject to perform several actions at once. Temporal binding places each action at its requested time, but timing does not make an action appear: when actions overlap, many never appear or appear on the wrong subject. We trace this concurrent action omission to two causes. First, the text encoder mixes a subject's actions from different times, and separating them strips the subject of its actions. Second, simultaneous actions compete for attention at the subject. We propose CoRAct, a training-free method that rotates each subject's text token toward its current actions and updates the latent so that all simultaneous actions are attended to at the subject. We also introduce CoRActBench, which judges who performs each action and for how long. On three backbones, CoRAct alone among training-free methods reduces actions that never appear, while improving event order in most settings.
+
+文本转视频提示要求一个受试者同时执行多项操作。时间绑定将每个动作放置在其请求的时间，但时间安排并不会使动作出现：当动作重叠时，许多动作永远不会出现或出现在错误的主题上。我们将这种同时发生的行动遗漏追溯到两个原因。首先，文本编码器混合了不同时间的主体的动作，将它们分开会剥离主体的动作。其次，同时采取的行动会争夺对该主题的注意力。我们提出了 CoRAct，这是一种免训练的方法，它将每个受试者的文本标记旋转到其当前的动作并更新潜在的，以便受试者的所有同时动作都得到关注。我们还引入了 CoRActBench，它可以判断每个动作的执行者和持续时间。在三个主干上，无需训练的方法中单独的 CoRAct 减少了从未出现的动作，同时改善了大多数设置中的事件顺序。
+
+</details>
+
+---
+
+## 9. Improving Video Generation with Learned Dense Rewards / 通过学习密集奖励改进视频生成
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26930v1](http://arxiv.org/abs/2612.26930v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26930v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reinforcement learning (RL) improves video generation, but a single clip-level reward provides little guidance about when and where errors occur. We introduce DenseReward, a framework that learns regional quality preferences and uses them to guide video post-training. We first study clip-level, temporal, and spatiotemporal credit assignment, demonstrating the benefits of preserving spatial and temporal quality differences during optimization. Then, we train a dense reward model from aligned short-window video comparisons to score both temporal windows and spatial crops. Finally, we propose spatiotemporal credit assignment methods tailored to DPO, DiffusionNFT, and reward-weighted DMD covering multiple post-training stages including offline preference optimization, on-policy RL, and reward-guided distillation. Experiments on Cosmos 3 Nano show that spatiotemporal credit assignment outperforms clip-level and temporal-only supervision across all three paradigms, achieving higher VBench T2V total scores and higher overall quality scores in GPT-6 Astra based evaluations on 346 difficult prompts.
+
+强化学习 (RL) 改进了视频生成，但单个剪辑级别的奖励几乎无法提供关于何时何地发生错误的指导。我们引入了 DenseReward，这是一个学习区域质量偏好并使用它们来指导视频后期训练的框架。我们首先研究剪辑级别、时间和时空信用分配，证明在优化过程中保留空间和时间质量差异的好处。然后，我们通过对齐的短窗口视频比较训练密集奖励模型，以对时间窗口和空间作物进行评分。最后，我们提出了针对 DPO、DiffusionNFT 和奖励加权 DMD 定制的时空信用分配方法，涵盖多个训练后阶段，包括离线偏好优化、在线策略 RL 和奖励引导蒸馏。 Cosmos 3 Nano 上的实验表明，时空信用分配在所有三种范式中都优于剪辑级别和仅时间监督，在基于 GPT-6 Astra 的 346 个困难提示的评估中获得了更高的 VBench T2V 总分和更高的整体质量分数。
+
+</details>
+
+---
+
+## 10. WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models / WAIM：使用世界动作图像模型扩展跨实体操作
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26898v1](http://arxiv.org/abs/2612.26898v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26898v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Learning from experience collected across embodiments can improve manipulation capabilities and reduce the need to demonstrate every skill on each platform. Video-based World Action Models (WAMs) pursue this goal through joint observation and action prediction, with action representations shaping both cross-robot knowledge sharing and the use of pretrained video priors. We present World Action Image Models (WAIM), which render end-effector poses and gripper states as action-image sequences. A consistent rendering convention provides a common motion target across embodiments, while placing motion in the same visual domain as future observations provides a route for applying pretrained dynamics priors. WAIM jointly predicts action images and future RGB observations with a pretrained video diffusion backbone. Within a jointly trained Mixture-of-Transformers architecture, lightweight embodiment-specific decoders read shared visual features to generate numerical actions. WAIM benefits from additional cross-embodiment demonstrations with target-embodiment action-labeled data held fixed, and transfers skills to target-robot tasks demonstrated only by other robots. Trained on around 7,000 hours of cross-embodiment demonstrations, a single model achieves state-of-the-art performance on LIBERO, LIBERO-Plus, RoboTwin 2.0, and RoboColiseum without benchmark-specific post-training. Across three real-world tasks on Franka and AgiBot G2, one jointly trained WAIM model outperforms the separately trained $π_{0.5}$ by 10.84 percentage points in average success rate.
+
+从跨实施例收集的经验中学习可以提高操作能力并减少在每个平台上展示每项技能的需要。基于视频的世界动作模型（WAM）通过联合观察和动作预测来实现这一目标，动作表示塑造跨机器人知识共享和预训练视频先验的使用。我们提出了世界动作图像模型（WAIM），它将末端执行器姿势和夹具状态渲染为动作图像序列。一致的渲染约定提供了跨实施例的公共运动目标，同时将运动放置在与未来观察相同的视觉域中提供了用于应用预训练的动态先验的路线。 WAIM 通过预训练的视频扩散主干联合预测动作图像和未来的 RGB 观察结果。在联合训练的 Mixture-of-Transformers 架构中，轻量级特定实施例解码器读取共享视觉特征以生成数字动作。 WAIM 受益于额外的跨实体演示，其中目标实体动作标记数据保持固定，并将技能转移到仅由其他机器人演示的目标机器人任务。经过大约 7,000 小时的跨实体演示训练，单个模型在 LIBERO、LIBERO-Plus、RoboTwin 2.0 和 RoboColiseum 上实现了最先进的性能，而无需特定基准的后期训练。在 Franka 和 AgiBot G2 上的三项现实任务中，一种联合训练的 WAIM 模型的平均成功率比单独训练的 $π_{0.5}$ 高出 10.84 个百分点。
+
+</details>
+
+---
+
+## 11. From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation / 从运动空间到感知空间：用于文本到运动生成的渲染域强化学习
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26893v1](http://arxiv.org/abs/2612.26893v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26893v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Human motion generation aims to synthesize motions that are both physically natural and consistent with textual conditions. Although recent diffusion-based approaches achieve promising results, their objectives are mainly defined in the 3D motion space through reconstruction or distribution matching, providing only indirect supervision that may be misaligned with the perceptual quality of rendered motions. In this work, we propose a perception-guided post-training framework that optimizes motion generation through perceptual feedback from rendered videos. Given a generated motion sequence, we render it into a video and leverage video models with rich visual priors to evaluate motion quality beyond local pose- or frame-level criteria. We further introduce a perception-space reward that integrates physical plausibility, temporal coherence, visual realism, and text--motion consistency, providing comprehensive feedback for refining the generation policy. Motivated by the same gap between motion-space proximity and visual perception, we also design rendering-aware metrics that complement conventional motion-space evaluation and better align with human judgments of individual samples. By bridging 3D motion synthesis and video-based perceptual assessment, our framework enables more realistic, coherent, and semantically aligned human motion generation. Quantitative and qualitative results demonstrate the effectiveness of our method across multiple motion generation models.
+
+人体动作生成旨在合成物理上自然且与文本条件一致的动作。尽管最近基于扩散的方法取得了有希望的结果，但它们的目标主要是通过重建或分布匹配在 3D 运动空间中定义，仅提供可能与渲染运动的感知质量不一致的间接监督。在这项工作中，我们提出了一种感知引导的后训练框架，该框架通过渲染视频的感知反馈来优化运动生成。给定生成的运动序列，我们将其渲染为视频，并利用具有丰富视觉先验的视频模型来评估超出局部姿势或帧级标准的运动质量。我们进一步引入了一种感知空间奖励，它集成了物理合理性、时间连贯性、视觉真实性和文本运动一致性，为完善生成策略提供全面的反馈。受到运动空间接近度和视觉感知之间相同差距的激励，我们还设计了渲染感知指标，以补充传统的运动空间评估，并更好地符合人类对单个样本的判断。通过桥接 3D 运动合成和基于视频的感知评估，我们的框架可以实现更真实、连贯且语义一致的人体运动生成。定量和定性结果证明了我们的方法在多个运动生成模型中的有效性。
+
+</details>
+
+---
+
+## 12. Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation / 比较盲恢复和图像到视频生成在人脸退化下的身份验证
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26883v1](http://arxiv.org/abs/2612.26883v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26883v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Severe image degradation undermines the reliability of automatic face verification. In this paper, we compare two inference paradigms that produce verification-relevant facial representations from synthetically degraded images. Blind face restoration, represented by GFPGAN, OSDFace and CodeFormer, returns a single restored image, whereas image-to-video generation, represented by Wan 2.1 and Wan 2.2, returns a short sequence from which one frame is taken. We test the outputs against an independent clean image of the same identity from Labeled Faces in the Wild, using ArcFace and FaceNet512 embeddings, across five degradation types, three severity levels and two pose protocols on 250 identities. We score every cell against all cross-identity impostor pairs with threshold-independent measures. We note that image-to-video generation does not hold a general advantage, exceeding OSDFace in 14 of 96 matched comparisons. However, restoration is stronger under severe low light, reaching an area under the curve of 0.838 against 0.628, while generation retains a modest edge under Gaussian blur, and severe motion blur is a near tie whose direction depends on the recognition backbone. Under mild corruption, processing of either kind falls below the unprocessed image in 47 per cent of comparisons, declining to 4 per cent at the severest level. Rank-1 identification nevertheless collapses for every pipeline, and most outputs lie closer to another identity than to the correct one. We conclude that the apparent advantage of video generation is largely a product of evaluation design, and that verification compatibility should not be read as identity recovery.
+
+严重的图像质量降低会影响自动人脸验证的可靠性。在本文中，我们比较了两种推理范例，它们从综合退化的图像中生成与验证相关的面部表征。以 GFPGAN、OSDFace 和 CodeFormer 为代表的盲脸恢复返回单个恢复图像，而以 Wan 2.1 和 Wan 2.2 为代表的图像到视频生成返回从中获取一帧的短序列。我们使用 ArcFace 和 FaceNet512 嵌入，针对来自野外标记面孔的相同身份的独立干净图像测试输出，涵盖 250 个身份的五种退化类型、三个严重级别和两个姿势协议。我们使用与阈值无关的度量对所有交叉身份冒名顶替者对的每个细胞进行评分。我们注意到，图像到视频生成并不具有总体优势，在 96 次匹配比较中有 14 次超过了 OSDFace。然而，在严重的低光条件下，恢复能力更强，达到了 0.838 与 0.628 曲线下的面积，而生成在高斯模糊下保留了适度的边缘，而严重的运动模糊则接近平局，其方向取决于识别主干。在轻度腐败情况下，在 47% 的比较中，任何一种处理都低于未处理图像，在最严重的情况下下降到 4%。然而，每个管道的 Rank-1 识别都会崩溃，并且大多数输出​​更接近另一个身份而不是正确的身份。我们的结论是，视频生成的明显优势很大程度上是评估设计的产物，验证兼容性不应被解读为身份恢复。
+
+</details>
+
+---
+
+## 13. AuraWorld: An Agent Harness for Self-Evolving Code to World / AuraWorld：向世界自我进化代码的代理工具
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26709v1](http://arxiv.org/abs/2612.26709v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26709v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.
+
+在代码驱动的世界模型中，编码代理将世界编写为可执行程序，其粗代理视频引导视频扩散模型实现真实观察。作为这个世界的创造者，智能体应该负责观察它、修改它，并使其变得越来越现实并忠实于其预期的设计。我们引入了 AuraWorld，这是一种用于自我进化代码世界模型的代理工具，其中代理利用其编码和审查功能来不断改进呈现代码定义世界的视频传播模型。具体来说，将代理置于世界创建的中心，我们的工具为每个世界优化了专用渲染器，以便渲染器适应代理的想象力。从单个参考图像开始，代理首先使用经过验证的任务代理构建一个可执行世界，然后通过迭代训练一个轻量级的特定于世界的适配器。在每一轮中，当前渲染器都会生成代理视频对，代理会对其进行审查和修复以管理训练数据。通过在每一轮中诊断出的弱点的指导下处理日益具有挑战性的任务，渲染器逐渐实现智能体所设想的世界。广泛的评估表明，AuraWorld 在控制保真度、世界一致性和整体质量方面始终优于现有的代码驱动和交互式视频世界模型。
+
+</details>
+
+---
+
+## 14. How Much Do Human Body Priors Inform 3D Gaze? / 人体先验对 3D 凝视有何影响？
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26668v1](http://arxiv.org/abs/2612.26668v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26668v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reconstructing both how a person moves and where they look from everyday monocular video is essential for virtual reality, character animation, and embodied robotics. While 3D human mesh recovery (HMR) models now predict accurate 3D pose and shape from a single image, 3D gaze estimation still relies on visible frontal faces, large-scale head-crop weak supervision, or complex multi-modal pipelines. We revisit 3D gaze estimation from a body-centric perspective: can a pretrained 3D HMR model also serve as a foundation for gaze estimation? Our key insight is that its reconstructed body geometry provides a structural prior for gaze even when facial cues are unavailable, while its visual features supply complementary appearance cues, especially when the face is visible. We introduce 3D Body Gaze (3BG), a lightweight, backbone-agnostic dual-stream gaze decoder that extends frozen HMR models to jointly recover 3D body meshes and gaze from a single person crop in one forward pass. In the backbone's native 3D head frame, 3BG pairs a pixel-free 3D skeleton stream with a visual stream, supervises each solely with a von Mises-Fisher (vMF) negative log-likelihood, and combines their estimates via closed-form concentration-weighted spherical fusion. Using only standard single-dataset supervision, 3BG with SAM 3D Body achieves errors of 11.4, 16.6, and 18.5 degrees on GFIE, zero-shot CAD-120, and GAFA, outperforming every compared baseline, including multi-modal pipelines and head-crop models pre-trained on millions of pseudo-labelled web heads; with CameraHMR, it achieves 12.2, 15.5, and 19.3 degrees. By accurately recovering 3D gaze across frontal, occluded, and back-facing views while leaving the 3D body mesh untouched, 3BG provides a plug-and-play interface for digital human capture and for learning from third-person human videos in robotics.
+
+从日常单眼视频中重建人的移动方式和视线对于虚拟现实、角色动画和实体机器人技术至关重要。虽然 3D 人体网格恢复 (HMR) 模型现在可以从单个图像预测准确的 3D 姿势和形状，但 3D 凝视估计仍然依赖于可见的正面、大规模头部裁剪弱监督或复杂的多模态管道。我们从以身体为中心的角度重新审视 3D 凝视估计：预训练的 3D HMR 模型也可以作为凝视估计的基础吗？我们的主要见解是，即使在面部线索不可用的情况下，其重建的身体几何形状也为凝视提供了结构先验，而其视觉特征则提供了互补的外观线索，尤其是当面部可见时。我们引入了 3D Body Gaze (3BG)，这是一种轻量级、与骨干网无关的双流注视解码器，可扩展冻结的 HMR 模型，以在一次前向传递中联合恢复单人裁剪中的 3D 身体网格和注视。在主干的原生 3D 头部框架中，3BG 将无像素 3D 骨架流与视觉流配对，仅使用 von Mises-Fisher (vMF) 负对数似然来监督每个流，并通过闭合形式浓度加权球形融合组合它们的估计。仅使用标准的单数据集监督，具有 SAM 3D Body 的 3BG 在 GFIE、零样本 CAD-120 和 GAFA 上实现了 11.4、16.6 和 18.5 度的误差，优于每个比较的基线，包括在数百万个伪标记 Web 头部上预训练的多模式管道和头部裁剪模型；使用CameraHMR，它可以达到12.2、15.5和19.3度。通过准确地恢复正面、遮挡和背面视图的 3D 凝视，同时保持 3D 身体网格不变，3BG 为数字人体捕捉和机器人技术中的第三人称人体视频学习提供了即插即用接口。
+
+</details>
+
+---
+
+## 15. Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers / 我脑袋里的摄像头：视频扩散变压器的头内光线编码
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26568v1](http://arxiv.org/abs/2612.26568v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26568v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Camera control is commonly added to a pretrained video diffusion transformer by fine-tuning it to follow a prescribed camera trajectory. Existing fine-tuning methods add relative camera encodings through a separate attention branch, which must learn its own attention from scratch, or absolute rays to the pretrained queries and keys, which ties attention to an arbitrary world frame. Pretrained heads, however, already attend along cross-frame correspondences, so we let them carry the camera. InHeRE (In-Head Ray Encoding) gives a few of these heads extra value channels expressed in per-token ray cameras, so that their attention delivers the relative camera transform of every match. The camera never enters the attention logits, the model is unchanged at initialization, and its output is invariant to the world frame. Across experiments on text-to-video, image-to-video and multi-image-to-video generation with three video backbones, InHeRE consistently follows the requested camera trajectories more closely than state-of-the-art camera encodings and adapts faster, without degrading video quality.
+
+通常通过微调视频扩散转换器以遵循规定的相机轨迹，将相机控制添加到预训练的视频扩散转换器中。现有的微调方法通过单独的注意力分支添加相对相机编码，该分支必须从头开始学习自己的注意力，或者将绝对光线添加到预训练的查询和键，从而将注意力与任意世界框架联系起来。然而，经过预先训练的头部已经参与了跨帧通信，因此我们让他们携带相机。 InHeRE（头部光线编码）为其中一些头部提供了以每个令牌光线摄像机表示的额外价值通道，以便它们的注意力传递每场比赛的相对摄像机变换。相机永远不会进入注意力逻辑，模型在初始化时保持不变，并且其输出对于世界框架是不变的。在使用三个视频主干进行文本到视频、图像到视频和多图像到视频生成的实验中，InHeRE 始终比最先进的相机编码更紧密地遵循所需的相机轨迹，并且适应速度更快，而不会降低视频质量。
+
+</details>
+
+---
+
+## 16. MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids / MooM：用于异构类人机器人的统一多模态运动引擎
+
+**Date**: 2026-12-16 | **arXiv**: [2612.26521v1](http://arxiv.org/abs/2612.26521v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.26521v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Scaling humanoid control requires executable motion across diverse inputs and robot morphologies. Yet conventional pipelines first reconstruct or generate human motion and then retarget it to each robot, creating an information bottleneck that can compound errors across two inference stages. We present MooM, a unified motion engine whose Many-to-one, one-to-Many architecture maps monocular video, SMPL motion capture, text, and sparse keyframes into a shared space from which lightweight decoders directly predict robot joint trajectories. We jointly train observation encoders and robot decoders under cross-embodiment kinematic supervision, using one-way stop-gradient alignment to anchor visual features to motion capture. With this interface frozen, a heading-local diffusion prior with grouped channel masks unifies text-driven synthesis, keyframe control, and cross-modal continuation without generating intermediate SMPL sequences. Across four benchmarks, MooM improves pose accuracy, kinetic fidelity, and keyframe adherence over retargeting pipelines, with pose gains persisting in closed-loop G1 tracking in MuJoCo. Training just one decoder on motion capture extends all four modalities to a new humanoid. Project page: MooM.
+
+扩展人形控制需要跨不同输入和机器人形态的可执行运动。然而，传统的管道首先重建或生成人体运动，然后将其重新定位到每个机器人，从而产生信息瓶颈，可能会在两个推理阶段混合错误。我们提出了 MooM，一种统一的运动引擎，其多对一、一对多架构将单目视频、SMPL 运动捕捉、文本和稀疏关键帧映射到共享空间，轻量级解码器可以直接预测机器人关节轨迹。我们在跨实体运动学监督下联合训练观察编码器和机器人解码器，使用单向停止梯度对齐将视觉特征锚定到运动捕捉。冻结此接口后，带有分组通道掩码的标题局部扩散先验将文本驱动的合成、关键帧控制和跨模式延续统一起来，而无需生成中间 SMPL 序列。在四个基准测试中，MooM 提高了姿势准确性、动力学保真度和重定目标管道的关键帧依从性，并且姿势增益在 MuJoCo 的闭环 G1 跟踪中持续存在。仅训练一个运动捕捉解码器即可将所有四种模式扩展为一种新的人形机器人。项目页面：MooM。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-17 (30 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-17
