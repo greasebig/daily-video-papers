@@ -27,6 +27,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-19](papers/2026-12-19.md) - 29 papers
 - [2026-12-18](papers/2026-12-18.md) - 16 papers
 - [2026-12-17](papers/2026-12-17.md) - 30 papers
 - [2026-12-16](papers/2026-12-16.md) - 8 papers
@@ -239,6 +240,486 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-19 (29 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-19
+
+**Paper Count**: 29
+
+---
+
+## 1. AMoMo: The Future as a Query for World Motion Models / AMoMo：将未来作为世界运动模型的查询
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29449v1](http://arxiv.org/abs/2612.29449v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29449v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo
+
+我们推出了 AMoMo，这是一种世界运动模型，它将未来作为查询，根据单张 RGB 图像和语言指令来预测接触以及随后的度量 3D 运动。在一个预训练的视频扩散变压器的正向传递中，我们将来自未来标记的注意力聚合到图像网格上的观测标记，并将其与来自观测帧的指令条件特征融合，而无需生成任何未来图像。解码器将此读出值与观察到的深度相结合，预测每个路点的热图和深度图，然后通过相机几何将其提升为 3D。我们在视频DiT中将解码器与LoRA适配器联合训练，仅使用轨迹监督。在七个测试集中，AMoMo 将平均位移误差从最强基线的 24.7 厘米降低至 13.8 厘米，且每次预测的运行时间为 0.35 秒。代码和数据可在以下网址获取：https://yubel426.github.io/AMoMo
+
+</details>
+
+---
+
+## 2. RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking / RankGPO：通过列表式排序实现视频流模型的有效奖励对齐
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29448v1](http://arxiv.org/abs/2612.29448v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29448v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.
+
+组相对策略优化（GRPO）在对齐大型语言模型方面取得了显著进展，但将其扩展到视频扩散模型仍然是一个严重的瓶颈。最有效的视频采样器是基于确定性ODE生成过程的流匹配模型，而这种确定性与GRPO的策略梯度框架所需的随机采样存在根本性冲突。现有工作通过ODE-to-SDE转换来弥合这一差距，将确定性ODE转换为等效的SDE，以注入GRPO所需的噪声，但由此产生的采样器效率低下，收敛缓慢。我们提出了一种组级策略优化算法，该算法直接从同一提示下抽取的样本之间的相对排名中学习。直观地说，模型经过训练来进行排序：奖励模型偏好的样本应产生较低的流匹配速度预测误差，并且在每个组中，奖励诱导的排序分布与模型诱导的排序分布之间的交叉熵提供了一个平滑、可导的目标，从而实现这一点。由于该方法不需要随机策略梯度 rollout，因此在整个训练过程中都能保留高效的确定性 ODE 采样器，从而使收敛速度大大加快。在视频生成基准测试中，这种方法所需的GPU小时数远少于基于SDE的GRPO基线，同时在域内和域外指标上均实现了出色的性能。
+
+</details>
+
+---
+
+## 3. OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation / OctoPhys：对并发事件进行正交解耦，以生成物理上合理的视频
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29445v1](http://arxiv.org/abs/2612.29445v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29445v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting "smoke rising from an incense stick and honey dripping from a spoon" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.
+
+近期的视频生成模型能够生成视觉效果引人入胜的视频，但它们往往难以描绘在物理上合乎情理的动态。当多个物理事件同时发生时，这一挑战就变得更加突出：模型可能会将不同的行为混淆在一起，将一个事件的影响归因于另一个事件所涉及的物体。例如，一个描绘“烟从香中升起，蜂蜜从勺子上滴落”的场景，可能会显示烟从勺子上冒出来。为了解决这个问题，我们推出了OctoPhys，这是一个新颖的框架，通过正交性目标来区分同时发生的物理事件，该目标旨在抑制独立事件之间的干扰；同时，通过对齐目标来促进每个事件的物理合理性动态。我们在VideoPhy2、OctoPhysBench和Physics-IQ上进行的实验涵盖了单个和多个物理事件，结果表明，与基准模型相比，OctoPhys在物理合理性方面有显著提升，并且优于现有方法。我们还发布了OctoPhysBench，这是一个用于评估描绘多个并发物理事件的生成视频的物理合理性的基准。
+
+</details>
+
+---
+
+## 4. FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation / FrontierCutBench：用于专业视频编辑和创作的 AI 代理基准测试
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29424v1](http://arxiv.org/abs/2612.29424v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29424v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead.
+
+现实世界的视频制作需要一个代理来完成整个流程：理解原始的多模态素材、规划剪辑、调用代码或编辑工具，以及渲染出成品视频。然而，现有的基准将视觉子任务、短片段扩散编辑或纯文本代理隔离开来。我们推出了FrontierCutBench，这是一个端到端基准，包含9个类别的225项真实世界任务，涵盖从短片到长片的日常视听素材后期制作，以及前沿的Code2Video和程序化创作，提供可编辑的项目交付和可分析的评估协议。任务按三级“真实值确定性”进行划分：确定性任务，通过编程方式对照精确目标进行评分（L1）；参考引导型任务，将参考检查与独立缺陷扣分相结合（L2）；开放式任务，通过基于证据的评分细则进行评估，并根据人类判断进行校准（L3）。在 13 个接受评估的代理中，没有一个系统的总体得分达到 60/100。Manus 2.0 总体排名第一，GPT-6.3-astra 和 Gemini 4 Neon 紧随其后，位列领先梯队，在创意叙事剪辑（Manus 2.0）、精确修复和 Code2Video 合成（GPT-6.3-astra）以及跨梯队均衡执行（Gemini 4 Neon）方面具有明显的专长。在绝大多数接受评估的代理中，程序化视频创作的表现始终优于真实素材的后期制作和长时段剪辑，这表明精细的时空精度和持续的叙事控制是
+
+</details>
+
+---
+
+## 5. EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration / EVidRL：通过跨阶段执行编排实现高效的长视频强化学习
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29397v1](http://arxiv.org/abs/2612.29397v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29397v1)
+
+**Categories**: cs.LG, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. To this end, EVidRL introduces three complementary techniques: distributed shared-prefix training tailored to compressed attention under context parallelism; cross-engine visual feature reuse between rollout and training; and prompt-affinity routing to improve visual feature and prefix KV cache reuse. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of $2.94\times$ and $2.90\times$, respectively, over a verl 0.9.1 baseline.
+
+长视频强化学习（RL）对于提升视觉-语言模型在电影理解和视频问答等任务中的视觉理解能力至关重要。然而，GRPO 等基于群组的强化学习算法会生成并优化多个共享相同视觉提示的轨迹，从而在各个执行阶段造成大量计算冗余。现有系统缺乏一种统一的方法，无法在训练轨迹、执行引擎和推理副本之间重复利用计算。本文介绍了EVidRL，这是一个冗余感知型执行框架，可在整个强化学习（RL）管道中协调计算的复用。为此，EVidRL 引入了三种相辅相成的技术：针对上下文并行下的压缩注意力量身定制的分布式共享前缀训练；在 rollout 和训练之间进行的跨引擎视觉特征复用；以及提示亲和性路由，以提高视觉特征和前缀 KV 缓存的复用。在两种不同的实验配置下，对 3050 亿参数规模的 DeepSeek-V4-Flash-Vision 模型进行的长期评估表明，与 verl 0.9.1 基线相比，EVidRL 分别实现了 $2.94\times$ 和 $2.90\times$ 的端到端加速。
+
+</details>
+
+---
+
+## 6. PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models / PACE：用于加速扩散模型的相位色散感知缓存调度
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29356v1](http://arxiv.org/abs/2612.29356v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29356v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Feature caching accelerates Diffusion Transformers (DiTs) by reusing or forecasting internal features across denoising steps, but the placement of the few steps that are still fully computed, the cache schedule, is usually set by fixed intervals or by generic feature distances. Both criteria are blind to what is changing in the image and can skip the brief window in which global structure first forms; the resulting errors are never repaired by later steps. We identify this window spectrally: phase-swap and perturbation analyses show that cache-induced structural corruption is carried by the Fourier phase, not the amplitude, of the model's predicted clean signal. Building on this, we propose PACE, a scheduler that calibrates, once per backbone and without training, a phase-dispersion profile measuring how fast the in-band spectral coefficients bend along the trajectory, and places computation anchors at equal quantiles of its cumulative mass. This equal-mass rule is the minimax- and convex-cost-optimal partition of the calibrated profile, is prompt-invariant after normalization, and plugs into reuse- and prediction-based caches with an anchor lookup and no runtime cost. Under identical numbers of function evaluations, PACE improves fidelity to full sampling on FLUX.1-dev, SiT-XL/2, Wan2.1-1.3B, and HunyuanVideo-13B; on video generation it raises PSNR over the strongest baseline, SeaCache, by 6.5-13.6 dB while matching its latency, and it is the only schedule that recovers the motion dynamics of full sampling.
+
+特征缓存通过在去噪步骤中重用或预测内部特征来加速扩散变换器 (DiT)，但仍需完全计算的少数步骤的位置（即缓存调度）通常由固定间隔或通用特征距离来设定。这两个标准都无法感知图像中正在发生的变化，并且可能会错过全局结构最初形成时的短暂窗口；由此产生的误差永远不会在后续步骤中得到修正。我们通过频谱来识别这个窗口：相位交换和扰动分析表明，缓存引起的结构性损坏是由模型预测的干净信号的傅里叶相位而非振幅所承载的。在此基础上，我们提出了 PACE，这是一种调度器，它在每个主干网络上校准一次（无需训练），校准一个相位色散剖面，该剖面用于测量带内频谱系数沿轨迹弯曲的速度，并将计算锚点放置在其累积质量的等分位数上。这一等质量规则是校准后的谱的最小-最大和凸成本最优划分，在归一化后对提示具有不变性，并通过锚点查找嵌入基于重用和预测的缓存，且不产生运行时成本。在函数评估次数相同的情况下，PACE 提高了 FLUX.1-dev、SiT-XL/2、Wan2.1-1.3B 和 HunyuanVideo-13B 上对全采样结果的保真度；在视频生成方面，PACE 将 PSNR 相对于最强的基准 SeaCache 提高了 6.5-13.6 dB，同时延迟与之相当，并且它是唯一能够恢复
+
+</details>
+
+---
+
+## 7. ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation / ReelBranch：用于长时程智能体视频生成的强化学习
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29305v1](http://arxiv.org/abs/2612.29305v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29305v1)
+
+**Categories**: cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. At each training checkpoint, ReelBranch compares alternative arguments for the same tool using similarity-weighted estimates from a frozen bank of scored continuations. CacheTree clusters semantically similar paths to allocate a fixed branching budget. AsyncFlow overlaps policy updates with background rollouts whose scores inform subsequent comparisons. We derive conditional bounds on reward estimation error and its effect on local advantages. ReelBranch RL ranks first among nine configurations on all three metrics, improving over the base model Qwen3.8-27B by 4.64, 5.28, and 4.08 points on VBench (6D), ViMax-Bench, and VBench-Long (6D), respectively.
+
+在长时程的智能体视频生成中，终态奖励对单个工具调用提供的监督有限。直接评估替代动作需要渲染和评分多个视频。我们提出了 ReelBranch，这是一个强化学习框架，能够在相应视频完成之前进行局部信用分配和策略更新。在每个训练检查点，ReelBranch都会使用来自已评分延续冻结库的相似性加权估计值，对同一工具的备选参数进行比较。CacheTree 将语义相似的路径聚类，以分配固定的分支预算。AsyncFlow 将策略更新与后台 rollout 相重叠，后者得分将用于后续比较。我们推导了奖励估计误差的条件界限及其对局部优势的影响。ReelBranch RL 在所有三项指标上均在九种配置中排名第一，在 VBench (6D)、ViMax-Bench 和 VBench-Long (6D) 上分别比基准模型 Qwen3.8-27B 提高了 4.64、5.28 和 4.08 分。
+
+</details>
+
+---
+
+## 8. WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence / WorldAtlas：面向世界智能的世界生成统一大规模基准
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29238v1](http://arxiv.org/abs/2612.29238v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29238v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.
+
+世界生成旨在合成持久性世界，其状态在不同的视角和时间中保持不变，在物理上合理的动态下演化，并忠实地响应摄像机和动作控制。然而，视频合成、以摄像头为条件的视频生成、显式 3D 和 4D 生成以及交互式世界模型是通过不同的任务、界面和指标进行评估的，这使得人们难以判断视觉质量是否反映了一个一致的世界。我们推出了WorldAtlas，这是一个统一的基准，包含5,000个核心图像条件世界规范、960个特定持续时间的记忆输入以及4,961个评估方参考视频。一种共享的下一状态协议将每个规范映射到模型的原生接口，记录不受支持的控制，并将所有输出评估为视频，从而实现跨范式的能力级比较。WorldAtlas衡量生成质量、时空一致性、物理合理性和可控性，并额外提供针对记忆的长期重访测试。我们对指标的判别力、稳健性、冗余性以及与人类判断的一致性进行了审核，并在现有指标存在缺漏之处引入了补充性度量。在 44 个模型/变体和 113 次排行榜运行中，我们发现感知保真度和世界一致性之间存在反复出现的矛盾：高视觉质量往往伴随着较差的摄像头控制或不合情理的动态。交互式 rollout 可以保持局部平滑，但会失去动作保真度和场景可恢复性。在 19 个
+
+</details>
+
+---
+
+## 9. DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network / DualWM：基于单扩散网络的特征空间规划和视频生成
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29191v1](http://arxiv.org/abs/2612.29191v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29191v1)
+
+**Categories**: cs.RO, cs.CV, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation. First, we introduce DualWM, a video diffusion world model that also predicts the features of a vision foundation model (DINOv2) in its first denoising step, from the past frames and the candidate actions alone. These features capture the content and layout of the scene rather than its exact appearance, so a planner can compare the prediction directly with the goal image after a single denoising step, without generating the video. Second, we show that DualWM plans more accurately than three feature-space world models. On held-out DROID episodes, it reduces the error of the planned motion from 4.3 cm for the best of them to 2.6 cm, and it reaches the goal more often in closed loop, both in simulation and on a real robot. Third, we show that the network also generates better video than the same model trained for video alone, most clearly on the wrist camera, by feeding the predicted features back during generation.
+
+特征空间世界模型可以预测图像特征，规划器可以将这些特征与目标图像进行比较，但它们不会生成视频。视频扩散世界模型可以生成视频，但每次预测都需要数十个去噪步骤，对于需要比较数千个候选方案的规划器来说，这太多了。我们展示了一个网络既可以作为用于规划的特征空间世界模型，也可以作为用于生成的视频世界模型。首先，我们介绍了 DualWM，这是一种视频扩散世界模型，它仅根据过去的帧和候选动作，在其第一个去噪步骤中预测视觉基础模型（DINOv2）的特征。这些特征捕捉的是场景的内容和布局，而不是其确切外观，因此规划器可以在经过一次去噪步骤后直接将预测结果与目标图像进行比较，而无需生成视频。其次，我们展示了DualWM的规划准确性优于三种特征空间世界模型。在留出的DROID片段中，它将计划运动的误差从其中表现最佳的模型的4.3厘米降至2.6厘米，并且在模拟和真实机器人上，它在闭环中更常达到目标。第三，我们展示了该网络通过在生成过程中将预测的特征反馈回去，也能生成比仅针对视频进行训练的同款模型更好的视频，这一点在腕部摄像头上表现得最为明显。
+
+</details>
+
+---
+
+## 10. StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching / StereoGraft：通过立体分支实现无需训练的文本生成立体视频
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29130v1](http://arxiv.org/abs/2612.29130v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29130v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: periodic refreshes align shared surfaces with the evolving left view while preserving the right branch's own predictions in disoccluded regions. This mechanism supports concurrent sampling without modifying the generator's weights or architecture. The same approach converts existing videos to stereo through inversion, with direct control over stereo separation in both tasks. Experiments on Wan 2.1 and LTX-2.3 demonstrate the method's applicability across video backbones. On Wan 2.1, StereoGraft achieves the best stereo-quality and right-view image-quality scores among the evaluated methods at all four tested disparity settings in both tasks. Compared with the closest training-free baseline, it reduces multi-view inconsistency by 18-22% in real-video conversion, and generates stereo videos from text in less than half the time.
+
+立体视频生成需要两个视图在共享表面上保持一致，同时连贯地合成仅单眼可见的区域。我们推出了StereoGraft，这是一种无需训练的方法，可将冻结的文本生成视频模型转化为可控的立体视频生成器。我们的关键观察结果是，从中间视频预测中估算的深度在采样早期（在精细外观细节出现之前）就会趋于稳定。这使我们能够通过深度引导的潜在变形，从左视图的正在进行的采样轨迹中衍生出右视图，从而将大多数采样步骤留下来用于合成新可见区域。为了在两个视图发展过程中保持一致性，我们引入了“捐赠链”：定期刷新使共享表面与不断演变的左视图保持一致，同时在去遮挡区域保留右分支自身的预测。该机制支持并行采样，无需修改生成器的权重或架构。同样的方法通过反演将现有视频转换为立体视频，并在两项任务中直接控制立体分离。在 Wan 2.1 和 LTX-2.3 上进行的实验表明，该方法适用于各种视频主干。在 Wan 2.1 上，在两项任务的所有四个测试视差设置中，StereoGraft 在所评估的方法中取得了最佳的立体质量和右视图图像质量得分。与最接近的免训练基线相比，它在真实视频转换中将多视角不一致性降低了18-22%，并从……生成立体视频。
+
+</details>
+
+---
+
+## 11. DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising / DirectAct：动作专家无需去噪即可预测动作片段
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29037v1](http://arxiv.org/abs/2612.29037v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29037v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a $π$-style VLA based on $π_{0.5}$. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On $π$-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by $7.74$ to $9.47\times$ and the full policy by $1.19$ to $1.98\times$ at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising.
+
+世界动作模型（WAM）和视觉-语言-动作模型（VLA）中的流匹配动作专家通常通过迭代去噪来生成动作片段。直接预测能否在保持控制性能的同时减少计算量？我们推出了DirectAct，这是一种确定性方法，保留了条件主干和动作专家的架构。我们将投影动作内容嵌入向量设置为零，并使用机器人演示直接监督整个动作片段。DirectAct只需要一次前向传播，无需噪声采样、速度积分或教师蒸馏。我们比较了两种混合Transformer（MoT）模型中的动作生成方法，即Fast-WAM和基于$π_{0.5}$的$π$-型VLA。我们在每个设置中匹配训练数据和预算，并在Fast-WAM中保留视频预测目标。在Fast-WAM/RoboTwin上，传统流匹配和MeanFlow的一步积分在平均成功率上均落后于十步基线超过12个百分点，而DirectAct的落后幅度不到0.25个百分点。在$π$-style VLA/LIBERO上，DirectAct仅落后于最佳方法0.5个百分点。在使用Fast-WAM时，DirectAct和十步流匹配在四项现实世界的Franka任务中实现了相似的平均成功率。在RoboTwin上，DirectAct在训练早期也比十步基线更快地达到了较高的闭环成功率。在受控的多路径测试中，DirectAct实现了相当或更高的
+
+</details>
+
+---
+
+## 12. Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction / 使用SubtleLens进行主动行为感知：用于二人互动中非言语变化的演进式工具
+
+**Date**: 2026-12-17 | **arXiv**: [2612.29005v1](http://arxiv.org/abs/2612.29005v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.29005v1)
+
+**Categories**: cs.CL, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.
+
+在面对面交谈中，未言明的含义往往通过转瞬即逝的非言语变化显现出来：在二人互动的情境中，短暂的视觉或声音表现与个人基线有所偏离。以往的范式将行为视为固定标签的片段分类或通用的视频问答，忽视了二人互动。我们引入了“主体行为感知”的概念，将行为观察定位为对完整双人流的主动、基于情境的调查。我们构建了DyadKit，这是一个用于二元视频的多模态提取和查询引擎；还构建了SubtleLens，这是一个用于驾驭演化的受控测试平台。在针对留存对话的具有成本效益的前沿LLM中，我们的研究揭示了一致的模式。未受指导的智能体与同类的意见一致性远高于与人类的一致性，且错过了大多数人类的变化。在没有指导的情况下暴露所有多模态信号，无法仅通过视频提升归因能力，而仅有动作线索仍能保留大多数视频时间点的记忆。在受控演化下，编辑器共同演化出简洁的指南和Python工具，从而提升发现和归因能力。在单个基础模型上演化而来的冻结Harness在留出对话组中实现了零样本迁移，既提高了对第三人称转换的识别能力，也提高了对隐藏的私人自我报告的识别能力。经过演进的工作流程统一了检测器的使用和视觉批处理，而广泛的视角转换发现和预算紧张的显著性排名仍是未解决的开放性挑战。
+
+</details>
+
+---
+
+## 13. InMem: Your VLM Already Knows What to Remember in Streaming Video / InMem：您的VLM已经知道在流媒体视频中记住什么
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28931v1](http://arxiv.org/abs/2612.28931v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28931v1)
+
+**Categories**: cs.CV, cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive.We present \textbf{InMem}, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection.During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches.At query time, integrated gradients estimate each block's contribution to answer predictions and guide selection under a fixed visual token budget.For multiple-choice queries, attribution differences across candidate answers favor blocks that distinguish competing hypotheses.The same model then revisits selected source frames at higher spatial resolution with denser temporal sampling to confirm or revise its preliminary prediction.InMem thus couples compact memory with detailed evidence processing, requiring neither auxiliary representation or retrieval models nor backbone updates.Across three streaming video benchmarks and two backbones, InMem achieves the highest overall accuracy among the evaluated training-free memory baselines on StreamArena historical retrospection and S-EMBER. Ablations support the use of decoder representations and prediction attribution for memory organization and evidence selection.
+
+流式视频理解需要在已知未来查询之前保留视觉历史，并在查询到达后识别相关证据。我们提出了\textbf{InMem}，这是一个框架，它使用冻结的回答模型的前向表示来组织历史，并使用后向预测信号来指导证据选择。在流式传输过程中，InMem检测解码器隐藏状态中的事件转换，并将帧分组为具有紧凑低分辨率缓存的事件块。在查询时，集成梯度估计每个块对答案预测的贡献，并在固定的视觉标记预算下指导选择。对于多项选择式查询，候选答案之间的归因差异有利于区分相互竞争的假设的区块。然后，同一模型以更高的空间分辨率和更密集的时间采样重新审视选定的源帧，以确认或修订其初步预测。因此，InMem将紧凑的记忆与详细的证据处理相结合，既不需要辅助表示或检索模型，也不需要更新主干。在三个流式视频基准和两个主干上，InMem在StreamArena历史回顾和S-EMBER上评估的无训练记忆基线中实现了最高的总体准确率。消融实验支持使用解码器表征和预测归因来进行记忆组织和证据选择。
+
+</details>
+
+---
+
+## 14. Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL / Phy-Judger：用于联合提示和视频强化学习的物理学习奖励
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28916v1](http://arxiv.org/abs/2612.28916v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28916v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+While modern video generators synthesize visually compelling clips, they frequently violate basic physical laws. Many reinforcement learning (RL) methods for video generation rely on hand-crafted verifiers that use object tracks, 3D estimates, or simulation states to check individual physical properties. These measurements can be unreliable in open-world scenes, and violations outside each verifier's scope go unpenalized. We learn a reward that localizes physical violations in space and time and use it to jointly train a prompt rewriter and a video generator through online RL. We curate 10,114 video preference pairs spanning 25 sub-scenes in five physical categories. We assign preferences by construction, pairing real and synthetic videos, outputs of stronger and weaker generators, or videos generated from original and perturbed prompts. Annotators identify the visible evidence for each label, and we filter the resulting rationales for consistency. We train Phy-Judger, a vision-language reward model, to identify violations with time intervals and bounding boxes before predicting preferences and scores across six physical dimensions. Both policies learn from the same generated videos using advantages normalized separately for each dimension. When prompts omit physical details, the rewriter specifies material, contact, and support conditions while preserving the requested event. Joint RL raises VBench-2.0 Physics from 75.80% to 78.83% on MiniMax-H3 and from 59.76% to 64.14% on Wan2.1-1.3B. On MiniMax-H3, it also raises PhyWorldBench physical commonsense from 0.155 to 0.203 and yields a 16.0-percentage-point win--loss margin in blinded human evaluations.
+
+虽然现代视频生成器能够合成视觉效果引人入胜的片段，但它们经常违反基本的物理定律。许多用于视频生成的强化学习（RL）方法依赖于人工设计的验证器，这些验证器使用物体轨迹、3D估计或模拟状态来检查个体的物理属性。在开放世界场景中，这些测量结果可能不可靠，且超出每个验证器范围的违背情况不会受到惩罚。我们学习了一种奖励，该奖励能够在空间和时间上定位物理违背情况，并使用该奖励通过在线强化学习（RL）联合训练提示重写器和视频生成器。我们整理了 10114 对视频偏好对，涵盖五个物理类别的 25 个子场景。我们通过构建来分配偏好，将真实视频与合成视频、性能更强与性能更弱的生成器输出、或由原始提示与扰动提示生成的视频进行配对。标注人员识别每个标签的可见证据，然后我们对由此产生的理由进行筛选，以确保一致性。我们训练了一种视觉-语言奖励模型Phy-Judger，使其能够通过时间间隔和边界框来识别违背情况，然后再预测六个物理维度上的偏好和得分。两种策略都从同一批生成的视频中学习，并对每个维度的优势进行单独归一化处理。当提示中省略物理细节时，改写器会指定材料、接触和支撑条件，同时保留所要求的事件。联合强化学习将 VBench-2.0 Physics 在 MiniMax-H3 上的得分从 75.80% 提高到 78.83%，在……上的得分从 59.76% 提高到 64.14%。
+
+</details>
+
+---
+
+## 15. PhyState: From RGB to Physics-Grounded 4D Latent World Models / PhyState：从 RGB 到基于物理的 4D 潜在世界模型
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28870v1](http://arxiv.org/abs/2612.28870v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28870v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must both perceive and forecast well. We test five pretrained encoders, frozen and finetuned, on synthetic and real robot data. We find that good perception does not imply good forecasting, and that 4D supervision, not RGB reconstruction, makes a better latent. From a single RGB frame, PhyState matches PointWorld-L, which takes 3D points as input, on 3D point prediction. It also beats a video generation baseline on real-world rope manipulation with model-predictive control. Project page: https://phystate.github.io/.
+
+我们推出了PhyState，这是一种世界模型，能够根据RGB预测基于物理的4D未来。PhyState 不预测像素，而是预测物体在三维空间中的位置、移动速度以及何时发生碰撞。我们的核心想法是，利用预训练的视觉编码器构建一个用于4D感知的紧凑型潜在空间，并将其向前推进，以生成多种不同的未来。我们利用4D感知模型，从预测的潜在变量中解码未来的3D点轨迹、速度和碰撞。一个好的潜在空间必须既能很好地感知，又能很好地预测。我们对五种预训练编码器（冻结和微调）进行了测试，测试使用了合成数据和真实机器人数据。我们发现，良好的感知并不意味着良好的预测，而且4D监督（而非RGB重建）可以生成更好的潜在空间。从单个RGB帧来看，在3D点预测方面，PhyState与以3D点作为输入的PointWorld-L相匹配。在采用模型预测控制的真实世界绳索操作中，它还优于视频生成的基准。项目页面： https://phystate.github.io/。
+
+</details>
+
+---
+
+## 16. AnySole: Visual-Tactile Human Motion Reconstruction under Visual Failure / AnySole：视觉失效下的视觉-触觉人体运动重建
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28751v1](http://arxiv.org/abs/2612.28751v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28751v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Human motion is driven by continuous physical interaction between the body and the environment. Monocular vision struggles to observe this process when the body is occluded, leaves the field of view, or the video is interrupted, whereas wearable multimodal plantar sensors continuously record foot-ground contact and foot inertial information; how to keep recovering human motion as vision degrades and is eventually lost, however, still lacks systematic study. We present AnySole, a visual-tactile human motion reconstruction framework for visual failure. AnySole builds a unified motion representation with modality-specific encoding and shared motion decoding. Through modality-combination pre-training and visual-degradation-aware adaptation, the model fuses both modalities when vision is reliable, compensates for missing motion evidence with touch when vision degrades, and recovers body pose from plantar signals alone when vision is completely lost, while an independent tactile-inertial branch recovers the root trajectory. On newly collected synchronized monocular video, plantar signals and motion capture data, we evaluate AnySole under lower-body occlusion, scene occlusion and temporal dropout. AnySole improves motion reconstruction under visual degradation by exploiting touch, and continues to recover human pose and trajectory when vision is completely lost.
+
+人体运动是由身体与环境之间持续的物理相互作用驱动的。当人体被遮挡、离开视野或视频中断时，单目视觉难以观察这一过程，而可穿戴式多模态足底传感器则会持续记录足地接触和足部惯性信息；然而，对于如何在视觉退化并最终丧失的情况下持续重建人体运动，仍缺乏系统的研究。我们推出了AnySole，这是一个针对视觉失效的视觉-触觉人体运动重建框架。AnySole 通过模态特异性编码和共享运动解码，构建统一的运动表示。通过模态组合预训练和视觉退化感知自适应，该模型在视觉可靠时融合两种模态，在视觉退化时用触觉补偿缺失的运动证据，在视觉完全丧失时仅从足底信号中恢复身体姿态，同时一个独立的触觉-惯性分支恢复根轨迹。我们利用新采集的同步单目视频、足底信号和动作捕捉数据，在下半身遮挡、场景遮挡和时间性dropout的情况下对AnySole进行了评估。AnySole 通过利用触觉来改善视觉退化下的运动重建，并在视觉完全丧失时继续重建人体姿态和轨迹。
+
+</details>
+
+---
+
+## 17. Panode: World Exploration via Incremental Panoramic Node Generation / Panode：通过增量全景节点生成进行世界探索
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28675v1](http://arxiv.org/abs/2612.28675v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28675v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Generating explorable worlds from a single image is a foundational capability for interactive content creation. Existing methods mostly expand the world through perspective video generation, leading to error accumulation over long-range exploration. To address this, we present Panode, which recasts world exploration as sparse panoramic node generation. Instead of densely sampling frames, we build up the world from a sequence of panoramic nodes, each producing a full 360 observation. At each node, a generative model jointly completes the panoramic RGB and depth, yielding a geometry-consistent omnidirectional observation. The new RGB-D panorama is then lifted into a 3D Gaussian scene and refined via sliding-window optimization over recent nodes. For efficient exploration, we further design an active trajectory planner that chooses the next node by balancing exploration value against motion feasibility. By tightly coupling generation, reconstruction, and planning, Panode progressively expands a single image into a coherent, explorable world. Experiments demonstrate that Panode achieves strong generation quality and exploration efficiency.
+
+从单张图像生成可探索的世界是互动式内容创作的一项基础能力。现有方法大多通过生成透视视频来扩展世界，这会导致在长距离探索过程中出现误差累积。为了解决这个问题，我们推出了Panode，它将世界探索重新定义为稀疏全景节点的生成。我们不是对帧进行密集采样，而是通过一系列全景节点来构建世界，每个节点都能生成全 360 度的观测。在每个节点上，生成模型共同完成全景RGB和深度，从而得到几何一致的全方位观测。然后，将新的RGB-D全景提升为3D高斯场景，并通过对最近节点的滑动窗口优化进行细化。为了实现高效探索，我们进一步设计了一个主动轨迹规划器，该规划器通过平衡探索价值与运动可行性来选择下一个节点。通过将生成、重建和规划紧密结合，Panode 逐步将单张图像扩展为一个连贯且可探索的世界。实验表明，Panode实现了出色的生成质量和探索效率。
+
+</details>
+
+---
+
+## 18. RoboForcing: Streaming Action-Conditioned World Models across Embodiments / RoboForcing：跨实体流式传输动作条件世界模型
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28590v1](http://arxiv.org/abs/2612.28590v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28590v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.
+
+动作条件视频世界模型为模拟具身人工智能的物理交互提供了一种有前景的方法。为了支持策略学习、评估和规划等应用，这些模型需要从各种物理交互来源中学习，忠实地遵循指令动作，并高效地生成未来观测结果。然而，由于不同来源的动作空间和摄像头配置存在差异，因此从多种来源中学习具有挑战性。我们提出了RoboForcing，这是一种流式动作条件视频世界模型，在人类和机器人交互视频上联合训练。我们使用每帧摄像机姿态将手和夹爪关键点投影到图像平面上，从而将人类和机器人的动作都表示为二维轨迹。我们使用7227小时的视频训练了一个混合专家（MoE）扩散变压器，其总参数量为300亿，每个token的活动参数量为29亿。为了实现高效的流式生成，我们将块因果训练与一致性蒸馏相结合，并使用更高保真度的双向模型作为目标分布，进一步优化生成器在其自身的 rollout 上。我们评估了在人与机器人交互中的视频预测，并在以人为中心的视频基准上测量了动作可控性。在涵盖人类与机器人交互的99个留存案例中，我们的4步蒸馏生成器在PSNR方面比其40步因果教师优越0.45 dB的中位数。在我们的自我中心人类视频生成基准上，
+
+</details>
+
+---
+
+## 19. Every Token Counts: A Self-Similarity based Framework for Counting in Video-LLMs / 每个标记都至关重要：一种基于自相似性的视频-LLM计数框架
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28588v1](http://arxiv.org/abs/2612.28588v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28588v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video-LLMs have emerged as powerful tools for video understanding, but they still struggle with fine-grained tasks like counting. Simple fine-tuning on counting data improves this, however it comes at a cost of general video understanding performance. To address this, we propose ETCounts, a method which leverages self-similarity to capture local fine-grained counting information. We inject this into the model using a dynamic residual correction framework to preserve general video reasoning performance. We evaluate this approach on our curated counting dataset Q-Count, featuring longer videos and multiple actions per video as opposed to current single-action repetitive counting datasets. Experiments on Q-Count, Video-MME and MVBench show that our approach reduces counting error by up to 60% while maintaining effectiveness on other tasks.
+
+视频-LLM 已成为视频理解的强大工具，但它们在计数等细粒度任务上仍存在困难。对计数数据进行简单的微调可以改善这一点，但代价是牺牲了通用的视频理解性能。为了解决这个问题，我们提出了ETCounts，这是一种利用自相似性来捕捉局部精细计数信息的方法。我们使用动态残差校正框架将此信息注入模型，以保持通用的视频推理性能。我们在精心整理的计数数据集 Q-Count 上评估了这种方法，该数据集包含更长的视频和每个视频中的多个动作，与当前包含单动作重复计数的数据集形成鲜明对比。在 Q-Count、Video-MME 和 MVBench 上进行的实验表明，我们的方法将计数误差降低了多达 60%，同时在其他任务上保持了有效性。
+
+</details>
+
+---
+
+## 20. GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving / GMWorld：面向自动驾驶的几何感知多模态生成
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28461v1](http://arxiv.org/abs/2612.28461v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28461v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint camera and LiDAR generation supports data augmentation and simulation-based testing for autonomous driving. Existing cascaded methods rely on intermediate outputs. Although single-stage generation avoids this, cross-modal correspondence remains ambiguous due to differences in sensor projection and sampling. Moreover, existing single-modal fidelity metrics do not capture cross-modal geometric consistency. To this end, we propose GMWorld, a geometry-aware framework for multimodal generation. To establish cross-modal geometric correspondence, we introduce a Ray Geometry Prior (RGP) to construct geometric candidates and employ Bidirectional Geometric Interaction (BGI) to select and transfer complementary information. Reliability-aware Geometric Refinement (RGR) further adjusts candidate weights and modulates message strength during training. Besides, we introduce X-Metric, an evaluation suite that quantifies cross-modal geometric consistency in terms of regional distributions, boundary alignment, local range ordering, and pointwise range consistency. On nuScenes, GMWorld achieves an FID/FVD of 2.72/8.83 for video generation, an MMD/JSD of $0.13 \times 10^{-4}$/0.027 for point-cloud generation, and an aggregate cross-modal consistency score (XMC) of 75.83. The generated data also improve downstream perception, highlighting GMWorld's potential for data generation in driving simulators.
+
+联合摄像头和激光雷达生成支持数据增强和基于仿真的自动驾驶测试。现有的级联方法依赖于中间输出。虽然单阶段生成避免了这种情况，但由于传感器投影和采样存在差异，跨模态对应关系仍然模糊不清。此外，现有的单模态保真度指标无法捕捉跨模态几何一致性。为此，我们提出了 GMWorld，这是一个用于多模态生成的几何感知框架。为了建立跨模态几何对应关系，我们引入了射线几何先验（RGP）来构建几何候选，并采用双向几何交互（BGI）来选择和传递互补信息。可靠性感知几何精化（RGR）在训练过程中进一步调整候选权重并调节信息强度。此外，我们还引入了 X-Metric，这是一个评估套件，用于从区域分布、边界对齐、局部范围排序和点范围一致性方面量化跨模态几何一致性。在 nuScenes 上，GMWorld 在视频生成方面实现了 2.72/8.83 的 FID/FVD，在点云生成方面实现了 $0.13 \times 10^{-4}$/0.027 的 MMD/JSD，以及 75.83 的聚合跨模态一致性得分 (XMC)。生成的数据还提高了下游感知能力，凸显了 GMWorld 在驾驶模拟器中生成数据的潜力。
+
+</details>
+
+---
+
+## 21. Rollout Endpoint Supervision for Image and Video Generation with Flow Matching / 使用流匹配功能推出图像和视频生成的端点监管
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28260v1](http://arxiv.org/abs/2612.28260v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28260v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+During sampling, an error in the predicted velocity changes the latent used for the next prediction. We fine-tune flow-matching models with an endpoint loss alongside the standard pointwise velocity loss. During training, we select one interval of a base sampling schedule and split it near its midpoint in noise strength. The model takes two Euler substeps within that interval, using the first update to predict the velocity for the second. We compare the resulting endpoint with the analytical endpoint from the same clean sample and noise realization. We recompute the first prediction during backpropagation. At inference, we use the original sampler and keep the number of velocity evaluations fixed for each step budget. We vary dimension-wise dispersion weighting independently. Across four image models evaluated at 8, 12, 16, and 20 Euler steps on 200 training-set prompts, rollout training lowers Clean-FID in all 16 model-budget pairs with either reduction. The gain averages 6.03 points across the two error-reduction schemes. Averaged over pointwise and rollout training, dispersion weighting lowers Clean-FID in 12 of 16 pairs, by 0.53 points on average across all 16. We evaluate two video models on 100 fixed prompt and first-frame pairs. On Wan2.2-TI2V-5B, both rollout configurations improve consistency, smoothness, and aesthetics relative to standard flow matching at every budget while reducing motion intensity. On LTX-2, dispersion-weighted rollout improves background consistency at every budget while reducing motion smoothness. With one training seed per configuration, these comparisons leave open how much timestep sampling, intermediate-state exposure, endpoint supervision, and training computation each contribute to the gains.
+
+在采样过程中，预测速度的误差会改变用于下一次预测的潜在变量。我们使用端点损失以及标准的点式速度损失对流匹配模型进行微调。在训练过程中，我们选择基准采样计划的一个区间，并在噪声强度接近其中点的位置将其分割。模型在该区间内执行两个欧拉子步长，使用第一次更新来预测第二次的速度。我们将所得的端点与来自同一干净样本和噪声实现的分析端点进行比较。我们在反向传播过程中重新计算第一次预测。在推理时，我们使用原始采样器，并使每个步数预算的速度评估次数保持不变。我们独立地改变按维度的离散加权。在200个训练集提示上，对8、12、16和20个欧拉步的四个图像模型进行评估，在所有16个模型-步数配对中，展开训练均降低了Clean-FID，且均有减少。在两种误差降低方案中，增益平均为6.03分。在点式训练和 rollout 训练的平均值上，分散加权在 16 对中的 12 对中降低了 Clean-FID，在所有 16 对中平均降低了 0.53 分。我们使用 100 个固定的提示和第一帧对来评估两个视频模型。在 Wan2.2-TI2V-5B 上，两种 rollout 配置在每个预算下都比标准流匹配提高了连贯性、平滑度和美观度，同时降低了运动强度。在 LTX-2 上，分散加权 rollout 提高了背景
+
+</details>
+
+---
+
+## 22. Seeing Around Occlusions: Steering Video Diffusion with Geometric Anchors for Training-Free Stereo Video Synthesis / 看穿遮挡：使用几何锚点引导视频扩散，实现无需训练的立体视频合成
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28176v1](http://arxiv.org/abs/2612.28176v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28176v1)
+
+**Categories**: cs.CV, cs.AI
+
+**Code**: https://github.com/MindVision-AI/GeoSVS.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Despite the remarkable success of video diffusion models in high-fidelity generation, synthesizing stereo video remains challenging due to the demand of cross-view consistency. Existing methods struggle with structural distortions from naive warping or require computationally prohibitive fine-tuning of video foundation models. In this paper, we present Geometry-guided Stereo Video Synthesis (GeoSVS), a novel, training-free framework that elegantly synergizes explicit geometric constraints with the robust implicit priors of pre-trained video diffusion models. To overcome the limitations of standard 3D warping, our framework introduces two core innovations. First, Cross-Frame Geometry-Guided Sampling (CFGS) accurately reconstructs disoccluded areas by aggregating reliable pixels across frames, providing a physically grounded geometric reference. Second, an Intra-Step Latent Refinement stage employs Dual-Path Latent Alignment (DLA) to seamlessly harmonize these structural anchors with the diffusion model's latent space. By integrating precise geometric guidance, GeoSVS produces stereoscopically accurate videos with highly stable, temporally coherent textures. In addition, we present a new benchmark dataset that supports more reliable full-reference evaluation than existing no-reference benchmarks with diverse domains and controllable disparity settings. Extensive experiments on this benchmark demonstrate that our approach consistently outperforms existing baselines in both perceptual quality and cross-view consistency. The code is available at https://github.com/MindVision-AI/GeoSVS.
+
+尽管视频扩散模型在高保真生成方面取得了显著成功，但由于需要跨视图一致性，合成立体视频仍然是一项具有挑战性的任务。现有方法难以解决简单变形导致的结构失真问题，或者需要对视频基础模型进行计算量极大的微调。在本文中，我们提出了几何引导式立体视频合成（GeoSVS），这是一个新颖的、无需训练的框架，它巧妙地将显式几何约束与预训练视频扩散模型的稳健隐式先验相结合。为了克服标准 3D 变形的局限性，我们的框架引入了两项核心创新。首先，跨帧几何引导采样（CFGS）通过聚合跨帧的可靠像素来准确重建遮挡消除区域，从而提供具有物理依据的几何参考。其次，步内潜在精化阶段采用双路径潜在对齐（DLA）方法，将这些结构锚点与扩散模型的潜在空间无缝融合。通过整合精确的几何引导，GeoSVS 生成立体感准确的视频，具有高度稳定、时间上连贯的纹理。此外，我们还提供了一个新的基准数据集，该数据集具有多样化的域和可控的视差设置，相比现有的无参考基准，能够支持更可靠的全参考评估。针对该基准数据集的大量实验表明，我们的方法在以下两个方面始终优于现有基准：
+
+</details>
+
+---
+
+## 23. GenLoop: Adaptive Looped Diffusion Transformer for Video Generation / GenLoop：用于视频生成的自适应循环扩散变换器
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28061v1](http://arxiv.org/abs/2612.28061v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28061v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Denoising difficulty in video generation varies substantially across steps, yet existing methods typically rely on uniform per-step computation or rigid stage-wise switching, limiting the flexibility of computation allocation. To address this limitation, we propose GenLoop, a Looped Video DiT framework that dynamically allocates computational depth according to the evolving generation state. We first construct a multi-exit Looped Video DiT and train it with Progressive Multi-Exit Distillation (PMD) to enable reliable denoising at different loop depths. We then formulate loop-depth allocation as a sequential decision-making problem and introduce an autoregressive routing policy conditioned on the current generation state and denoising history. To optimize this policy, we define a trajectory-level utility that balances generation quality and computational cost, and develop a two-stage optimization strategy consisting of offline Utility-Weighted Regression (UWR) followed by online Utility-Guided Policy Optimization (UGPO). Extensive experiments on VBench and VBench 2.0 demonstrate that GenLoop outperforms larger video generation models while substantially reducing latency compared with full-depth looping at comparable generation quality.
+
+在视频生成中，去噪难度在各步骤之间存在很大差异，但现有方法通常依赖于统一的单步计算或僵化的分阶段切换，从而限制了计算分配的灵活性。为了解决这一局限性，我们提出了 GenLoop，这是一个循环视频 DiT 框架，可根据不断变化的生成状态动态分配计算深度。我们首先构建一个多出口循环视频 DiT，并使用渐进式多出口蒸馏 (PMD) 对其进行训练，以便在不同的循环深度实现可靠的去噪。然后，我们将循环深度分配建模为一个序贯决策问题，并引入一种基于当前生成状态和去噪历史的自回归路由策略。为了优化该策略，我们定义了一种轨迹级效用，以平衡生成质量和计算成本，并制定了一种两阶段优化策略，该策略包括离线效用加权回归 (UWR)，然后是在线效用引导策略优化 (UGPO)。在 VBench 和 VBench 2.0 上进行的广泛实验表明，与全深度循环相比，GenLoop 在生成质量相当的情况下，表现优于规模更大的视频生成模型，同时显著降低了延迟。
+
+</details>
+
+---
+
+## 24. See as I Move, Move as I See: World Modeling with Human Motion / 所见即所行，所行即所见：通过人类运动进行世界建模
+
+**Date**: 2026-12-17 | **arXiv**: [2612.28024v1](http://arxiv.org/abs/2612.28024v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.28024v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained video and motion generators interact, without jointly retraining them. To this end, we propose Visuomotor Bridges (VMBs), a bidirectional conditioning mechanism that connects frozen generators through joint attention, allowing either modality to serve as a condition or generation target while mutually exchanging information. Furthermore, VMB exploits temporal correspondence through Temporally Local Grouped (TLG) Attention, improving both performance and computational efficiency. By keeping both generators frozen, SeeMo preserves their pretrained generative priors and retains their original conditioning capabilities, enabling flexible inference pipelines such as text-guided motion reconstruction without additional training. Extensive experiments show that SeeMo achieves 6.6% lower PA-MPJPE than the strongest GT camera conditioned baseline without requiring camera trajectories, while reducing motion conditioned video FVD by 28.9% compared with EgoControl.
+
+人类运动和以自我为中心的视觉天生耦合在一起，使人类能够根据自己的运动来预测所见，并根据所见来推断自己的运动。然而，现有方法大多将这两个方向分别建模，忽视了它们之间的相互依赖关系。本文介绍了SeeMo，这是一种人类运动世界模型，它将运动条件下的未来视频生成（See as I Move）和从自我中心视频中进行的3D运动重建（Move as I See）统一起来。我们的关键见解是，只需学习独立预训练的视频生成器和动作生成器如何相互作用，而无需对它们进行联合再训练，即可实现这些互补能力。为此，我们提出了视觉运动桥（VMB），这是一种双向条件机制，通过联合注意力将冻结的生成器连接起来，使任一模态都可以作为条件或生成目标，同时相互交换信息。此外，VMB 通过时间局部分组（TLG）注意力机制利用时间对应关系，从而提高了性能和计算效率。通过使两个生成器都保持冻结状态，SeeMo 保留了它们的预训练生成先验，并保留了它们的原始条件化能力，从而实现了灵活的推理管道，例如无需额外训练即可进行文本引导的运动重建。大量实验表明，SeeMo 的 PA-MPJPE 比最强的 GT 摄像头条件基线低 6.6%，且无需摄像头轨迹，同时
+
+</details>
+
+---
+
+## 25. MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention / MICA：通过曲率自适应调度和熵感知注意力实现多分辨率推理
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27995v1](http://arxiv.org/abs/2612.27995v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27995v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Diffusion Transformer (DiT) architectures have demonstrated strong performance in video generation. However, the quadratic complexity of self-attention, coupled with iterative flow matching solvers, imposes prohibitive inference latency. Existing paradigms incur substantial computational redundancy: they perform static full-resolution processing across all layers and follow heuristic noise schedules, failing to exploit the highly non-uniform spatiotemporal information density of the generative ODE. Temporally, trajectory curvature provides an indicator of local integration difficulty. Spatially, layer-wise attention entropy characterizes the concentration of token interactions. Motivated by these observations, we propose \method, a multi-resolution acceleration framework integrating Curvature-Adaptive Scheduling (CAS) and Entropy-Aware Sparse Linear Attention (EA-SLA). CAS uses curvature profiles to guide resolution-stage partitioning and integration-step allocation, while EA-SLA retains dense attention in selected high-entropy layers and applies sparse linear attention to the remaining layers. For 720p generation on a single NVIDIA H20 GPU, \method achieves speedups of up to $12.42\times$ on Wan2.1-14B and $7.53\times$ on LingBot-1.3B, while keeping VBench scores within 1.79 and 0.94 points of dense inference, respectively.
+
+扩散变压器（DiT）架构在视频生成方面表现出色。然而，自注意力的二次复杂度，加上迭代流匹配求解器，导致推理延迟过高。现有范式会导致大量计算冗余：它们在所有层上执行静态全分辨率处理，并遵循启发式噪声调度，未能利用生成性ODE的高度不均匀时空信息密度。在时间维度上，轨迹曲率提供了局部积分难度的指标。在空间上，逐层注意力熵表征了令牌交互的集中程度。受这些观察结果的启发，我们提出了\method，这是一个集成了曲率自适应调度（CAS）和熵感知稀疏线性注意力（EA-SLA）的多分辨率加速框架。CAS 使用曲率剖面来指导分辨率阶段的划分和积分步长的分配，而 EA-SLA 则在选定的高熵层中保留密集注意力，并在其余层中应用稀疏线性注意力。对于在单块NVIDIA H20 GPU上进行的720p生成，\method在Wan2.1-14B上实现了高达$12.42\times$的加速，在LingBot-1.3B上实现了$7.53\times$的加速，同时VBench得分分别与密集推理的得分相差不超过1.79分和0.94分。
+
+</details>
+
+---
+
+## 26. Compress What You Can't Predict: Compressing Long Fixed-Camera Videos with a Learned Scene Prior / 压缩不可预测的内容：使用学习到的场景先验压缩长时长固定摄像头视频
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27955v1](http://arxiv.org/abs/2612.27955v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27955v1)
+
+**Categories**: cs.CV, cs.MM
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We study a restricted case of video compression, focusing on long, fixed-camera streams such as those captured by webcams and security cameras. When captured over long periods of time, these streams have unique redundancies and predictable structure not shared by general videos, which have been the focus of most recent compression research. In this work, we propose a generative scene prior, available to both the encoder and decoder, that predicts appearance based on diurnal and seasonal trends, leaving the compressed bitstream free to represent only less predictable phenomena. We show that straightforwardly integrating our learned prior into a traditional codec (H.266/VVC) by encoding only the residual at I-frames yields an average BD-rate improvement of 55.7% over the H.266/VVC baseline when compressing video from within the training timespan. Our work highlights the potential for compression efficiency gains on this class of video streams.
+
+我们研究了一种受限的视频压缩情形，重点关注由网络摄像头和安防摄像头等设备捕获的长时间固定摄像头视频流。当在较长时间内进行采集时，这些视频流具有独特的冗余和可预测的结构，而一般视频并不具备这些特点。一般视频一直是近期大多数压缩研究的重点。在本文中，我们提出了一种生成式场景先验，可供编码器和解码器使用，该先验根据昼夜和季节趋势预测外观，使压缩的比特流仅用于表示较难预测的现象。我们展示了，通过仅对I帧的残差进行编码，将我们所学习的先验直接集成到传统编解码器（H.266/VVC）中，在压缩训练时段内的视频时，与H.266/VVC基线相比，BD码率平均提高了55.7%。我们的工作凸显了此类视频流在压缩效率方面提升的潜力。
+
+</details>
+
+---
+
+## 27. TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls / TeleMatte：合成视频抠像数据，用于视频通话中的背景替换
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27925v1](http://arxiv.org/abs/2612.27925v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27925v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Every major teleconferencing platform offers real-time background replacement, yet these systems still fail in common situations -- they cut off objects that the speaker is holding, miss fingers during gestures, and treat people in the background as part of the call. These systems employ real-time, auxiliary-free video matting techniques that learn which objects belong to the foreground from their training data. However, existing datasets rarely contain a variety of scenarios that we often encounter in practice -- object interactions, pose variations, challenging lighting, and complex backgrounds. We argue that the drawbacks of existing video matting are a data problem rather than a modeling one, and present TeleMatte, a video matting dataset and generation pipeline for teleconferencing. TeleMatte generates videos from an attribute grid covering scene, lighting, subject appearance, framing, pose, as well as held and worn objects, labels them with SAM~3 and the guided matting model VideoMaMa, and checks each video and its matte with a hybrid human-VLM quality judge. Across six auxiliary-free models, RVM with ResNet and MobileNet, BiRefNet, VideoMaMa guided with automatic segmentation from GFM, SAM2-UNet and SAM3-UNet, when finetuned on TeleMatte reduces MAD by $60\%$ and MSE by $70\%$ on real-world captures with chroma-keyed ground truth.
+
+每个主流的远程会议平台都提供实时背景替换功能，但这些系统在常见情况下仍然会出错——它们会截断说话者手中的物体，在手势中漏掉手指，并将背景中的人当作通话参与者。这些系统采用实时、无需辅助的视频抠像技术，从训练数据中学习哪些对象属于前景。然而，现有数据集很少包含我们在实践中经常遇到的各种场景——物体互动、姿势变化、具有挑战性的光照和复杂的背景。我们认为，现有视频抠像的缺点是数据问题，而不是建模问题，并推出了 TeleMatte，这是一个用于远程会议的视频抠像数据集和生成管道。TeleMatte 从一个属性网格生成视频，该属性网格涵盖场景、光照、主体外观、取景、姿势以及手持和佩戴的物体，使用 SAM~3 和引导式抠像模型 VideoMaMa 对其进行标注，并使用人机结合的 VLM 质量评判工具检查每个视频及其抠像。在六个无辅助模型（使用 ResNet 和 MobileNet 的 RVM、BiRefNet、由 GFM 自动分割引导的 VideoMaMa、SAM2-UNet 和 SAM3-UNet）中，当在 TeleMatte 上进行微调时，在具有色度键控的真实世界采集图像上，MAD 降低了 $60\%$，MSE 降低了 $70\%$。
+
+</details>
+
+---
+
+## 28. Beyond Motion Style Similarity: Camera Motion Plagiarism Detection and Localization in Generative Videos / 超越运动风格相似性：生成式视频中的摄像机运动剽窃检测与定位
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27918v1](http://arxiv.org/abs/2612.27918v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27918v1)
+
+**Categories**: cs.CV, cs.MM
+
+**Code**: https://github.com/charles335cs/CineGuard++
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Camera motion is a fundamental technique in filmmaking and video production that conveys the artistic intent of creators, yet remains an overlooked high-value copyright asset. With the rapid development of generative video models, distinctive camera motions can now be easily reproduced through simple prompts, raising new concerns about camera motion plagiarism. However, CineGuard, the first method for camera motion plagiarism detection, still suffers from an unclear plagiarism criterion, limited motion representation, and inadequate temporal localization. To address these limitations, we extend CineGuard in three aspects. First, the original method mainly groups camera motions based on style similarity, we therefore adopt a stricter plagiarism criterion that further considers motion direction, speed, and trajectory. Second, we augment its original motion representation, which combines optical flow and vorticity, with divergence to more comprehensively characterize translation, rotation, and zoom motions. Third, we extend the original global detection to temporal localization, enabling precise identification of reused motion segments. To support these extensions, we further expand CineFlow dataset into CineFlow++, providing pairwise samples of varying difficulty together with temporal annotations. Extensive experiments across diverse open-source and closed-source video generation models demonstrate the effectiveness and generalization of our method in both plagiarism detection and temporal localization. Code is available at https://github.com/charles335cs/CineGuard++
+
+镜头运动是电影和视频制作中的一项基本技巧，能够传达创作者的艺术意图，但仍是一项被忽视的高价值版权资产。随着生成式视频模型的快速发展，现在只需简单的提示即可轻松重现独特的摄像机运动，这引发了人们对摄像机运动剽窃的新担忧。然而，CineGuard 是首个用于检测镜头运动剽窃的方法，但它仍然存在剽窃标准不明确、运动表示有限以及时间定位不足等问题。为了解决这些局限性，我们在三个方面对 CineGuard 进行了扩展。首先，原始方法主要根据风格相似性对镜头运动进行分组，因此我们采用了更严格的剽窃标准，进一步考虑了运动方向、速度和轨迹。其次，我们对原有的运动表示（结合了光流和涡度）进行了增强，加入了散度，以更全面地表征平移、旋转和缩放运动。第三，我们将原先的全局检测扩展为时间定位，从而能够精确识别重复使用的运动片段。为了支持这些扩展，我们将 CineFlow 数据集进一步扩展为 CineFlow++，提供难度各异的成对样本以及时间标注。在各种开源和闭源视频生成模型上进行的广泛实验表明，我们的方法在剽窃和非剽窃场景中都具有有效性和泛化性。
+
+</details>
+
+---
+
+## 29. Can Video Generators Simulate Strategic Behavior? / 视频生成器能否模拟战略行为？
+
+**Date**: 2026-12-17 | **arXiv**: [2612.27842v1](http://arxiv.org/abs/2612.27842v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.27842v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Planning in multi-agent environments requires anticipating how other agents will respond to alternative actions. Video generation models offer a way to simulate how such alternatives unfold directly from visual observations. In this work, we study whether pretrained video generators can serve as zero-shot simulators of strategic behavior. We use team sports as a testbed that combines complex multi-agent interaction with explicit rules and measurable outcomes. Given a single broadcast frame at a decision point in a basketball or soccer game, a pretrained image-to-video model generates multiple continuations of the play. Domain experts screen the generated continuations for physical and behavioral plausibility, and value models trained on real games estimate the scoring opportunity that each continuation creates. We examine whether the generated continuations are realistic, strategically valuable, and diverse in a study that covers nine video generators, 200 scenes, over 6,000 generated continuations, and about 12,000 expert annotations. Most generators fail to produce coherent multi-agent plays. The strongest model, Seedance 2.0, generates coherent plays for most scenes, but a detailed expert review still finds at least one physical or behavioral error in 34% of its continuations in basketball and 73% in soccer. Even so, with 16 continuations per scene, the best continuation without errors reaches on average 1.54 expected points in basketball and 0.28 expected goals in soccer, compared with 1.02 and 0.08 for the real plays. These results show that pretrained video generators, combined with plausibility screening and value-based selection, can serve as zero-shot simulators of strategic behavior, although realism remains their main limitation. The code and data are available on project page.
+
+在多智能体环境中进行规划需要预测其他智能体将如何对替代性行动做出反应。视频生成模型提供了一种方法，可以直接从视觉观察中模拟此类替代方案的展开方式。在本研究中，我们探讨了预训练视频生成器是否可以作为战略行为的零样本模拟器。我们以团体运动作为测试平台，将复杂的博弈互动与明确的规则和可衡量的结果相结合。给定篮球或足球比赛中决策点的单个直播画面，预训练的图像生成视频模型会生成比赛的多种后续发展。领域专家对生成的后续场景进行筛选，以确定其在物理和行为上的合理性，而通过真实比赛训练的价值模型则估算每个后续场景所创造的得分机会。在一项涵盖九个视频生成器、200个场景、6,000多个生成的后续片段以及约12,000条专家注释的研究中，我们检验了生成的后续片段是否真实、具有战略价值且多样化。大多数生成器都无法生成连贯的多主体比赛过程。最强大的模型Seedance 2.0能够为大多数场景生成连贯的比赛过程，但经过专家详细审核后，仍发现其生成的篮球比赛延续中有34%至少存在一个物理或行为错误，足球比赛延续中有73%至少存在一个物理或行为错误。尽管如此，在每个场景有16个延续的情况下，没有错误的最佳延续在篮球中平均达到1.54个预期得分，在足球中平均达到0.28个预期进球。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-18 (16 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-18
