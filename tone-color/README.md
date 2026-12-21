@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-21](papers/2026-12-21.md) - 1 papers
 - [2026-12-19](papers/2026-12-19.md) - 3 papers
 - [2026-12-18](papers/2026-12-18.md) - 1 papers
 - [2026-12-17](papers/2026-12-17.md) - 3 papers
@@ -151,6 +152,34 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-21 (1 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-21
+
+**Paper Count**: 1
+
+---
+
+## 1. Film Look Transfer / 胶片外观转换
+
+**Date**: 2026-11-27 | **arXiv**: [2611.37237v1](http://arxiv.org/abs/2611.37237v1) | **PDF**: [Link](http://arxiv.org/pdf/2611.37237v1)
+
+**Categories**: cs.CV, cs.GR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A film's look is authored in the grading suite, where a colourist times every shot to a consistent visual signature, i.e., palette, tonality and texture. Matching new footage to that look remains a largely manual, time-consuming process. We study the still-image form of this step, which we term film look transfer (FLT): given a reel, a set of reference frames sampled from one film, transfer the film's shared look to a target frame while preserving its content and composition. Existing approaches, from colour transfer to single- and multi-reference diffusion and instruction-based editing, fall short in this task: none reads the look from a reel, carries it beyond colour and keeps the content intact at a practical per-shot cost. We introduce AnswerPrint, a training-free method built on a frozen diffusion model that follows the colourist's two-pass workflow: a primary grade transfers the global look, and a secondary pass reinstates the content's own attention inside a sparse structural matte, so that fine detail survives the grade. To evaluate FLT, we build Reel-30, a benchmark of thirty films in eight categories with metrics for film identity and local structure. On Reel-30, AnswerPrint achieves the best trade-off, and human studies with trained colourists and a video diagnostic show its practical value as an assistive tool for film post-production.
+
+影片的风格是在调色套件中创作的，调色师会将每个镜头调整为具有一致的视觉特征，即色调、色度和质感。将新片段与该外观相匹配仍然是一个主要依靠人工、耗时的过程。我们研究了这个步骤的静态图像形式，我们称之为“影片风格迁移”（FLT）：给定一个胶片卷，即从一部影片中采样的一组参考帧，将影片的共同风格迁移到目标帧，同时保留其内容和构图。从色彩迁移到单参考和多参考扩散，再到基于指令的编辑，现有方法在这一任务中都存在不足：没有一种方法能够从胶片中读取影像风格，将其扩展到色彩之外，并在实用的每帧成本下保持内容完整。我们推出了AnswerPrint，这是一种基于冻结扩散模型、无需训练的方法，遵循调色师的双通道工作流程：第一通道负责传递整体风格，第二通道则在稀疏的结构遮罩内恢复内容本身的关注点，从而使精细的细节在调色过程中得以保留。为了评估FLT，我们构建了Reel-30，这是一个由八个类别中的三十部影片组成的基准，其中包含影片特征和局部结构的指标。在Reel-30上，AnswerPrint实现了最佳的权衡，由受过训练的调色师进行的人工研究和视频诊断表明，它作为电影后期制作辅助工具具有实用价值。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-19 (3 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-19
