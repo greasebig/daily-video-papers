@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-22](papers/2026-12-22.md) - 9 papers
 - [2026-12-19](papers/2026-12-19.md) - 19 papers
 - [2026-12-18](papers/2026-12-18.md) - 16 papers
 - [2026-12-17](papers/2026-12-17.md) - 27 papers
@@ -212,6 +213,164 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-22 (9 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-22
+
+**Paper Count**: 9
+
+---
+
+## 1. Mind the Space: Benchmarking Spatial State Evolution in Video World Models / 注意空间：视频世界模型中空间状态演化的基准测试
+
+**Date**: 2026-12-20 | **arXiv**: [2612.32905v1](http://arxiv.org/abs/2612.32905v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32905v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A generated video can depict the requested action while failing to realize its spatial consequences. We introduce MTS-Bench (Mind the Space Benchmark), which evaluates this distinction through interventions whose task-supported spatial consequences are not fully narrated in the prompt. Its 337 curated cases pair image-to-video (I2V) and text-to-video (T2V) formulations across scene, view, and coupled motion. Case-specific rubrics assess initial-state fidelity, instruction execution, consequence prediction, temporal consistency, and endpoint completion. We evaluate nine I2V and eight T2V generators on a fixed 150-case subset, using a VLM scorer audited against blinded human ratings and selectively calibrated by dimension. The highest-scoring generator obtains 80.2 on instruction following and 56.2 on consequence prediction in I2V; the corresponding T2V scores are 77.2 and 62.4 (out of 100). Matched qualitative examples expose action without the required spatial change, while dimension profiles distinguish generators with similar aggregate scores. Evaluator analysis further shows that strong agreement with aggregate rankings can coexist with weak discrimination between videos. MTS-Bench makes intervention-induced spatial evolution an explicit, diagnosable evaluation target for video world models. We release all the code and results at https://mts-bench.github.io/.
+
+生成的视频可以描述所请求的动作，但无法意识到其空间后果。我们引入了 MTS-Bench（注意空间基准），它通过干预措施来评估这种区别，而这些干预措施的任务支持的空间后果并未在提示中完全叙述。其 337 个精选案例在场景、视图和耦合运动中配对图像到视频 (I2V) 和文本到视频 (T2V) 公式。特定案例的评估标准评估初始状态保真度、指令执行、结果预测、时间一致性和终点完成。我们使用根据盲人评级进行审核并按维度选择性校准的 VLM 评分器，在固定的 150 个案例子集上评估 9 个 I2V 和 8 个 T2V 生成器。在 I2V 中，得分最高的生成器在指令跟踪方面获得 80.2 分，在结果预测方面获得 56.2 分；相应的 T2V 分数为 77.2 和 62.4（满分 100）。匹配的定性示例揭示了没有所需空间变化的动作，而维度配置文件区分了具有相似总分数的生成器。评估者分析进一步表明，与总体排名的强烈一致性可以与视频之间的弱区分共存。 MTS-Bench 使干预引起的空间演化成为视频世界模型的明确、可诊断的评估目标。我们在 https://mts-bench.github.io/ 上发布了所有代码和结果。
+
+</details>
+
+---
+
+## 2. Code2Anything: Agent Harness and World Model Co-Evolution / Code2Anything：代理框架和世界模型共同进化
+
+**Date**: 2026-12-20 | **arXiv**: [2612.32888v1](http://arxiv.org/abs/2612.32888v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32888v1)
+
+**Categories**: cs.AI, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+When observations diverge from predictions, an agent must determine what to revise in its world model or in the procedures that govern how it observes and acts. In Code2Anything, we examine how executable world models and agent harnesses co-evolve through successive rounds of interaction and revision. Executable code can predict state transitions, construct environments, and generate observations. Agent harnesses use these capabilities to plan actions, execute them, and collect feedback. Retained changes to the world model guide later actions, while retained changes to the harness shape the evidence used to test and revise the model. We compare systems by what they revise, from world models and policies to harnesses and improvement procedures, and by how they retain those changes in external memory, learned parameters, or executable code. Reusing a skill brings a learned solution to a new task, while revising the procedure that produced it changes how the agent learns from later experience. Predicted transitions can be checked against independent observations, constructed environments against behavioral specifications, and retained procedures through their performance on later tasks. Whether changing how the harness collects evidence improves subsequent model revisions and decisions remains open. Comparing joint revision with model-only and harness-only updates on the same tasks under matched budgets would clarify the benefit of updating both. A longer-term question is whether recursive self-improvement can sustain this co-evolution across tasks as agents learn to revise the very procedures they use to propose and test changes to their world models and harnesses.
+
+当观察结果与预测结果出现偏差时，智能体必须决定在其世界模型或控制其观察和行动方式的程序中修改哪些内容。在 Code2Anything 中，我们研究了可执行的世界模型和代理工具如何通过连续几轮的交互和修订来共同进化。可执行代码可以预测状态转换、构建环境并生成观察结果。代理工具使用这些功能来规划操作、执行操作并收集反馈。对世界模型的保留更改指导后续行动，同时对线束的保留更改形成用于测试和修改模型的证据。我们根据系统的修改内容（从世界模型和政策到利用和改进程序）以及它们如何在外部存储器、学习参数或可执行代码中保留这些变化来比较系统。重用技能可以为新任务带来学到的解决方案，同时修改产生该技能的过程会改变智能体从以后的经验中学习的方式。可以根据独立观察来检查预测的转换，根据行为规范来检查构建的环境，并通过其在后续任务中的表现来检查保留的程序。改变线束收集证据的方式是否可以改善后续的模型修订和决策仍然悬而未决。将联合修订与匹配预算下相同任务的仅模型更新和仅线束更新进行比较，将阐明更新两者的好处。一个更长期的问题是，当智能体学会修改他们用来提出和测试对其世界模型和工具的改变的程序时，递归的自我改进是否可以维持这种跨任务的共同进化。
+
+</details>
+
+---
+
+## 3. ChangeJEPA: Learning and Planning in the Space of Changes / ChangeJEPA：变革空间中的学习和规划
+
+**Date**: 2026-12-20 | **arXiv**: [2612.32781v1](http://arxiv.org/abs/2612.32781v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32781v1)
+
+**Categories**: cs.RO, cs.CV
+
+**Code**: https://github.com/1e12Leon/ChangeJEPA
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only cumulative changes in position, angle, and apparent scale measured directly from RGB trajectories. At planning time, ChangeJEPA measures the desired change between the current and goal images and ranks candidate action sequences by how closely their predicted effects match that change. With just two to six predicted scalars per horizon, ChangeJEPA achieves 90.61\% mean success across TwoRoom, PushT, Reacher, and Cube. Code will be publicly available at https://github.com/1e12Leon/ChangeJEPA
+
+规划的世界模型应该将其预测能力集中在确定代理是否达到其目标的变化上。联合嵌入预测架构（JEPA）抽象了像素级细节，但预测未来的嵌入仍然可以奖励用于再现静态场景特征的模型，而这些特征对区分不同动作的结果几乎没有作用。我们从理论上证明，对于一类几何规划任务，仅预测与任务相关的变化就足以恢复与预测完整未来状态相同的计划排名和最优决策。在此结果的基础上，我们引入了 ChangeJEPA，这是一种在同一几何变化空间中学习和规划的世界模型。在训练过程中，ChangeJEPA 使用视觉观察和动作序列来预测直接从 RGB 轨迹测量的位置、角度和表观比例的累积变化。在规划时，ChangeJEPA 测量当前图像和目标图像之间所需的变化，并根据预测效果与变化的匹配程度对候选动作序列进行排名。每个范围内只有 2 到 6 个预测标量，ChangeJEPA 在 TwoRoom、PushT、Reacher 和 Cube 上实现了 90.61% 的平均成功率。代码将在 https://github.com/1e12Leon/ChangeJEPA 上公开提供
+
+</details>
+
+---
+
+## 4. How World Models Misjudge Actions: A Case Study of LeWM / 世界模型如何误判行为：LeWM 案例研究
+
+**Date**: 2026-12-20 | **arXiv**: [2612.32755v1](http://arxiv.org/abs/2612.32755v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32755v1)
+
+**Categories**: cs.LG, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models guide planning by comparing predicted action consequences, yet the distinctions they make need not match those that matter for execution. We study this mismatch in LeWorldModel (LeWM) across Reacher, TwoRoom, Cube, and PushT through matched candidate executions and controlled interventions on physical states, commands, scoring, and output formation. Across all four tasks, realized-endpoint scoring ranks candidates better than predicted-endpoint scoring, and interventions reveal mismatches in both directions. Cube's action encoder nearly ignores differences that move the object, whereas TwoRoom predictions respond to command differences discarded by execution clipping. Reacher's single-frame input conceals velocities that alter future motion, and PushT scoring cross terms involving orientation edits and prediction error can reinforce or offset physical misrankings. Elite averaging can pass ignored action differences into execution or break equivalence between interchangeable commands, altering success without changing selected members. Guided by these diagnoses, three training-free planner changes improve 50-step success in Cube, Reacher, and PushT, whereas tested architectural and training changes yield no reliable gain over their controls. Beyond LeWM, realized-endpoint scoring also improves ranking over predicted endpoints for both DINO-WM and JEPA-WM on Wall and for JEPA-WM on PushT.
+
+世界模型通过比较预测的行动后果来指导规划，但它们所做的区分不需要与那些对执行至关重要的区分相匹配。我们通过匹配候选执行和对物理状态、命令、评分和输出形成的受控干预来研究 LeWorldModel (LeWM) 中 Reacher、TwoRoom、Cube 和 PushT 的这种不匹配。在所有四项任务中，实现的终点评分对候选者的排名优于预测的终点评分，并且干预措施揭示了两个方向的不匹配。 Cube 的动作编码器几乎忽略了移动对象的差异，而 TwoRoom 预测则响应执行剪辑所丢弃的命令差异。 Reacher 的单帧输入隐藏了改变未来运动的速度，而 PushT 评分涉及方向编辑和预测误差的交叉项可以强化或抵消物理错误排名。精英平均可以将忽略的动作差异传递到执行中或打破可互换命令之间的等效性，从而在不改变选定成员的情况下改变成功。在这些诊断的指导下，三个无需培训的规划器更改提高了 Cube、Reacher 和 PushT 中 50 步的成功率，而经过测试的架构和培训更改并未对其控制产生可靠的增益。除了 LeWM 之外，实现的端点评分还提高了 Wall 上的 DINO-WM 和 JEPA-WM 以及 PushT 上的 JEPA-WM 的预测端点的排名。
+
+</details>
+
+---
+
+## 5. Minimally Intrusive Distribution Regularization for End-to-End Latent World Models / 端到端潜在世界模型的最小侵入分布正则化
+
+**Date**: 2026-12-20 | **arXiv**: [2612.32733v1](http://arxiv.org/abs/2612.32733v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32733v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+End-to-end latent world models learn forward environment dynamics directly from raw pixels without decoders, rewards, or frozen vision backbones, enabling robotic planning and control. Without explicit regularization, however, joint encoder-predictor training collapses to trivial constant embeddings, so end-to-end world models typically rely on distribution regularization to prevent collapse. Because a distribution regularizer carries no dynamics semantics, this creates a fundamental conflict with forward prediction: weak constraints fail to prevent collapse, whereas overly strong constraints or noisy regularization gradients interfere with dynamics learning and degrade control performance. To prevent collapse while interfering as little as possible with forward dynamics prediction, we propose Minimally Intrusive Gaussian Regularization (MIGReg), a modular regularizer with zero trainable parameters: Orthogonal Subspace Splitting (OSS) reduces over-constraint and preserves representational freedom for the predictor, while Rotated Orthogonal Frames (ROF4d) provide stable, low-variance regularization gradients at lightweight cost. We theoretically establish representation-scale conservation and effective-dimensionality bounds under orthogonal subspace regularization, clarifying how this structure prevents collapse without global over-constraint, and formulate a practical guideline for matching subspace dimensionality to task physical coupling. Across four visual control benchmarks, MIGReg consistently improves zero-shot planning accuracy, cross-seed stability, and physical state readout over prior Gaussian-regularized baselines without extra memory overhead, and transfers directly to static-image classification and semantic segmentation.
+
+端到端潜在世界模型直接从原始像素学习前向环境动态，无需解码器、奖励或冻结视觉主干，从而实现机器人规划和控制。然而，如果没有显式正则化，联合编码器-预测器训练就会崩溃为微不足道的常量嵌入，因此端到端世界模型通常依赖分布正则化来防止崩溃。由于分布正则化器没有动态语义，这与前向预测产生了根本冲突：弱约束无法防止崩溃，而过强的约束或噪声正则化梯度会干扰动态学习并降低控制性能。为了防止崩溃，同时尽可能少地干扰前向动态预测，我们提出了最小侵入高斯正则化（MIGReg），这是一种具有零可训练参数的模块化正则化器：正交子空间分裂（OSS）减少了过度约束并保留了预测器的表示自由度，而旋转正交框架（ROF4d）以轻量级成本提供了稳定、低方差的正则化梯度。我们从理论上建立了正交子空间正则化下的表示尺度守恒和有效维度界限，阐明了这种结构如何在没有全局过度约束的情况下防止崩溃，并制定了将子空间维度与任务物理耦合相匹配的实用指南。在四个视觉控制基准测试中，MIGReg 相对于之前的高斯正则化基线，一致地提高了零样本规划精度、交叉种子稳定性和物理状态读数，而无需额外的内存开销，并直接转移到静态图像分类和语义分割。
+
+</details>
+
+---
+
+## 6. SlotWorld: A Fast Object-Centric World Model for Robot Learning / SlotWorld：用于机器人学习的快速以对象为中心的世界模型
+
+**Date**: 2026-12-19 | **arXiv**: [2612.32619v1](http://arxiv.org/abs/2612.32619v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32619v1)
+
+**Categories**: cs.LG, cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models let robots plan and learn policies without costly trials on real hardware. Existing world models typically learn dynamics on top of a frozen visual representation that was never trained to be predictable, and are either too slow for policy learning or inaccurate over long horizons. We present SlotWorld, a world model that represents every frame with a few object slots and learns them jointly with their action-conditioned dynamics, predicting hundreds of steps from a single frame. This small object-centric state makes its rollouts up to two orders of magnitude faster than prior world models, fast enough to run as a real-time interactive simulator on a consumer GPU. SlotWorld predicts long rollouts of real bimanual manipulation and dynamics more accurately than prior world models, and makes reinforcement learning in imagination practical. An air-hockey policy trained inside SlotWorld in 29s beats one trained for over 15 hours inside a state-of-the-art video world model. SlotWorld also supports planning and behavior cloning, and renders 3-D scenes better than a recent 3-D world model.
+
+世界模型让机器人能够规划和学习策略，而无需在真实硬件上进行昂贵的试验。现有的世界模型通常在冻结的视觉表示之上学习动态，而这些视觉表示从未经过训练可预测，并且对于政策学习来说要么太慢，要么在长期范围内不准确。我们提出了 SlotWorld，这是一个世界模型，它用几个对象槽表示每一帧，并结合它们的动作条件动力学来学习它们，从单个帧中预测数百个步骤。这种以对象为中心的小型状态使其推出速度比之前的世界模型快两个数量级，快到足以在消费级 GPU 上作为实时交互式模拟器运行。 SlotWorld 比之前的世界模型更准确地预测真实双手操作和动态的长期推出，并使想象中的强化学习变得实用。在 SlotWorld 中训练的空气曲棍球策略只需 29 秒，胜过在最先进的视频世界模型中训练超过 15 个小时。 SlotWorld 还支持规划和行为克隆，并且比最近的 3D 世界模型更好地渲染 3D 场景。
+
+</details>
+
+---
+
+## 7. EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents / EvoDex：通过自我进化代理解锁复杂的灵巧操作
+
+**Date**: 2026-12-19 | **arXiv**: [2612.32395v1](http://arxiv.org/abs/2612.32395v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32395v1)
+
+**Categories**: cs.RO
+
+**Project**: https://matrix0721.github.io/Evodex_page/  <details><summary><b>Abstract / 摘要</b></summary>
+
+Despite recent advances in multimodal large language models (MLLMs) and coding agents, complex dexterous manipulation remains challenging due to intricate contact dynamics and multi-finger coordination. We introduce EvoDex, a self-evolving agent framework that integrates within-task refinement and across-task capability evolution. Within tasks, EvoDex leverages contact-grounded dexterous reasoning and physics-guided action imagination to plan and refine manipulation strategies. Through autonomous exploration, it transforms self-diagnosed capability gaps into targeted practice and progressively accumulates manipulation skills and physical knowledge through interaction and verification. Experiments on DexJoCo, Bench2Dex, and HandsOn demonstrate its effectiveness across foundation models. Notably, EvoDex achieves 81.8% success on DexJoCo (Rand-Full), while the cost-efficient DeepSeek-V4.1-Flash achieves 65.5%, outperforming the Base Agent by 38.2 percentage points after 16 exploration rounds. Further experiments demonstrate progressive skill accumulation, complex in-hand manipulation, and 78.3% success across three real-world tasks. These results highlight the potential of self-evolving agents to acquire dexterous manipulation capabilities through physical interaction. The project page is available at https://matrix0721.github.io/Evodex_page/
+
+尽管多模态大语言模型（MLLM）和编码代理最近取得了进展，但由于复杂的接触动力学和多手指协调，复杂的灵巧操作仍然具有挑战性。我们引入了 EvoDex，这是一个自我进化的代理框架，集成了任务内细化和跨任务能力进化。在任务中，EvoDex 利用基于接触的灵巧推理和物理引导的行动想象力来规划和完善操作策略。通过自主探索，将自我诊断的能力差距转化为有针对性的实践，并通过交互和验证逐步积累操控技能和物理知识。 DexJoCo、Bench2Dex 和 HandsOn 上的实验证明了其在基础模型中的有效性。值得注意的是，EvoDex 在 DexJoCo (Rand-Full) 上取得了 81.8% 的成功率，而具有成本效益的 DeepSeek-V4.1-Flash 则取得了 65.5% 的成功率，在 16 轮探索后比 Base Agent 高出了 38.2 个百分点。进一步的实验证明了渐进的技能积累、复杂的手动操作以及三项现实世界任务的 78.3% 的成功率。这些结果凸显了自我进化智能体通过物理交互获得灵巧操纵能力的潜力。项目页面位于 https://matrix0721.github.io/Evodex_page/
+
+</details>
+
+---
+
+## 8. Tactile World Models for Robotic Grasping and Manipulation / 用于机器人抓取和操作的触觉世界模型
+
+**Date**: 2026-12-19 | **arXiv**: [2612.32297v1](http://arxiv.org/abs/2612.32297v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32297v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The value of a tactile world model lies in its ability to anticipate the physical consequences of an action while those consequences can still be altered. This review examines action-conditioned contact prediction in robotic grasping and manipulation, relating the prediction problem to mechanical observability, interactive estimation, sensor dynamics and feedback control. Unlike a tactile representation or a reactive contact estimator, a world model must describe how contact evolves under an intended interaction. Its prediction accuracy, however, does not establish a corresponding improvement in manipulation. A structured analysis of 36 experimental comparison groups from 27 primary reports comprises 26 physical, seven offline and three simulation groups. Eight physical comparisons examine specific predictive pathways, forecast horizons or contact-dependent objectives. They establish benefits under particular experimental conditions but do not establish superiority over independently optimized tactile feedback at matched sensing, training and execution resources. The evidence is examined across grasp acquisition and stabilization, in-hand manipulation, non-prehensile interactions and whole-body contact. Particular attention is given to the distinction between mechanical property identification, forecast validity and the consequences of prediction-guided decisions. The review develops criteria for establishing the contribution of tactile world models to stable, accurate and physically constrained manipulation, with implications for active data acquisition, cross-embodiment transfer and multirate control.
+
+触觉世界模型的价值在于它能够预测动作的物理后果，而这些后果仍然可以改变。这篇综述研究了机器人抓取和操作中的动作条件接触预测，将预测问题与机械可观测性、交互式估计、传感器动力学和反馈控制联系起来。与触觉表示或反应性接触估计器不同，世界模型必须描述接触在预期交互下如何演变。然而，它的预测准确性并没有在操纵方面取得相应的改进。对来自 27 份主要报告的 36 个实验比较组进行了结构化分析，其中包括 26 个物理组、7 个离线组和 3 个模拟组。八项物理比较检查特定的预测路径、预测范围或依赖于接触的目标。它们在特定的实验条件下确立了优势，但并未在匹配的感知、训练和执行资源下确立优于独立优化的触觉反馈的优势。我们对抓握获取和稳定性、手部操作、非抓握交互和全身接触等方面的证据进行了检查。特别关注机械性能识别、预测有效性和预测指导决策的后果之间的区别。该综述制定了建立触觉世界模型对稳定、准确和物理约束操作的贡献的标准，对主动数据采集、跨实体传输和多速率控制具有影响。
+
+</details>
+
+---
+
+## 9. Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation / 机器人技术中的具体视觉触觉智能：从预测感知和主动学习到稳健的抓取和操作
+
+**Date**: 2026-12-19 | **arXiv**: [2612.32233v1](http://arxiv.org/abs/2612.32233v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.32233v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Robust robotic grasping and manipulation in unstructured environments require more than passive perception of object geometry. While vision provides global information about objects and their surroundings, physical properties such as friction, compliance, mass distribution and contact dynamics often become observable only through purposeful physical interaction. This chapter presents a comprehensive perspective on embodied visuo-tactile intelligence, encompassing tactile sensing technologies, tactile signal processing, multimodal perception, geometric reconstruction, pose estimation, cross-modal learning and physical property inference. Particular emphasis is placed on predictive perception and active learning, through which robots acquire informative sensory observations, anticipate the consequences of their actions and adapt their manipulation strategies under uncertainty. An action-conditioned probabilistic formulation establishes the relationship between sensory observations, physical interactions, latent object states and action selection. Classical geometric and mechanics-based approaches are examined alongside emerging tactile foundation models and visuo-tactile world models. Their capabilities and limitations are discussed in the context of grasp stabilization, slip prevention, dexterous manipulation, precision assembly and the manipulation of rigid, articulated and deformable objects. The chapter highlights the importance of physical observability, cross-modal complementarity, predictive modeling and closed-loop sensorimotor adaptation as foundations for developing robust, generalizable and physically grounded robotic intelligence.
+
+在非结构化环境中，鲁棒的机器人抓取和操作需要的不仅仅是对物体几何形状的被动感知。虽然视觉提供了有关物体及其周围环境的全局信息，但摩擦力、顺应性、质量分布和接触动力学等物理特性通常只能通过有目的的物理交互才能观察到。本章对具身视觉触觉智能进行了全面的阐述，包括触觉传感技术、触觉信号处理、多模态感知、几何重建、姿态估计、跨模态学习和物理属性推断。特别强调预测感知和主动学习，通过这些机器人获得信息丰富的感官观察，预测其行为的后果并在不确定的情况下调整其操纵策略。动作条件概率公式建立了感官观察、物理相互作用、潜在对象状态和动作选择之间的关系。经典的几何和基于力学的方法与新兴的触觉基础模型和视觉触觉世界模型一起得到检验。它们的功能和局限性在抓取稳定性、防滑、灵巧操作、精密组装以及刚性、铰接和可变形物体的操作等方面进行了讨论。本章强调了物理可观察性、跨模式互补性、预测建模和闭环感觉运动适应的重要性，作为开发稳健、可推广和物理基础的机器人智能的基础。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-19 (19 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-19
