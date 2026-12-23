@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-23](papers/2026-12-23.md) - 23 papers
 - [2026-12-22](papers/2026-12-22.md) - 9 papers
 - [2026-12-19](papers/2026-12-19.md) - 19 papers
 - [2026-12-18](papers/2026-12-18.md) - 16 papers
@@ -213,6 +214,386 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-23 (23 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-23
+
+**Paper Count**: 23
+
+---
+
+## 1. State-Readout Decoupling for Latent World Models / 用于潜在世界模型的状态-读出解耦
+
+**Date**: 2026-12-22 | **arXiv**: [2612.36436v1](http://arxiv.org/abs/2612.36436v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.36436v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Reconstruction-free latent world models commonly construct multi-step trajectories by recursively feeding each predicted latent into a one-step transition model. Because the same latent serves as both a predictor readout and the input to the next transition, prediction errors are directly returned to later dynamics. We propose State-Readout Decoupling (SRD), which reformulates rollout around a planning-horizon sequence of recurrent hidden states and reads out future latents from this sequence without reusing them as inputs to subsequent transitions. SRD therefore changes the native prediction object from a recursively constructed chain of latent predictions to a horizon-level hidden state trajectory. We realize this formulation with a matched hidden state rollout predictor: a GRU advances the hidden state sequence over the full action horizon, while a shared readout maps every hidden state to a planner-facing latent prediction under horizon-aligned supervision. Across LeWM and PLDM on four visual goal-reaching tasks, SRD achieves higher mean success in seven of eight backbone-task settings while using 53-58% fewer predictor parameters and 44% less evaluation time on average. In the long-horizon stress test, SRD's success advantage over autoregressive rollout widens from 8 to 32 percentage points; at the longest horizon, it reduces open-loop error by 17.2% and evaluation time by 86.8%.
+
+无重构的潜在世界模型通常通过将每个预测的潜在变量递归地输入到一个单步转移模型中来构建多步轨迹。由于同一个隐变量既是预测器的读出值，也是下一个转移的输入，因此预测误差会直接反馈到后期的动态中。我们提出了状态-读出解耦（SRD），它围绕规划视界序列的循环隐藏状态重新制定展开，并从该序列中读出未来的隐变量，而不会将它们重复用作后续转换的输入。因此，SRD将原生预测对象从递归构建的潜在预测链更改为规划时域级别的隐藏状态轨迹。我们通过一个匹配的隐藏状态展开预测器来实现这一建模：一个GRU在整个行动时域内推进隐藏状态序列，而一个共享的读出层则在时域对齐的监督下，将每个隐藏状态映射到面向规划器的潜在预测。在四项视觉目标达成任务中，SRD 在 LeWM 和 PLDM 中均表现出色，在八个主干任务设置中的七个中实现了更高的平均成功率，同时平均使用的预测器参数减少了 53-58%，评估时间缩短了 44%。在长时域压力测试中，SRD的成功率相较于自回归展开放大8至32个百分点；在最长的时域上，它将开环误差降低了17.2%，评估时间缩短了86.8%。
+
+</details>
+
+---
+
+## 2. Does One Prompt Represent a Physical Scenario? Physics Evaluation through Prompt Sets / 一个提示是否代表一个物理情景？通过提示集进行物理学评估
+
+**Date**: 2026-12-22 | **arXiv**: [2612.36424v1](http://arxiv.org/abs/2612.36424v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.36424v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Evaluating whether video generation models understand the physical world is essential, since physical understanding is a prerequisite for their use as world models. Existing physics benchmarks generate a video from a text prompt describing a physical scenario and score its physical plausibility. However, each scenario is represented by a single prompt, although it can be described in many semantically and physically equivalent ways. We show that this single-prompt design makes the evaluation sensitive to the choice of prompt. Using a large language model, we rewrite benchmark prompts while preserving their semantics and physics, and evaluate five video generation models on VideoPhy-2 and PhyGenBench with fixed seeds. Rewriting alone changes the physical score in 35.5% and 35.7% of cases, flips the official pass decision in 13.3%, and changes the point ranking of 4 of the 5 models on each benchmark. To address this, we propose Prompt Set Evaluation, which scores each scenario over a set of validated equivalent prompts and reports the mean score with its variation; five prompts per scenario substantially improve the stability of scores and rankings. The resulting ranking is also closer to human judgment: in a blinded comparison of three models, human raters order the models as the prompt set does, whereas the original prompts rank first the model that the raters rank last. The sensitivity is not random noise, since it persists under fully repeatable evaluators. In a blinded human study of video pairs whose scores differ, raters seldom share the evaluator's preference and judge about half of the pairs equally plausible; a possible explanation is that the vision-language models serving as evaluators also respond to differences between videos unrelated to physics. Physical understanding should therefore be evaluated over a distribution of descriptions rather than a single prompt.
+
+评估视频生成模型是否理解物理世界至关重要，因为物理理解是将其用作世界模型的先决条件。现有的物理基准会根据描述物理场景的文本提示生成视频，并对其物理合理性进行评分。然而，每个场景都由一个提示来表示，尽管可以用许多在语义和物理上等效的方式来描述它。我们表明，这种单提示设计使得评估对提示的选择很敏感。我们使用大型语言模型重写基准提示，同时保留其语义和物理性，并使用固定种子在 VideoPhy-2 和 PhyGenBench 上评估五个视频生成模型。仅重写一项操作就使 35.5% 和 35.7% 的案例的物理得分发生变化，使 13.3% 的案例的官方通过决定发生逆转，并使每个基准测试中 5 个模型中有 4 个模型的得分排名发生变化。为了解决这个问题，我们提出了提示集评估（Prompt Set Evaluation），该方法对每个场景使用一组经过验证的等效提示进行评分，并报告平均分及其变异；每个场景使用五个提示，可显著提高评分和排名的稳定性。由此产生的排名也更接近人类的判断：在对三个模型进行的盲测比较中，人类评分者对模型的排序与提示集相同，而原始提示将评分者排在最后一位的模型排在第一位。这种敏感性并非随机噪声，因为它在完全可重复的评估器中依然存在。在一次盲测比较中，
+
+</details>
+
+---
+
+## 3. GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes / GP-JEPA：在部分可观测性条件下使用高斯过程学习分布式世界模型
+
+**Date**: 2026-12-21 | **arXiv**: [2612.36031v1](http://arxiv.org/abs/2612.36031v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.36031v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Partial observability creates two distinct challenges for a world model: preserving information about the system and predicting a distribution over its future given uncertain measurements. We introduce GP-JEPA, an action-free joint-embedding predictive architecture that propagates uncertainty from causal Gaussian process (GP) observation filtering through a shared deep GP encoder to probabilistic latent dynamics. The predictive objective matches the encoded future distribution by Kullback-Leibler (KL) divergence; an auxiliary observation likelihood anchors the representation without prescribing a population embedding density. On development validation partitions of RAPID paediatric ward monitoring and VitalDB surgical monitoring, the jointly trained GP model reduces latent prediction error relative to its own persistence reference by 9.3% and 7.0%, respectively, and reduces observed heart-rate MSE by 9.9% and 24.2% relative to the neural-stack control, with mixed results on other channels. A 160-fit frozen-representation benchmark and an 18-fit deep GP extension separate transition capacity from encoder adaptation. A matched objective ablation reduces expected negative log likelihood from .6813 to .4175 whilst increasing mean prediction error, and high-path inference diagnostics show comparable distributional scores for larger deep GPs and probabilistic neural predictors. The results establish complementary rather than interchangeable criteria for evaluating probabilistic representations: information retention, dynamical skill, distributional fit and realised surprise. We report held-out development validation, not independent clinical or confirmatory performance.
+
+部分可观测性给世界模型带来了两个截然不同的挑战：保留有关系统的信息，以及在存在不确定性测量的情况下预测其未来的分布。我们推出了GP-JEPA，这是一种无动作联合嵌入预测架构，它通过共享的深度GP编码器将因果高斯过程（GP）观测滤波的不确定性传播到概率性潜在动态。预测目标通过库尔贝克-莱布勒（KL）散度与编码的未来分布相匹配；辅助观测似然将表示锚定下来，而无需规定总体嵌入密度。在RAPID儿科病房监测和VitalDB手术监测的开发验证分区上，与自身的持久性参考值相比，联合训练的GP模型将潜在预测误差分别降低了9.3%和7.0%，与神经栈对照相比，将观察到的心率MSE分别降低了9.9%和24.2%，而在其他通道上的结果则有好有坏。一个160次拟合的冻结表示基准和一个18次拟合的深层GP扩展将转移能力与编码器自适应区分开来。匹配的目标消融将预期负对数似然从0.6813降低至0.4175，同时增加了平均预测误差，高路径推理诊断显示，较大的深度GP和概率性神经预测器的分布得分相当。结果确立了用于评估概率的互补性而非可替代性标准。
+
+</details>
+
+---
+
+## 4. Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models / 通过潜在世界模型实现安全关键场景生成的交互感知扩散
+
+**Date**: 2026-12-21 | **arXiv**: [2612.36025v1](http://arxiv.org/abs/2612.36025v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.36025v1)
+
+**Categories**: cs.RO, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Effective simulation-based testing of autonomous driving systems (ADSs) requires realistic and safety-critical scenarios in which surrounding vehicles interact with the ego vehicle to expose unsafe decisions. However, search-based methods rely on costly simulation runs to observe such interactions, whereas learning-based methods are either constrained by predefined behavior templates or primarily guided by adversarial objectives that overlook the resulting interactions. In this paper, we present DiffScenario, an interaction-aware scenario generation framework that combines a conditional diffusion model with a latent world model. The world model predicts how the ego vehicle responds to candidate trajectories of surrounding vehicles and evaluates the scenario risk and interaction intensity, which are used to fine-tune the diffusion model to generate safety-critical scenarios. Furthermore, smoothness guidance during sampling ensures that the generated trajectories can be tracked by simulator controllers. We evaluate DiffScenario against four baselines on two ADSs: one end-to-end and one modular. The results show that, after filtering out false-positive collisions, DiffScenario achieves the highest valid collision rates of 21.00% and 18.50% on the two ADSs, outperforming the strongest baseline by 31.25% and 23.33%, respectively, while maintaining the realism and executability of the generated trajectories.
+
+对自动驾驶系统（ADS）进行有效的基于仿真的测试，需要使用逼真的安全关键场景，在这些场景中，周围车辆与本车进行交互，以暴露不安全的决策。然而，基于搜索的方法需要进行成本高昂的模拟运行来观察此类交互，而基于学习的方法要么受到预定义行为模板的约束，要么主要由对抗性目标引导，而这些目标忽视了由此产生的交互。本文介绍了DiffScenario，这是一个感知交互的场景生成框架，将条件扩散模型与潜在世界模型相结合。世界模型预测本车如何对周围车辆的候选轨迹做出反应，并评估场景风险和交互强度，这些信息用于微调扩散模型，以生成安全关键场景。此外，采样过程中的平滑性引导可确保模拟器控制器能够跟踪生成的轨迹。我们针对两个ADS（一个端到端ADS和一个模块化ADS）的四个基准对DiffScenario进行了评估。结果表明，在过滤掉误报碰撞后，DiffScenario 在两个 ADS 上实现了 21.00% 和 18.50% 的最高有效碰撞率，分别比最强的基线高出 31.25% 和 23.33%，同时保持了生成轨迹的真实性和可执行性。
+
+</details>
+
+---
+
+## 5. Benchmarking Data-Driven Models for Feedback Control of a Soft Fabric-Based Pneumatic Elbow Actuator / 基于软织物的气动肘部执行器的反馈控制：对数据驱动模型的基准测试
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35951v1](http://arxiv.org/abs/2612.35951v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35951v1)
+
+**Categories**: cs.RO, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Soft pneumatic actuators are promising for wearable assistive devices, but their nonlinear dynamics and hysteresis make model-based control challenging. Data-driven models offer a practical alternative to analytical models, yet their predictive accuracy alone does not indicate how well they support feedback control. This work compares autoregressive models with exogenous input (ARX) and Koopman operator-based models within linear quadratic integral (LQI) and model predictive integral (MPCI) controllers, against a proportional-integral-derivative (PID) baseline. All controllers were tuned to a common closed-loop specification and evaluated in setpoint regulation, disturbance rejection, and step tracking experiments on an infant-scale elbow test rig with six fabric-based pneumatic actuators. At matched rise time and overshoot, the model-based controllers required up to $25\%$ lower root-mean-square (RMS) pressure than PID during setpoint regulation and $7-15\%$ lower during step tracking, consistent with their effort-penalizing costs. However, PID reached and held the target ($\pm1.5^\circ$) in the most tracking steps ($52.8\%$ over $32.8-41.1\%$), and no model-based controller recovered from disturbances faster than PID, with MPCI settling roughly three to four times more slowly. Although the ARX model predicted more accurately than the Koopman model over seven steps, neither model performed best across tests; their relative performance depended on the control formulation.
+
+软体气动执行器在可穿戴辅助设备方面前景广阔，但其非线性动力学和滞后性使基于模型的控制具有挑战性。数据驱动模型为分析模型提供了一种实用的替代方案，但仅凭其预测精度并不能说明它们对反馈控制的支持程度。本研究将具有外生输入的自回归模型（ARX）和基于Koopman算子的模型在线性二次积分（LQI）和模型预测积分（MPCI）控制器中进行比较，并与比例-积分-微分（PID）基准进行对比。所有控制器均被调谐至一个通用的闭环规范，并在一个配备六个织物基气动执行器的婴儿尺寸肘部试验台上，通过设定值调节、抗扰动和阶跃跟踪实验进行了评估。在上升时间和超调匹配的情况下，基于模型的控制器在设定值调节过程中所需的均方根（RMS）压力比PID低$25\%$，在阶跃跟踪过程中所需的均方根（RMS）压力比PID低$7-15\%$，这与它们的努力惩罚成本相一致。然而，PID 在大多数跟踪步进中达到了目标并保持在目标范围内（$\pm1.5^\circ$）（$52.8\%$，高于 $32.8-41.1\%$），并且没有一种基于模型的控制器比 PID 更快地从扰动中恢复，MPCI 的稳定速度大约慢三到四倍。虽然在七个步进中，ARX模型的预测准确性优于Koopman模型，但两种模型在所有测试中均未表现出最佳性能；它们的相对性能取决于控制方案。
+
+</details>
+
+---
+
+## 6. Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications / 通过预测性世界建模和选择性通信实现的安静多智能体系统
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35942v1](http://arxiv.org/abs/2612.35942v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35942v1)
+
+**Categories**: cs.MA, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+For a multi-agent system to achieve global objectives, agents must coordinate their actions amongst themselves. Existing methods often use extensive inter-agent communication to achieve this or rely on accurate knowledge of the global system state. However, communication can often be expensive or even carry risk. Therefore, we aim to achieve decentralized multi-agent/multi-robot cooperation in a partially observable environment using only limited communications when needed. To this end, we design a predictive world model which is capable of uncertainty quantification, and we use this model to effectively communicate and reach objectives. We call this predictive, minimally-communicative system a Quiet Multi-Agent System (QMAS).
+
+要使多智能体系统实现全局目标，智能体必须在彼此之间协调其行动。现有方法通常通过广泛的智能体间通信来实现这一点，或者依赖于对全局系统状态的准确了解。然而，通信往往成本高昂，甚至存在风险。因此，我们的目标是在部分可观测的环境中实现去中心化的多智能体/多机器人协作，仅在需要时进行有限的通信。为此，我们设计了一个能够量化不确定性的预测性世界模型，并使用该模型进行有效沟通和实现目标。我们将这种具有预测性、通信量极少的系统称为“静默多智能体系统”（QMAS）。
+
+</details>
+
+---
+
+## 7. W$^4$Mem: Relevance, Reliability, and Timing for Long-Horizon Video World Memory / W$^4$Mem：长时域视频世界记忆的相关性、可靠性和时机
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35621v1](http://arxiv.org/abs/2612.35621v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35621v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video world models can generate realistic short sequences. However, they often lose scene identity as observations leave the local context and generation errors accumulate. We argue that effective long-horizon memory is not only a storage problem, since its utility depends on which observations are retrieved, how reliable the memory is, and when it is read during denoising. We introduce W$^4$Mem, a memory framework that collectively addresses these three factors through Role-factorized Retrieval, Diffused Memory Conditioning, and Denoising-Stage Routing. W$^4$Mem retrieves stable anchors, target-view revisits, and complementary views, and combines them with role and target-relative geometry. During training, our Diffused Memory Conditioning trains the model to use memories with query-dependent fidelity without expensive autoregressive rollouts. Denoising-Stage Routing allocates memory roles across denoising stages, reducing unnecessary computation. With the same backbone and memory budget as the baseline, our W$^4$Mem reduces MSE by 36.1%, LPIPS by 35.6%, and FID by 82.0%, while improving PSNR by 3.68 dB over Minecraft 500-frame rollouts. It also reduces inference time by 23.5% and peak memory of the GPU by 36.9%. On 300-frame forward-and-return RealEstate10K trajectories, W$^4$Mem also improves long-horizon scene consistency. Our results show that long-horizon world modeling benefits from jointly controlling memory relevance, reliability, and timing.
+
+视频世界模型可以生成逼真的短序列。然而，当观测结果脱离局部语境且生成误差不断累积时，它们往往会失去场景的同一性。我们认为，有效的长时记忆不仅仅是一个存储问题，因为其效用取决于检索哪些观测结果、记忆的可靠性以及在去噪过程中何时读取记忆。我们推出了W$^4$Mem，这是一个记忆框架，通过角色分解检索、扩散记忆条件化和去噪阶段路由来共同解决这三个因素。W$^4$Mem检索稳定的锚点、目标视图的重访以及互补视图，并将它们与角色和目标相关几何形状相结合。在训练过程中，我们的扩散记忆条件化（Diffused Memory Conditioning）训练模型使用具有查询相关保真度的记忆，而无需进行成本高昂的自回归 rollout。去噪阶段路由在各个去噪阶段分配记忆角色，从而减少不必要的计算。在与基线具有相同的骨干网络和内存预算的情况下，我们的W$^4$Mem将MSE降低了36.1%，LPIPS降低了35.6%，FID降低了82.0%，同时在Minecraft 500帧的 rollout 中将PSNR提高了3.68 dB。它还将推理时间缩短了23.5%，并将GPU的峰值内存降低了36.9%。在300帧的前进-返回RealEstate10K轨迹上，W$^4$Mem还提高了长时域场景一致性。我们的结果表明，长时域世界建模可以从联合控制记忆相关性、可靠性和时机中受益。
+
+</details>
+
+---
+
+## 8. Scaling Reinforcement Learning in World Models for Generalist Embodied Agents / 在世界模型中扩展通用具身智能体的强化学习
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35592v1](http://arxiv.org/abs/2612.35592v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35592v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents.
+
+我们研究了在世界模型中扩展强化学习（RL）是否能提高机器人策略对未见过的现实世界任务的泛化能力。我们首先对Omni（一种预训练的统一多模态模型）进行微调，使其基于以自我为中心的人类视频、UMI记录和真实机器人轨迹，从视觉历史和机器人动作中预测多视角观测结果，以便在新任务上进行闭环 rollout。为了大规模提供多样化的训练任务，我们构建了一个由智能体驱动的任务构建管道，该管道将操作任务建立在记录的机器人视频之上，通过图像编辑来扩展初始场景的多样性，并通过世界模型 rollout 来验证候选任务。在这个任务池中，我们的基于模型的强化学习（RL）系统收集世界模型中的并行 rollout，并使用来自VLM奖励模型的反馈，通过PPO优化视觉-语言-动作（VLA）策略。将任务从16个扩展到64个、256个和1,024个，并使用16,384个初始场景，在228个未见过的真实机器人任务上取得了稳定的提升，成功率从强化学习之前的41.58%提高到70.70%。除了更高的成功率外，强化学习还提高了对指令的遵循能力，并加快了执行速度，使VLA成为更可靠的低级控制器，适用于长时程具身智能体。
+
+</details>
+
+---
+
+## 9. You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning / 你只能梦见一次：检查想象力误差在世界模型规划中的不同之处
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35444v1](http://arxiv.org/abs/2612.35444v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35444v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Planning with a learned world model has become a common way for robots to act: the planner imagines the outcomes of many candidate plans and executes the one with the best imagined score, called the leader. However, imagination is imperfect, and near contact a small imagination error can make the leader fail when executed. A slower but more accurate checker, such as a simulator, a digital twin or a larger world model, can expose such failures, yet its cost allows only a few checks per decision. The planner must therefore decide which candidates to check before knowing which of them can improve on the leader. Existing allocation rules check the candidates that the world model ranks highest, re-imagine them, or rerank them using the world model's own outputs. All of these share the world model's error, and a check can change the decision only where the checked candidate errs differently from the leader. To address this gap, we introduce YODO (You Only Dream Once), a training-free check-allocation algorithm that imagines every candidate once, checks the leader, and gives the remaining checks to candidates from other sources, such as scripts, policies or other planners, whose proposals are produced without the world model's ranking. When these sources compete for checks, YODO orders them by how weakly their errors correlate with the leader's on a few development episodes. Even a script that holds the arm still, which never succeeds on its own, becomes useful: at the steps where holding still beats the leader, the planner executes it instead. Across ten settings and five world models, YODO outperforms random checking, published check-allocation rules and a learned reranker at equal checks, raising average success by 22.7 points over planning without checks. On recorded real-world navigation, its routes also stay closer to the driven routes than those of the official planner.
+
+使用经过学习的世界模型进行规划已成为机器人采取行动的常见方式：规划器会想象出许多候选计划的结果，并执行想象得分最高的一个计划，称为“主导计划”。然而，想象并不完美，在接近接触时，哪怕是微小的想象误差也可能导致“领头羊”在执行时失败。一个速度较慢但更准确的检查器，例如模拟器、数字孪生或更大的世界模型，可以揭示此类失败，但其成本仅允许对每个决策进行少数几次检查。因此，规划器必须先决定要检查哪些候选方案，然后再确定其中哪些候选方案可以优于主导方案。现有的分配规则会检查世界模型排名最高的候选方案，重新想象这些候选方案，或使用世界模型自身的输出结果重新对它们进行排名。所有这些都具有世界模型的误差，只有在被检查的候选方案的误差与主导方案的误差不同时，检查才能改变决策。为了弥补这一缺陷，我们引入了YODO（You Only Dream Once），这是一种无需训练的检查分配算法，它对每个候选方案进行一次想象，检查主导方案，并将剩余的检查分配给来自其他来源的候选方案，例如脚本、策略或其他规划器，这些候选方案的建议是在没有世界模型排名的前提下生成的。当这些来源竞争检查机会时，YODO会根据它们在几个开发回合中与主导方案的误差相关性强弱对其进行排序。即使是让机械臂保持静止的脚本（其本身永远不会成功）也会变得有用：在以下步骤中，
+
+</details>
+
+---
+
+## 10. Language-Reasoning JEPA: A Latent World Model for Planning over Language / 语言推理JEPA：用于语言规划的潜在世界模型
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35332v1](http://arxiv.org/abs/2612.35332v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35332v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embedding predictive architectures (JEPAs), which predict the latent representation of the state that follows an action, so that a planner can search for actions with an outcome close to the goal. We transfer this approach to language, where a single sentence reveals only part of the problem state and where many different sentences can describe the same state. We introduce Language-Reasoning JEPA (LR-JEPA), which treats each derivation step as an action and is trained from scratch to predict the embedding of the sentence that results from it. Its energy head is trained jointly by temporal-difference learning and estimates how many steps remain until the problem is solved. At test time, a planner imagines the outcomes of candidate step sequences in latent space and executes the first step of the sequence for which the imagined states receive the lowest energy. We evaluate the method on chains of deductions and on arithmetic over dependency graphs, both presented as text. LR-JEPA solves all deduction problems with few unnecessary steps, including problems longer than those seen during training, whereas language models trained on the same solutions are optimal at the trained lengths and rarely solve the longer problems within the same step budget. The latent space is informative for planning even without this head, since a planner that only minimizes the distance to the embedding of the solved problem solves more arithmetic problems than a random policy and an untrained network. These results are a first step toward world models with which the consequences of a reasoning step can be evaluated before the step is taken.
+
+语言模型通过按其可能性逐一生成步骤来解决推理问题，而不会在采取某个步骤之前明确预测该步骤将导致什么结果。在视觉规划中，此类预测由行动条件联合嵌入预测架构（JEPA）提供，该架构预测行动之后状态的潜在表征，以便规划器可以搜索结果接近目标的行动。我们将这种方法迁移到语言领域，在语言领域，一个句子只能揭示问题状态的一部分，并且许多不同的句子可以描述同一个状态。我们引入了语言推理JEPA（LR-JEPA），它将每个推导步骤视为一个动作，并从头开始训练，以预测由此产生的句子的嵌入。其能量头由时差学习联合训练，并估算距离问题解决还有多少步。在测试时，规划器在潜在空间中想象候选步骤序列的结果，并执行该序列中想象状态能量最低的第一个步骤。我们对推理链和依赖图上的算术问题评估了该方法，两者均以文本形式呈现。LR-JEPA 能够以很少的非必要步骤解决所有演绎问题，包括比训练过程中遇到的问题更长的问题，而使用相同解法训练的语言模型在训练长度上表现最佳，但很少能解决更长的问题。
+
+</details>
+
+---
+
+## 11. Do World Models Simulate Time Internally? / 世界模型是否在内部模拟时间？
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35304v1](http://arxiv.org/abs/2612.35304v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35304v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A world model can predict the outcome of an entire plan in one call. Does it simulate the plan step by step? In transformers trained to predict the final orientation of a rotating object, we find evidence for temporal order but can rule out a simple form of simulation. If each layer passed on just the orientation at a particular step, two routes through that orientation at that step would be interchangeable. We test this by copying the activation at that layer from one run into another. Early layers best predict the effects of early changes of plan, and later layers work better for later changes. Yet two routes that agree at the start, at the best matching step and at the end can still give different predictions after the exchange. Even choosing the step separately for each plan and layer leaves about a third of the sensitivity to changes of route unexplained when the destination is fixed.
+
+世界模型可以在一次调用中预测整个计划的结果。它是否会一步步模拟该计划？在经过训练以预测旋转物体最终方向的Transformer中，我们发现了时间顺序的证据，但可以排除简单形式的模拟。如果每一层只传递特定步骤的方向，那么在该步骤中通过该方向的两条路径将是可互换的。我们通过将该层的激活从一次运行复制到另一次运行来测试这一点。前几层最能预测计划早期变化的影响，而后几层则更适合预测后期的变化。然而，即使两条路径在开始时、在最佳匹配步骤以及在结束时都一致，在交换后仍可能给出不同的预测。即使为每个计划和层分别选择步骤，当目的地固定时，对路线变化的敏感性仍有约三分之一无法解释。
+
+</details>
+
+---
+
+## 12. LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models / LoopSync：用于持久视频世界模型的运动学对齐检索和零泄漏KV注意力机制
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35269v1](http://arxiv.org/abs/2612.35269v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35269v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.
+
+交互式视频世界模型根据摄像头或键盘输入，逐块生成较长的 3D 场景。然而，当摄像头移开后再返回时，冻结的模型往往会忘记场景，或者在不兼容的视图之间突然切换。帧级诊断将这种故障追溯到两个耦合原因。在50亿至140亿参数的模型中，对称返回转动存在1.39倍至4.9倍的超调，而过时的近期键值和高频时间相位衰减会在注意力机制中挤出较早的帧。现有的姿态索引记忆系统假定摄像机执行准确无误，因此强制在摄像机漂移时进行回溯会导致权重泄漏到自注意力中，并在因果VAE区块边界处触发单帧闪现。我们推出了 LoopSync，这是一种无需训练、无需额外模型的方法，它能够从干净的 VAE 隐变量中在线校准返回运动，旋转高频时间相位，在不干扰自注意力的前提下转移过时权重，融合新发现的边缘，并通过 3 块 FlashAttention（Turbo-LSE，在 14B 时节省 9.42 GiB VRAM）执行。在我们的主要测试平台上，LoopSync 将 5B LOCI WBench-Long 的重访成功率从 49.4% 提升至 58.5%，且无对偶通过损失（在 MIND-50 上 47/50 次胜出）。在140亿参数的WorldKV（n=12）上，它将闭合漂移降低了5.4倍，同时在未修改的推理下提高了块进入的平滑度（10/12通过严格的连续性检查）。跨模型迁移至 Matrix-Game、Orbia 和 SANA-WM 证实了这一双环边界（开环注入会损害已漂移的 5B Matrix-Game-3.0），并隔离了中途返回的停滞，
+
+</details>
+
+---
+
+## 13. Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering / 在预算受限、基于预期工具的模拟问答中评估直接和潜在回退预测因子
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35256v1](http://arxiv.org/abs/2612.35256v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35256v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Simulation question answering (QA) tests how accurately a method predicts future states, object interactions, and counterfactual outcomes. Specialized tools compute exact target dynamics. Yet allowing a QA-agent to pick tools after seeing the question rewards task-specific matching rather than genuine understanding of the environment. We test world-model understanding through anticipatory, budget-constrained tool acquisition. The agent must select up to $K$ tools from the catalog using only the observed scenario before seeing the question. Because this anticipatory choice can still miss dynamics needed for the unseen question, we evaluate learned fallback predictors that supply the missing predictions. We compare direct predictors, which estimate the target output in observation space, against latent predictors, which model intermediate latent states, across four simulation domains -- Plancraft, ScienceWorld, CLEVRER, and SimPhysQA. Across 100,296 predictor calls over 990 questions, neither class leads in every environment. On Plancraft, gradient boosting improves a latent joint-embedding model by 2.75 percentage points, but hurts a direct neural network by 4.04 points. In a separate study of 1,104 futures with a shared linear decoder, the joint-embedding model beats a principal-component model by 15.25 points on individual tethered-load questions, yet answers all four questions about the same future correctly in only 2 of 200 cases. Finally, direct LLM-based tool acquisition beats frequency-based acquisition across all 17 answerers when each call counts equally, but reverses for 11 of 17 when each environment counts equally. Predictor rankings shift with architecture, decoder, acquisition policy, and whether evaluations weight calls or environments equally.
+
+模拟问答（QA）测试一种方法预测未来状态、对象交互和反事实结果的准确性。专用工具可计算精确的目标动态。然而，允许QA-agent在看到问题后再选择工具，这奖励的是针对具体任务的匹配，而不是对环境的真正理解。我们通过预期性、受预算约束的工具获取来测试对世界模型的理解。在看到问题之前，智能体必须仅使用观察到的场景，从目录中选择最多 $K$ 个工具。由于这种预期性选择仍可能遗漏未见问题所需的动态，因此我们评估了经过学习的备用预测器，这些预测器可以提供缺失的预测。我们在四个模拟域（Plancraft、ScienceWorld、CLEVRER和SimPhysQA）中，将直接预测器（在观察空间中估计目标输出）与潜在预测器（对中间潜在状态进行建模）进行了比较。在990个问题中进行的100,296次预测器调用中，两种预测器均未在所有环境中占据领先地位。在Plancraft上，梯度提升使潜在联合嵌入模型提高了2.75个百分点，但使直接神经网络下降了4.04个百分点。在另一项针对 1,104 个未来状态的研究中，使用了共享线性解码器。在单个系留负载问题上，联合嵌入模型比主成分模型高出 15.25 个百分点，但在 200 个案例中，只有 2 个案例正确回答了关于同一未来状态的所有四个问题。最后，基于LLM的直接工具
+
+</details>
+
+---
+
+## 14. From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering / 从想象问题到想象工具：构建用于模拟问答的可执行世界模型
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35255v1](http://arxiv.org/abs/2612.35255v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35255v1)
+
+**Categories**: cs.AI, cs.SE
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Simulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which computations should an agent prepare if it can acquire only a few tools before it sees the question? We study question imagination to anticipate demand for tools and tool imagination to extend what the agent can compute. The agent links each proposed tool to an imagined question, implements it as a program, and tests its predictions. Across 990 questions in four environments, selecting the tools most often required in development yields the highest QA accuracy in all twelve model--environment comparisons with fallback available. Of 3,158 proposed tools, 30 pass validation. Among 3,128 rejections, 1,730 final programs run without reported errors yet answer no validation questions. None of the 1,166 proposals initially rejected for insufficient coverage gains admission after revision. Generated tools directly supply four correct answers across two distinct questions. In all four cases, the agent restricted to existing tools also answers correctly with fallback prediction and abstains without it. Thus, final QA accuracy alone can conceal whether an agent constructed and used a predictive rule.
+
+模拟问答（QA）测试的是，智能体可以根据部分观察结果预测模拟结果的哪些属性。如果智能体在看到问题之前只能获得少数工具，那么它应该准备哪些计算？我们研究问题想象，以预测对工具的需求，并研究工具想象，以扩展智能体能够计算的内容。智能体将每个拟议的工具与一个想象的问题联系起来，将其作为程序实施，并测试其预测。在四个环境中的990个问题中，选择开发过程中最常需要的工具，可在所有十二个模型-环境比较中（提供备用方案）获得最高的问答准确率。在3,158个拟议工具中，有30个通过了验证。在3128个被拒绝的工具中，有1730个最终程序在运行时未报告错误，但无法回答任何验证问题。最初因覆盖范围不足而被否决的1,166个提案，在修订后均未获得通过。生成的工具直接为两个不同的问题提供了四个正确答案。在所有四个案例中，仅限于使用现有工具的agent在有回退预测的情况下也回答正确，而在没有回退预测的情况下则弃权。因此，仅凭最终的问答准确性无法判断代理是否构建并使用了预测规则。
+
+</details>
+
+---
+
+## 15. From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery / 从扑倒到起身：具备扑救和全身恢复能力的运动驱动型人形守门员
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35238v1](http://arxiv.org/abs/2612.35238v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35238v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers on the robot. A ballistic $χ^2$ test finds the moment the ball leaves the thrower's hand, and only then does a Kalman filter predict where and when the ball will cross the save plane; this avoids the metre-level errors caused by the in-hand acceleration. The save policy is trained with PPO in simulation on shots over the whole goal, uses an adversarial motion prior built from human goalkeeper dives, and sees only the IMU, its joints and the predicted crossing point. Replaying real commands in simulation showed that the real arms reach their targets 40-100 ms later than in simulation; fine-tuning with randomized action delay, arm inertia, arm friction and PD gains reduces the goals conceded in a simulator calibrated to this lag from 21-25 to 0-1 per 200 shots. The get-up policy is a sensor-only DAgger student of a privileged world-model tracking teacher that follows six human get-up clips; motion matching selects the clip and the start frame from any post-dive pose. Through the deployed program in simulation, the robot concedes one goal in 400 shots with the calibrated lag and stands up in all 60 save-and-get-up trials; on the real robot, it saves over 70% of live shots.
+
+人形守门员需要快速预测球的轨迹，做出可能以倒地结束的动态全身扑救，并能起身准备应对下一脚射门。我们为Booster K1人形机器人提供了一种守门系统，该系统能够扑救手掷的球，在扑救后起身，然后切换到行走模式，无需动作捕捉，也无需在回路中配备摄像头。球门后面的LiDAR跟踪足球和机器人上的三个标记点。弹道$χ^2$检验可确定球离开掷球者手部的时刻，只有到那时，卡尔曼滤波器才会预测球何时何地越过扑救平面；这可避免因手部加速度而导致的米级误差。扑救策略在模拟中针对整个球门范围内的射门使用PPO进行训练，采用基于人类守门员扑救动作构建的对抗性运动先验，并且仅能看到IMU、其关节以及预测的穿越点。在模拟中重播真实指令表明，真实手臂达到目标的时间比模拟中晚40-100毫秒；通过随机动作延迟、手臂惯性、手臂摩擦和PD增益进行微调，可将根据此延迟校准的模拟器中每200次射门失球数从21-25个减少到0-1个。起身后策略是一个仅使用传感器的DAgger学生，其教师是一个特权世界模型跟踪教师，该教师跟踪六段人类起身后动作片段；动作匹配从任何扑救后姿势中选择片段和起始帧。通过在模拟中部署的程序，在经过延迟校准的情况下，机器人每400次射门失一球，并能站立起来。
+
+</details>
+
+---
+
+## 16. DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision / DR-JEPA：在不可靠视觉条件下使用 JEPA 世界模型进行长时域操纵的估算法
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35193v1](http://arxiv.org/abs/2612.35193v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35193v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+JEPA world models learn to predict the consequences of actions in a compact latent space. However, most existing methods focus on short-horizon visual goal reaching. Recent methods combine JEPA with behavior cloning to solve more complex tasks, making it difficult to isolate the contribution of the world model itself. Moreover, the predictive ability of JEPA remains underused during execution, which still relies heavily on the latest observation. We propose DR-JEPA, a lightweight JEPA world model that jointly learns forward and inverse dynamics to build a shared latent space for prediction and control. In this space, DR-JEPA decomposes long-horizon language-conditioned tasks into subgoals and reaches them through inverse dynamics, without imitating expert actions or performing online search. During execution, the forward predictor estimates the robot's current state from executed actions, as in dead reckoning. This estimate, which we call the belief state, is corrected by new observations and guides both subgoal prediction and action generation. The robot can thus continue acting when frames are missing, delayed, or corrupted. With only 30M parameters, a single DR-JEPA model handles all 40 tasks across four LIBERO suites and is further validated on OGBench and Push-T. Even with one image every 50 steps, twice the subgoal horizon, it still achieves 75.7% average success on LIBERO. Under stale camera streams in LIBERO-VPro, it achieves the highest success rate (58.9%) among vision-language-action models and world action models, using only a single camera. Code is available at https://anonymous.4open.science/r/DR-JEPA.
+
+JEPA 世界模型学会了在紧凑的潜在空间中预测行动的后果。然而，大多数现有方法都侧重于实现短期视觉目标。最近的方法将 JEPA 与行为克隆相结合，以解决更复杂的任务，这使得难以将世界模型本身的贡献分离出来。此外，在执行过程中，JEPA 的预测能力仍未得到充分利用，仍然严重依赖于最新观测结果。我们提出了DR-JEPA，这是一种轻量级的JEPA世界模型，它联合学习正向和逆向动力学，以构建用于预测和控制的共享潜在空间。在这个空间中，DR-JEPA将长时程语言条件任务分解为子目标，并通过逆动力学来实现这些子目标，而无需模仿专家动作或进行在线搜索。在执行过程中，前向预测器根据已执行的动作来估计机器人的当前状态，就像在进行航位推算一样。我们称之为信念状态的这一估计值会根据新的观测结果进行修正，并指导子目标预测和动作生成。因此，当帧缺失、延迟或损坏时，机器人仍可继续执行动作。单个DR-JEPA模型仅有3000万个参数，即可处理四个LIBERO套件中的所有40项任务，并在OGBench和Push-T上得到了进一步验证。即使每50个步骤仅有一张图像（是子目标视域的两倍），它在LIBERO上仍能达到75.7%的平均成功率。在 LIBERO-VPro 中，在摄像头流过时的数据过旧的情况下，它实现了最高的成功率（58.9%），
+
+</details>
+
+---
+
+## 17. REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation / REARVIEW：一种具有关键时刻前瞻功能的记忆增强型世界-动作模型，用于类人机器人全身操纵
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35153v1](http://arxiv.org/abs/2612.35153v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35153v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent frames, which is insufficient for long-horizon humanoid whole-body manipulation. As a humanoid turns its torso, task-relevant cues leave the head-camera view, and similar views recur at different task stages. Retaining the full history is impractical, as context length and latency grow with the episode, and conditioning on every predicted future frame is costly and largely redundant. Yet the next action usually depends on only a few past events and on the next key moment of the task. We therefore propose REARVIEW, a humanoid WAM that learns to construct a fixed-size context for action generation. For the past, a streaming memory with a fixed number of slots updates a slot only when new content is routed to it and a learned gate accepts the write, so early events persist at a constant memory size. For the future, REARVIEW selects one key moment from the world model's prediction and feeds its latent frame to the policy without decoding it. Both selections are learned from the action loss, without relevance annotations. Because the selected moment changes slowly within a task stage, the world model can run asynchronously at a lower rate without stalling control. Experiments on a suite of humanoid tasks show that REARVIEW improves the average stage-completion score by 24.3 points over the strongest baseline.
+
+世界-动作模型（WAM）根据对场景演变情况的预测来生成机器人的动作。大多数WAM仅以最近帧的短时间窗口为条件，这对于长时域人形机器人全身操纵来说是不够的。当人形机器人转动躯干时，与任务相关的线索会离开头部摄像头的视野，而在不同的任务阶段，类似的视野会再次出现。保留完整的历史记录是不切实际的，因为上下文长度和延迟会随着片段的增加而增加，并且以每个预测的未来帧为条件既昂贵又在很大程度上是多余的。然而，下一个动作通常只取决于少数几个过去的事件以及任务的下一个关键时刻。因此，我们提出了REARVIEW，这是一种人形机器人WAM，它学会为动作生成构建固定大小的上下文。对于过去，具有固定数量插槽的流式内存仅在新内容被路由到插槽且经过学习的门控接受写入时才会更新插槽，因此早期事件在恒定内存大小下得以保留。对于未来，REARVIEW 从世界模型的预测中选择一个关键时刻，并将其潜在帧输入到策略中，而无需对其进行解码。两种选择都是从动作损失中学习的，没有相关性标注。由于所选时刻在任务阶段内变化缓慢，因此世界模型可以以较低的速率异步运行，而不会造成控制停滞。在一系列人形机器人任务上进行的实验表明，与最强的基线相比，REARVIEW将平均阶段完成得分提高了24.3分。
+
+</details>
+
+---
+
+## 18. Closer is not always better: evaluating latent predictions for video world models / 更接近并不总是更好：评估视频世界模型的潜在预测
+
+**Date**: 2026-12-21 | **arXiv**: [2612.35131v1](http://arxiv.org/abs/2612.35131v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.35131v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+When does a smaller error in latent space not indicate a better video forecast? We study V-JEPA 2, frozen and fine-tuned, and train DINO-Foresight on each of three video datasets. On Something-Something v2, a constant shared by all videos and V-JEPA 2 have nearly the same relative error under the training loss (0.77 and 0.76). Using the same distance to rank five continuations from videos with similar prefixes, they retrieve the correct one in 9.9% and 87.1% of cases, respectively. The constant also nearly matches the predictor's error in the V-JEPA 2 anticipation setting on Kinetics-400. There, V-JEPA 2 usually selects the same candidate for near and far requests, although on jointly encoded targets even a constant fitted per horizon identifies the requested one in 81% of cases. On Diving48, lower error tracks higher accuracy in retrieving the requested frame across checkpoints in each of two DINO-Foresight training runs, with both metrics averaged over six forecast steps. However, across objectives, adding temporal-margin and variance penalties raises error while improving within-video retrieval for both models, so lower error does not imply better horizon identification. Finally, we estimate full-clip tokens from two frames and give the same estimates to two frozen classifiers. On Something-Something v2, the lowest-error estimate ranks first for a linear head but last for an attentive probe, whose accuracy falls from 38% to 5%. We recommend comparing forecasts with a constant baseline, testing whether they distinguish horizons within a video, and evaluating them with their intended reader.
+
+在什么情况下，潜在空间中的较小误差并不意味着更好的视频预测？我们研究了冻结和微调的 V-JEPA 2，并在三个视频数据集的每一个上训练了 DINO-Foresight。在 Something-Something v2 上，所有视频共有的一个常数和 V-JEPA 2 在训练损失下的相对误差几乎相同（0.77 和 0.76）。使用相同的距离对具有相似前缀的视频中的五个延续进行排名，它们分别在 9.9% 和 87.1% 的情况下检索到正确的延续。该常数也几乎与 V-JEPA 2 在 Kinetics-400 上预测设置中的预测器误差相符。在那里，V-JEPA 2 通常为近距离和远距离请求选择相同的候选帧，尽管在联合编码的目标上，即使是每个预测范围拟合的常数，也能在 81% 的情况下识别出所请求的帧。在 Diving48 上，在两次 DINO-Foresight 训练运行中，较低的误差与在各检查点检索所请求帧的较高准确性相一致，这两个指标均取六个预测步骤的平均值。然而，在所有目标中，添加时间裕度和方差惩罚都会增加误差，同时也会改善两种模型的视频内检索，因此误差更低并不意味着视界识别更好。最后，我们从两个帧中估算完整片段的token，并对两个冻结的分类器给出相同的估算值。在 Something-Something v2 上，误差最低的估计对于线性头排名第一，但对于注意力探针排名最后，其准确率从 38% 下降到 5%。我们建议将预测与
+
+</details>
+
+---
+
+## 19. RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies / RF-DROPO：用于软体机器人控制策略零样本模拟到现实迁移的数据高效自适应域随机化
+
+**Date**: 2026-12-21 | **arXiv**: [2612.34831v1](http://arxiv.org/abs/2612.34831v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.34831v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Soft robots offer many advantages over their rigid counterparts, including safer interaction, better adaptability to the environment, and greater resilience to deformation. However, a major challenge limiting their wide applicability is the difficulty of providing accurate modeling of their infinite-DoFs dynamics. This is a problem not only for purely model-based control, which suffers from the lack of explicit closed-form representations, but also for learning-based approaches, which need to learn from experience using accurate simulators. This challenge makes Reinforcement Learning (RL) particularly ineffective when used to train policies for soft robot control, because of the large domain gap between what can be simulated during training and the real world. This paper proposes RF-DROPO, the first Adaptive Domain Randomization technique specifically designed for Sim-to-Real transfer in soft robotics under partial observability. RF-DROPO employs a significantly small amount of data collected in the real world (as few as a single trajectory) to infer a posterior distribution over the robot's dynamics parameters then used as Domain Randomization distribution for RL policy training in simulation. We demonstrate its effectiveness through extensive evaluations in simulation and the real world, including zero-shot transfer of policies to a physical soft robot. Results show that RF-DROPO is accurate, data-efficient, and robust to real-world deployment with high reliability, opening interesting perspectives for future research on RL for closed-loop soft robot control. With this paper, we also fully release our code, as well as the first soft robotics simulator interface supporting Domain Randomization. Project page available at https://andreaprotopapa.github.io/rfdropo.
+
+与刚性机器人相比，软体机器人具有许多优势，包括更安全的交互、更好的环境适应性和更强的抗变形能力。然而，限制其广泛应用的一个主要挑战是，难以对其无限自由度（DoF）的动力学进行准确建模。这个问题不仅存在于纯粹基于模型的控制中（这种控制因缺乏显式的闭合形式表示而受到影响），也存在于基于学习的方法中（这种方法需要使用准确的模拟器从经验中学习）。由于在训练过程中可以模拟的内容与现实世界之间存在巨大的域差距，因此，当使用强化学习 (RL) 来训练软体机器人控制策略时，这种挑战会让强化学习的效果特别差。本文提出了RF-DROPO，这是首个专门针对部分可观测性条件下软体机器人仿真到现实迁移的自适应域随机化技术。RF-DROPO利用在现实世界中收集的极少量数据（少至一条轨迹）来推断机器人动力学参数的后验分布，然后将其用作模拟中RL策略训练的域随机化分布。我们通过在模拟和现实世界中的大量评估来证明其有效性，包括将策略零样本迁移到物理软体机器人。结果表明，RF-DROPO具有准确性、数据效率和鲁棒性，可用于高可靠性的现实世界部署。
+
+</details>
+
+---
+
+## 20. Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model / 通过基于基础的子任务和阶段级世界模型实现无配对数据的第三人称模仿
+
+**Date**: 2026-12-21 | **arXiv**: [2612.34746v1](http://arxiv.org/abs/2612.34746v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.34746v1)
+
+**Categories**: cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect for each new demonstrator and camera. While a multimodal large language model (MLLM) can generate a language plan from the demonstration video without such data, the plan lacks the precise positions needed to distinguish similar objects and to determine where each object is placed. To address both of these limitations, we propose the Semantic-Stage Bridged World Model (SSB-WM), a framework that imitates a task from a single demonstration video by reproducing the state change of each manipulation stage. At the core of SSB-WM is a stage-level world model that imagines the robot's scene after each state change. The imagined scene serves as the subgoal of a goal-conditioned policy. Since the world model needs nothing from the video except the state changes, SSB-WM is trained only on the robot's own data and requires no paired data. We further design a parser that converts each state change in the video into a subtask grounded in the robot's scene, without using a large language model. To the best of our knowledge, SSB-WM is the first framework that uses a stage-level world model trained only on the robot's own data to imitate third-person videos. On unseen LIBERO-10 tasks demonstrated by four robot arms, SSB-WM achieves over twice the success rate of a language-plan baseline and outperforms MimicPlay and UniSkill. SSB-WM retains 95% of its success rate when the demonstrator or the camera changes, while the language-plan baseline retains only 80%. SSB-WM also completes over three times as many tasks as the language-plan baseline when imitating the real-world human videos of the WatchAct benchmark. Ablation studies show that the subgoals imagined by the world model generalize better to unseen scenes than subgoals from other sources.
+
+最近用于多阶段机器人操作的第三人称模仿方法通常依赖于演示者和机器人配对数据，而对于每个新的演示者和摄像头来说，收集这些数据成本高昂。虽然多模态大语言模型（MLLM）可以在没有此类数据的情况下从演示视频中生成语言计划，但该计划缺乏区分相似物体和确定每个物体放置位置所需的精确位置信息。为了解决这两个局限性，我们提出了语义阶段桥接世界模型（SSB-WM），这是一个通过重现每个操作阶段的状态变化来模仿单个演示视频中任务的框架。SSB-WM的核心是一个阶段级世界模型，该模型想象机器人在每次状态变化后的场景。想象的场景是目标条件策略的子目标。由于世界模型除了状态变化外不需要视频中的任何信息，因此SSB-WM仅使用机器人的自有数据进行训练，不需要配对数据。我们还设计了一个解析器，该解析器无需使用大型语言模型，即可将视频中的每个状态变化转换为基于机器人场景的子任务。据我们所知，SSB-WM 是首个使用仅在机器人自身数据上训练的阶段级世界模型来模仿第三人称视频的框架。在由四个机器人手臂演示的未见过的LIBERO-10任务中，SSB-WM的成功率是语言规划基线的两倍多，并且优于MimicPlay和UniSkill。SSB-WM保留了
+
+</details>
+
+---
+
+## 21. MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation / MirrorMan：从单目视频到实时人形模仿的闭环
+
+**Date**: 2026-12-21 | **arXiv**: [2612.34555v1](http://arxiv.org/abs/2612.34555v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.34555v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting, and motion tracking. Because the first two stages optimize separate objectives open-loop and only the tracker observes robot execution, estimation and retargeting errors compound along the chain and cap physical stability, while multi-frame optimization over future video adds seconds of latency. We propose MirrorMan, an end-to-end framework that closes the loop over the entire video-to-action chain under one system-level objective -- the consistency between executed robot motion and the true human -- while demoting pose estimation and retargeting from hard targets to guiding priors. Specifically, a video encoder maps frozen visual motion features directly into a compact motion token for a pretrained motion controller and receives closed-loop analytic gradients through a learned differentiable world model alongside motion-token prior distillation. To resolve monocular foot-ground ambiguity and subtle upper-body attenuation without deployment tactile sensors, we introduce asymmetric pressure-guided contact and fine-motion optimization during training using synchronized plantar pressure carpets and torso-relative upper-limb supervision. Adapted to causal streams, frame drops, control delays, and onboard IMU yaw and root feedback, MirrorMan reduces falls by 2.6-14x over two-stage cascades, surpasses pure prior distillation and general-purpose offline cascades while running causally at 30 frames/s (0.26 s lag), and deploys zero-shot on a Unitree G1 with one RGB camera and a laptop GPU. Project page: https://yeelou.github.io/MirrorMan-web
+
+单目视频驱动的人形机器人模仿通常将人体姿态估计、动作重定向和动作跟踪串联起来。由于前两个阶段优化的是独立的开环目标，并且只有跟踪器观察机器人的执行情况，因此估计和重定向误差会沿着链条累积，并限制物理稳定性，而对未来视频进行多帧优化则会增加数秒的延迟。我们提出了MirrorMan，这是一个端到端框架，在单个系统级目标（即机器人执行的动作与真实人类之间的一致性）下，闭合整个视频到动作链的环路，同时将姿态估计和动作重定向从硬性目标降级为指导性先验。具体而言，视频编码器将冻结的视觉运动特征直接映射为预训练运动控制器的紧凑运动标记，并通过学习的可微世界模型以及运动标记先验蒸馏来接收闭环分析梯度。为了在不部署触觉传感器的情况下解决单目足地接触的模糊性和上身细微衰减的问题，我们在训练过程中引入了非对称压力引导接触和精细运动优化，方法是使用同步足底压力毯和相对于躯干的上肢监督。MirrorMan适应因果流、掉帧、控制延迟以及机载IMU偏航和根部反馈，与两阶段级联相比，跌倒次数减少了2.6-14倍，在运行时优于纯先验知识蒸馏和通用离线级联。
+
+</details>
+
+---
+
+## 22. MedRoAM: Improving Rollout Robustness and Intervention Sensitivity in Medical Language World Models / MedRoAM：提高医学语言世界模型的部署稳健性和干预敏感性
+
+**Date**: 2026-12-21 | **arXiv**: [2612.34548v1](http://arxiv.org/abs/2612.34548v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.34548v1)
+
+**Categories**: cs.CL
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Medical language world models (LWMs) use large language model (LLM) backbones to predict how a patient's state evolves given the clinical history and an intervention. Despite their promise, medical LWMs remain at an early stage of development, and their limitations are not yet well understood. Through a series of preliminary analyses, we identify two key shortcomings: (1) limited rollout robustness, reflected in a substantial performance drop from teacher-forced to autoregressive simulation, and (2) weak intervention sensitivity, where predictions barely change even when the probing intervention is removed. To address these shortcomings, we propose MedRoAM, which jointly optimizes two simple-yet-effective training objectives: Privileged Self-Distillation (PSD) and Intervention Response Alignment (IRA). PSD uses a frozen teacher conditioned on ground-truth histories to guide a student trained on a mixture of clean and noisy rollout histories, encouraging robustness to accumulated errors while anchoring predictions to the initial model. IRA incorporates pharmacological knowledge to align numerical response estimates across the original intervention, its removal, and a similarly acting substitute. Extensive experiments across several LLM backbones show that MedRoAM improves autoregressive rollout accuracy on in-distribution and out-of-distribution data while largely preserving teacher-forced performance. Evaluations on 14 supervised and 7 held-out intervention-response probing pairs further demonstrate improved intervention sensitivity and pharmacological consistency.
+
+医学语言世界模型（LWM）使用大型语言模型（LLM）主干，根据临床病史和干预措施预测患者状态的变化。尽管前景广阔，但医学 LWM 仍处于早期发展阶段，其局限性尚不为人所熟知。通过一系列初步分析，我们发现了两个关键缺陷：(1)  rollout 鲁棒性有限，体现在从教师强制模拟到自回归模拟时性能大幅下降；(2) 干预敏感性较弱，即使删除了探查性干预，预测结果也几乎没有变化。为了解决这些缺陷，我们提出了MedRoAM，它共同优化了两个简单而有效的训练目标：特权自蒸馏（PSD）和干预响应对齐（IRA）。PSD 使用以真实历史为条件的冻结教师来指导在干净和有噪声的 rollout 历史混合数据集上训练的学生，从而增强对累积误差的鲁棒性，同时将预测锚定在初始模型上。IRA 结合了药理学知识，以使原始干预、其移除以及具有类似作用的替代药物的数值响应估计保持一致。在多个LLM骨干网络上进行的广泛实验表明，MedRoAM提高了分布内和分布外数据上的自回归 rollout 准确性，同时基本保持了教师强制的性能。对14个监督式和7个留出式干预-反应探查的评估
+
+</details>
+
+---
+
+## 23. Moonwalk: Recursive Backward Suffix Grafting in a Frozen Visual World Model / Moonwalk：在冻结的视觉世界模型中进行递归后向后缀嫁接
+
+**Date**: 2026-12-21 | **arXiv**: [2612.34362v1](http://arxiv.org/abs/2612.34362v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.34362v1)
+
+**Categories**: cs.LG, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+With a limited budget of model calls per MPC round, forward search in visual world models can miss goal-reaching actions as the planning horizon grows. Searching backward from the goal suggests how to finish, but errors accumulate over backward steps. We show that an imperfect backward predictor (20.12M parameters in a 26.52M-parameter auxiliary stack) improves planning under a fixed call budget. Moonwalk grows a backward tree from the goal to propose short action suffixes and uses latent proximity to shortlist attachment points in an independent forward tree. Within a verification budget, the frozen forward model replays the closest complete candidate joins, competing against the best forward-only branch.   Across frozen DINO-WM benchmarks (PushT, PointMaze, Wall), Moonwalk achieves higher observed success than Forward RRT, KPIECE, and iCEM in 83 of 90 matched comparisons (64 surviving within-family Holm-Bonferroni correction, one significant loss; conditioned on one auxiliary training run per environment). On the independently generated Fresh120 PushT cohort, Moonwalk solves 69.4% and 70.3% of trials at 256 calls/round under state and goal-conditioned priors, matching the 69.2% and 69.7% of the strongest forward baselines at 1,250 calls (54.7%-69.7% across all six forward arms). On PushT 200, goal-conditioned KPIECE leads at 256 calls (34.5% vs. 28.2%) before plateauing near 43.5%, while goal-conditioned Moonwalk reaches 57.0% at 1,250 calls.   On PushT, open-loop backward validity declines with depth, yet conditional on Moonwalk's shortlisted suffixes, random same-depth or goal-only host selection reduces success by 6.7 and 13.7 pp (shuffling within the shortlist changes success by 0.8 pp). In a separate default-cost ablation, forward replay with a fallback improves success by 7.3 pp over choosing the closest latent pair.
+
+在每个MPC轮次的模型调用预算有限的情况下，随着规划时域的增加，视觉世界模型中的前向搜索可能会错过达成目标的动作。从目标开始向后搜索可以提示如何完成任务，但随着向后步骤的增加，误差也会累积。我们展示了一个不完美的后向预测器（在一个2652万个参数的辅助栈中包含2012万个参数）如何在固定的调用预算下改善规划。Moonwalk从目标开始生成一棵向后树，以提出短动作后缀，并利用潜在邻近性在独立的向前树中筛选出连接点。在验证预算范围内，冻结的前向模型重现最接近的完整候选连接，与最佳的仅前向分支竞争。   在冻结的DINO-WM基准（PushT、PointMaze、Wall）中，在90次匹配比较中有83次，Moonwalk的观察成功率高于Forward RRT、KPIECE和iCEM（64次通过同类Holm-Bonferroni校正，1次显著失败；条件是每个环境进行一次辅助训练）。在独立生成的Fresh120 PushT队列中，在状态和目标条件先验的条件下，Moonwalk在256次调用/轮次下解决了69.4%和70.3%的试验，与在1,250次调用下最强前向基线的69.2%和69.7%相匹配（所有六个前向分支的成功率为54.7%–69.7%）。在PushT 200上，目标条件KPIECE在256次调用时领先（34.5%对28.2%），随后趋于平稳，接近43.5%，而目标条件Moonwalk在1,250次调用时达到57.0%。   在PushT上，开环后向
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-22 (9 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-22
