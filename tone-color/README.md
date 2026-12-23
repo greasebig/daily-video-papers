@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-23](papers/2026-12-23.md) - 2 papers
 - [2026-12-22](papers/2026-12-22.md) - 1 papers
 - [2026-12-21](papers/2026-12-21.md) - 1 papers
 - [2026-12-19](papers/2026-12-19.md) - 3 papers
@@ -153,6 +154,50 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-23 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-23
+
+**Paper Count**: 2
+
+---
+
+## 1. LaPTone: Think in Latent, Paint in Pixels for Decoupled Tone Transfer / LaPTone：以潜在方式思考，以像素方式绘制，实现解耦色调迁移
+
+**Date**: 2026-12-22 | **arXiv**: [2612.36229v1](http://arxiv.org/abs/2612.36229v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.36229v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Photorealistic tone transfer aims to transfer the tonal and color characteristics of a reference image to a content image while preserving its structure and texture. Existing methods struggle to balance semantic-aware color grading, inference efficiency, and content fidelity. We observe that tone transfer admits a decomposition into a resolution-independent semantic decision stage, which determines where and how to adjust colors, and a semantic-agnostic pixel mapping stage, which performs precise per-pixel coloring. Building on this insight, we propose LaPTone, a decoupled framework following the principle ''Think in Latent, Paint in Pixels''. In a low-resolution latent space, a semantic tone-distribution modeling module predicts tone residuals in one step using a generative semantic prior and assigns region-aware grading strategies. A tone decoder maps these residuals to parameters to enable high-fidelity pixel-domain tone transfer. Experiments demonstrate that LaPTone achieves an improved content-style balance over state-of-the-art methods while maintaining efficient inference. Project page: https://xuewu25.github.io/LaPTone/.
+
+逼真色调迁移旨在将参考图像的色调和色彩特征迁移到内容图像，同时保留其结构和纹理。现有方法难以在语义感知色彩分级、推理效率和内容保真度之间取得平衡。我们观察到，色调迁移可以分解为与分辨率无关的语义决策阶段（该阶段确定在哪里以及如何调整颜色）和与语义无关的像素映射阶段（该阶段执行精确的逐像素着色）。基于这一见解，我们提出了 LaPTone，这是一个遵循“在潜在空间中思考，在像素中着色”原则的解耦框架。在低分辨率的潜在空间中，语义色调分布建模模块使用生成式语义先验一步预测色调残差，并分配区域感知分级策略。色调解码器将这些残差映射到参数，以实现高保真像素域色调迁移。实验表明，与最先进的方法相比，LaPTone 在保持高效推理的同时，实现了更好的内容-风格平衡。项目页面： https://xuewu25.github.io/LaPTone/。
+
+</details>
+
+---
+
+## 2. EvECam: Joint Frame Synthesis and Exposure Fusion with Events and Video Diffusion / EvECam：结合事件和视频扩散的联合帧合成与曝光融合
+
+**Date**: 2026-12-07 | **arXiv**: [2612.10375v1](http://arxiv.org/abs/2612.10375v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.10375v1)
+
+**Categories**: eess.IV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present the first video diffusion model (VDM) that reconstructs high dynamic range (HDR) video jointly from sparse, alternating-exposure low dynamic range (LDR) keyframes and the event-camera measurements between them. This capture setup is attractive for applications requiring HDR video acquisition under limited frame rates or communication bandwidth. Existing event-based interpolation methods recover only LDR frames, while HDR video recovery methods either require dense frame observations or struggle to incorporate events effectively due to a lack of generative priors. We address these limitations by fine-tuning a pretrained video diffusion model conditioned on sparse LDR keyframes and intermediate events. We condition the VDM jointly on inputs from both modalities and introduce learned offsets to rotary positional embeddings to encode their modality and exposure. Training with randomized input configurations enables both interpolation and extrapolation, while joint denoising of overlapping windows supports generating long videos. We outperform existing baselines on two public HDR video datasets and demonstrate generalization without additional fine-tuning on real data captured using our custom-built hardware prototype.
+
+我们提出了首个视频扩散模型（VDM），该模型能够从稀疏的、交替曝光的低动态范围（LDR）关键帧以及它们之间的事件相机测量结果中，共同重建高动态范围（HDR）视频。这种采集设置对于在有限帧率或通信带宽下需要采集HDR视频的应用具有吸引力。现有的基于事件的插值方法只能恢复LDR帧，而HDR视频恢复方法要么需要密集的帧观测，要么由于缺乏生成性先验而难以有效整合事件。我们通过对预训练的视频扩散模型进行微调来解决这些局限性，该模型以稀疏的LDR关键帧和中间事件为条件。我们将VDM共同条件化为来自两种模态的输入，并引入学习到的偏移量到旋转位置嵌入中，以编码它们的模态和曝光。使用随机输入配置进行训练，既可以实现插值，也可以实现外推，而重叠窗口的联合去噪则支持生成长视频。在两个公开的HDR视频数据集中，我们的表现优于现有基准，并展示了在不进行额外微调的情况下，对使用我们定制硬件原型捕获的真实数据进行泛化的能力。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-22 (1 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-22
