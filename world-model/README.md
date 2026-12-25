@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-25](papers/2026-12-25.md) - 18 papers
 - [2026-12-24](papers/2026-12-24.md) - 21 papers
 - [2026-12-23](papers/2026-12-23.md) - 23 papers
 - [2026-12-22](papers/2026-12-22.md) - 9 papers
@@ -215,6 +216,308 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-25 (18 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-25
+
+**Paper Count**: 18
+
+---
+
+## 1. ORIGIN-0: Embracing Action-Centric Physical AI Pretraining / ORIGIN-0：拥抱以行动为中心的物理人工智能预训练
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40796v1](http://arxiv.org/abs/2612.40796v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40796v1)
+
+**Categories**: cs.AI, cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.
+
+虽然多模态大语言模型 (MLLM) 已经在数字世界中实现了扩展，但通向物理智能的道路在视觉-语言-动作模型、世界-动作模型和动作条件世界模型中仍然是支离破碎的。在这种碎片化的背后隐藏着一个基本问题：什么学习目标和架构使物理人工智能具有可扩展性？正如以语言为中心的下一个标记预测支撑 MLLM 一样，这项研究探索了物理智能的相同原理，即以行动为中心的学习。通过对物理交互序列进行自我监督的下一个潜在预测，同时在不生成像素的情况下单独解码动作，一个独立的目标统一了潜在空间中的表示学习、世界建模和策略预训练——我们称之为表示-动作-世界（RAW）学习的范例。实现这一原则需要超越数字人工智能抽象的物理原生架构。我们引入了 World Transformer (WoT)，一种时空动作主干，具有跨任意传感器的原生 4D 建模、面向可扩展编码的无 ViT 多模态潜在融合，以及用于异构实施例的任意维度、可变长度动作块生成。它们共同产生了 ORIGIN-0，这是第一个在真正的端到端机制中预训练的物理原生基础模型——完全从头开始，没有知识蒸馏，并且在一个阶段——由通用数据引擎提供支持，统一了 28,000 小时的驾驶、操纵、导航和自我中心数据。在紧凑的 1B 参数范围内，ORIGIN-0 可在自动驾驶和具体应用之间无缝传输。据我们所知，它是第一个端到端联合嵌入预测架构 (JEPA)，可在非玩具、多域物理 AI 基准上实现前沿性能，从而在不同任务和实施例之间建立共享基础。
+
+</details>
+
+---
+
+## 2. LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning / LS-JEPA：学习长期短期动态以实现快速潜在规划
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40732v1](http://arxiv.org/abs/2612.40732v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40732v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Joint-Embedding Predictive Architecture (JEPA) offers a promising route to model-based control by predicting future latent dynamics. Current approaches mainly adopt one-step prediction objectives, which fail to capture the long-term latent transitions for action recovery. In this work, we introduce LS-JEPA, an end-to-end latent world model that jointly learns forward and inverse dynamics across Long Short-term temporal scales. Specifically, LS-JEPA combines one-step prediction with fixed-horizon autoregressive rollout, while an endpoint-conditioned action decoder reconstructs both individual actions and multi-step action sequences from latent displacements. These complementary objectives encourage predictive, action-relevant representations and directly connect latent transitions to control. Furthermore, the learned one-step and multi-step inverse mappings can be naturally used for fast latent planning during the inference time. We propose a Test-Time Replanning (TTR) strategy in which a goal-directed action sequence is decoded and then a one-step correction from a fresh observation is applied to refine the action. Extensive experiments are conducted to validate our proposed approach. The results show that LS-JEPA achieves the state-of-the-art results with 96.00%, 100.00%, 99.67%, and 100.00% on Push-T, OGBench-Cube, Reacher, and Two-Room, respectively, yielding a macro-average of 98.92% with only 11ms of planning time per decision. These results suggest that jointly learning Long Short-Term forward and inverse dynamics with our proposed TTR strategy enjoys both the accuracy and efficiency for latent planning.
+
+联合嵌入预测架构（JEPA）通过预测未来的潜在动态，为基于模型的控制提供了一条有前途的途径。目前的方法主要采用一步预测目标，无法捕捉行动恢复的长期潜在转变。在这项工作中，我们引入了 LS-JEPA，这是一种端到端的潜在世界模型，可以共同学习跨长短期时间尺度的正向和逆向动态。具体来说，LS-JEPA 将一步预测与固定范围自回归推出相结合，而端点条件动作解码器则根据潜在位移重建单个动作和多步动作序列。这些互补的目标鼓励预测性的、与行动相关的表征，并将潜在的转变与控制直接联系起来。此外，学习到的一步和多步逆映射可以自然地用于推理期间的快速潜在规划。我们提出了一种测试时间重新规划（TTR）策略，其中解码目标导向的动作序列，然后应用来自新观察的一步修正来细化动作。进行了大量的实验来验证我们提出的方法。结果表明，LS-JEPA 在 Push-T、OGBench-Cube、Reacher 和 Two-Room 上分别达到了最先进的结果，达到了 96.00%、100.00%、99.67% 和 100.00%，宏观平均值为 98.92%，每个决策的规划时间仅为 11ms。这些结果表明，与我们提出的 TTR 策略共同学习长期短期正向和逆向动态，可以实现潜在规划的准确性和效率。
+
+</details>
+
+---
+
+## 3. Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model / 推断异构驾驶风格下的反事实交通世界：多样化的交互式世界模型
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40652v1](http://arxiv.org/abs/2612.40652v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40652v1)
+
+**Categories**: cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse Interactive World Model (DIWM), which uses a Paired Recursive Architecture to concurrently evolve factual and counterfactual traffic worlds from a shared prior state. Integrating a dual-pathway spatiotemporal interaction network and a compositional style modulation and control decomposition module, DIWM maps distinct style labels into heterogeneous control adjustments while preserving factual consistency. On the Waymo Open Motion Dataset, DIWM outperforms state-of-the-art baselines in factual accuracy, interaction propagation, and false-response suppression, while more than tripling physically valid style diversity. Across held-out real maneuvers, it achieves the lowest behavioral distribution discrepancy and follower trajectory error and uniquely satisfies physical jerk bounds, eliminating false-safe avoidance illusions. In closed-loop testing, style-diverse traffic uncovers 1.7 to 2.9 times more braking planner defects than homogeneous simulation, and coupled 4D rendering and video diffusion synthesize geometry-aligned counterfactual videos without trajectory drift. Thus, DIWM provides a physically compliant foundation for safety testing and controllable driving video generation.
+
+世界模型可以实现自动驾驶的闭环安全测试，但许多面向视频的方法没有明确地模拟内生多智能体交互和持续的驾驶风格异质性，从而限制了真实的交互多样性。我们提出了多样化交互世界模型（DIWM），它使用配对递归架构从共享的先前状态同时演化事实和反事实的流量世界。 DIWM 集成了双路径时空交互网络和组合风格调制和控制分解模块，将不同的风格标签映射到异构控制调整中，同时保持事实一致性。在 Waymo 开放运动数据集上，DIWM 在事实准确性、交互传播和错误响应抑制方面优于最先进的基线，同时物理有效风格多样性增加了两倍以上。在真实的演习中，它实现了最低的行为分布差异和跟随者轨迹误差，并且独特地满足物理加加速度界限，消除了错误安全回避错觉。在闭环测试中，风格多样化的交通发现的制动规划器缺陷比同类模拟多 1.7 至 2.9 倍，并且耦合 4D 渲染和视频扩散可以合成几何对齐的反事实视频，而不会出现轨迹漂移。因此，DIWM 为安全测试和可控驾驶视频生成提供了物理兼容的基础。
+
+</details>
+
+---
+
+## 4. JASPER: Joint Action-State Prediction with Embedding Regularization / JASPER：具有嵌入正则化的联合动作状态预测
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40588v1](http://arxiv.org/abs/2612.40588v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40588v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining the future at test time. We argue that this stems from two design choices: frozen encoders, whose representations are not shaped by prediction, and action-conditioned predictors, which restrict imagination to the outcomes of candidate actions. We present JASPER, an end-to-end latent world-action model that jointly learns the encoder, an action-unconditioned future predictor, and a policy that attends to the imagined future while generating actions. We show that explicit future prediction significantly improves closed-loop control when the world model is trained end-to-end with control-relevant representations. For stable end-to-end learning, we identify two causes of feature collapse in flow-matching latent prediction and address them with clean-latent loss reweighting and a noised-input stop-gradient. Across 40 manipulation tasks, reading the imagined future improves success by up to 15 points over the same model with the future hidden, and JASPER outperforms an action-conditioned world-action model and Diffusion Policy on 34 tasks, with the highest average success among all compared methods.
+
+世界行动模型（WAM）主要使用未来预测作为训练信号，并报告在测试时想象未来的好处有限。我们认为，这源于两种设计选择：冻结编码器，其表示不受预测影响；以及动作条件预测器，将想象力限制在候选动作的结果上。我们提出了 JASPER，一个端到端的潜在世界动作模型，它共同学习编码器、一个无条件动作的未来预测器，以及一个在生成动作时关注想象的未来的策略。我们表明，当使用与控制相关的表示对世界模型进行端到端训练时，显式的未来预测可以显着改善闭环控制。为了稳定的端到端学习，我们确定了流匹配潜在预测中特征崩溃的两个原因，并通过干净的潜在损失重新加权和噪声输入停止梯度来解决它们。在 40 个操纵任务中，与隐藏未来的相同模型相比，读取想象的未来可将成功率提高多达 15 个百分点，并且 JASPER 在 34 个任务上的表现优于动作条件世界动作模型和扩散策略，在所有比较方法中平均成功率最高。
+
+</details>
+
+---
+
+## 5. Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions / 半监督逆动力学模型：用机器人动作标记人类视频
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40520v1](http://arxiv.org/abs/2612.40520v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40520v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Human videos are a promising source of diverse and scalable data for vision-based robot learning, but they lack the action labels required to train robot policies. An inverse dynamics model (IDM), which infers the action between consecutive observations, can recover these labels. However, IDMs are typically trained on limited robot datasets, and the embodiment gap between humans and robots limits their accuracy on human videos. In this work, we present Semi-Supervised IDM, which leverages unlabeled human videos during IDM training. We first train a teacher IDM only on robot data to generate pseudo-actions for human videos, and then co-train a student IDM on robot actions and these human pseudo-actions. Across human videos from diverse tasks, the resulting IDM predicts actions closer to tracker-measured ground truth than an IDM trained only on robot data, and it also outperforms latent-action and visual SLAM baselines. This improved accuracy translates directly to real-world execution: replaying the predicted actions on a real robot reproduces the demonstrated tasks. Finally, we demonstrate that a flow-based policy trained only on IDM-labeled human videos achieves real-world bimanual manipulation performance approaching that of a policy fine-tuned on robot demonstrations. By recovering metric actions from unlabeled human videos, our method makes human video a more practical, scalable data source for robot learning. We also release 10,000 hours of human demonstrations with action labels generated by our IDM. Videos, code, and the dataset are available on our project page: https://semi-supervised-idm.github.io/
+
+人类视频是基于视觉的机器人学习的多样化和可扩展数据的有前途的来源，但它们缺乏训练机器人策略所需的动作标签。逆动力学模型（IDM）可以推断连续观察之间的行为，可以恢复这些标签。然而，IDM 通常在有限的机器人数据集上进行训练，而人类和机器人之间的体现差距限制了它们在人类视频上的准确性。在这项工作中，我们提出了半监督 IDM，它在 IDM 训练期间利用未标记的人类视频。我们首先仅在机器人数据上训练教师 IDM，以生成人类视频的伪动作，然后在机器人动作和这些人类伪动作上共同训练学生 IDM。在来自不同任务的人类视频中，与仅根据机器人数据训练的 IDM 相比，生成的 IDM 预测的动作更接近跟踪器测量的地面实况，并且它的性能也优于潜在动作和视觉 SLAM 基线。这种提高的准确性直接转化为现实世界的执行：在真实的机器人上重播预测的动作可以重现演示的任务。最后，我们证明仅在 IDM 标记的人类视频上训练的基于流程的策略可以实现现实世界的双手操作性能，接近在机器人演示上微调的策略。通过从未标记的人类视频中恢复度量动作，我们的方法使人类视频成为机器人学习更实用、可扩展的数据源。我们还发布了 10,000 小时的人体演示，其中包含由我们的 IDM 生成的动作标签。视频、代码和数据集可在我们的项目页面上找到：https://semi-supervised-idm.github.io/
+
+</details>
+
+---
+
+## 6. PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects / PNEO：用于 3D 可变形物体可扩展碰撞动力学的成对神经能量算子
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40383v1](http://arxiv.org/abs/2612.40383v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40383v1)
+
+**Categories**: cs.GR, cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Accurate prediction of 3D deformable-object collision dynamics is important for robotic interaction, world model, and a broad range of engineering simulation problems. Numerical methods are accurate but become increasingly inefficient as the number of interacting objects grows. Learning-based simulators predict faster, but typically require training on large multi-object scenes to scale up, limiting generalisation to unseen object counts. We introduce the Pairwise Neural Energy Operator (PNEO), which learns collision dynamics from two-object interactions and composes the same learned interaction law across multi-object interactions. PNEO models the conservative energy exchange and dissipation of each contacting object pair using scalar potential and Rayleigh dissipation terms, which are summed over the contact graph to recover multi-object dynamics. This pair-local formulation makes the learned interaction law independent of scene cardinality. Experiments show that a single PNEO trained only on two-object collisions transfers zero-shot across object count (up to 50), point-cloud resolution, and mechanical properties without retraining or fine-tuning. PNEO outperforms baselines across the main multi-object evaluation settings while maintaining stable trajectory, contact, and deformation accuracy as scene size increases.
+
+3D 可变形物体碰撞动力学的准确预测对于机器人交互、世界模型和广泛的工程模拟问题非常重要。数值方法是准确的，但随着交互对象数量的增加而变得越来越低效。基于学习的模拟器预测速度更快，但通常需要在大型多对象场景上进行训练才能扩大规模，从而限制了对未见过的对象数量的泛化。我们引入了成对神经能量算子（PNEO），它从两个对象相互作用中学习碰撞动力学，并在多对象相互作用中构建相同的学习相互作用定律。 PNEO 使用标量势和瑞利耗散项对每个接触对象对的保守能量交换和耗散进行建模，这些项在接触图上求和以恢复多对象动力学。这种对局部公式使学习到的交互规律独立于场景基数。实验表明，仅在两个对象碰撞上训练的单个 PNEO 可以在对象数量（最多 50 个）、点云分辨率和机械属性上实现零射击传输，而无需重新训练或微调。 PNEO 在主要多目标评估设置中的表现优于基线，同时随着场景尺寸的增加保持稳定的轨迹、接触和变形精度。
+
+</details>
+
+---
+
+## 7. VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB / VoxWAM：用于多视图 RGB 世界动作操纵的 4D 语义占用字段
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40194v1](http://arxiv.org/abs/2612.40194v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40194v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-Action Models (WAMs) ground robotic manipulation in anticipating how candidate motions reshape physical workspace states. However, view-indexed video and depth predictors expend multi-billion-parameter backbones on photometric appearance or tie geometric density to camera frustums, whereas Lagrangian 3D surface-point trajectories define no state variable at fixed workspace coordinates, leaving vacated free-space clearance and newly exposed occluded structures unsupervised. We present VoxWAM, a 3D-native world-action framework operating purely from calibrated multi-view RGB, language, and proprioception without hardware depth sensors. VoxWAM represents the workspace on a view-invariant 2 cm metric 3D semantic occupancy field under dual Eulerian state-transition and Lagrangian 3D-displacement supervision, unifying three components: (i) calibrated RGB-to-field perception combining depth-guided volumetric lifting, multi-scale volumetric enhancement, and shared 2D/3D prototype supervision; (ii) an action-conditioned 4D world model (VoxWAM-WM) built on a time-preserving causal 3D Occupancy VAE, conditioning a 4D spatiotemporal DiT uniformly on swept 3D robot volumes to simulate contact dynamics across diverse trained robot morphologies without kinematic retargeting; and (iii) a compact occupancy-native world-action policy (0.8B policy; 0.2B 4D DiT core) that couples hierarchical 3D field and perception features with the pretrained world trunk via causal-isolated pre-RoPE memory routing for single-prefill, future-decoding-free control.
+
+世界动作模型 (WAM) 为机器人操作提供基础，以预测候选动作如何重塑物理工作空间状态。然而，视图索引视频和深度预测器在光度外观上消耗了数十亿个参数主干，或者将几何密度与相机平截头体联系起来，而拉格朗日 3D 表面点轨迹在固定工作空间坐标处没有定义状态变量，从而使腾出的自由空间间隙和新暴露的遮挡结构不受监督。我们推出了 VoxWAM，这是一个 3D 原生世界动作框架，纯粹通过校准的多视图 RGB、语言和本体感觉运行，无需硬件深度传感器。 VoxWAM 表示在双欧拉状态转换和拉格朗日 3D 位移监督下视图不变的 2 cm 度量 3D 语义占用场上的工作空间，统一了三个组件：（i）校准的 RGB 到场感知，结合深度引导体积提升、多尺度体积增强和共享 2D/3D 原型监督； (ii) 建立在保时因果 3D 占用 VAE 之上的动作条件 4D 世界模型 (VoxWAM-WM)，在扫掠 3D 机器人体积上均匀地调节 4D 时空 DiT，以模拟经过不同训练的机器人形态的接触动力学，而无需运动学重定向； (iii) 紧凑的占用原生世界动作策略（0.8B 策略；0.2B 4D DiT 核心），通过因果隔离的预 RoPE 内存路由将分层 3D 场和感知特征与预训练的世界主干耦合起来，以实现单预填充、未来免解码控制。
+
+</details>
+
+---
+
+## 8. MemAnchor: Memory-Anchored Denoising for Video World Models / MemAnchor：视频世界模型的记忆锚定去噪
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40151v1](http://arxiv.org/abs/2612.40151v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40151v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Interactive video world models generate scenes in response to user actions. To maintain a consistent world, previously observed regions should retain their appearance when revisited, even after long rollouts. Existing memory-augmented models condition the generator on retrieved history, yet revisited regions still exhibit visual drift. We propose MemAnchor, a memory-anchored denoising framework that treats reprojected history as a partial observation of the target view. Alongside historical context frames, MemAnchor builds a target-aligned latent memory canvas by reprojecting a source frame using depth and camera pose, then filling missing regions with patch-level memory from a 3D point bank. On covered patches, the canvas is noised to match the current denoising level and blended directly into the latent being denoised. An annealed schedule progressively reduces anchoring strength to zero during early denoising, using memory to stabilize scene layout while leaving later steps to refine visual details without further canvas injection. We fine-tune MemAnchor with self-generated memory, without changing the architecture or adding context tokens. On both first- and third-person MIND, MemAnchor achieves the best memory consistency, improving PSNR over the strongest published baseline by 3.69 dB and 1.05 dB, respectively.
+
+交互式视频世界模型根据用户操作生成场景。为了保持一致的世界，以前观察到的区域在重新访问时应该保留其外观，即使在长时间推出之后也是如此。现有的记忆增强模型根据检索到的历史来调节生成器，但重新访问的区域仍然表现出视觉漂​​移。我们提出了 MemAnchor，一种记忆锚定的去噪框架，它将重新投影的历史视为对目标视图的部分观察。除了历史上下文帧之外，MemAnchor 通过使用深度和相机姿势重新投影源帧，然后使用 3D 点库中的补丁级内存填充缺失区域，构建目标对齐的潜在内存画布。在覆盖的斑块上，画布被降噪以匹配当前的降噪级别，并直接混合到潜在的降噪中。退火的时间表在早期去噪期间逐渐将锚定强度降低至零，使用内存来稳定场景布局，同时留下后续步骤来细化视觉细节，而无需进一步的画布注入。我们使用自生成内存对 MemAnchor 进行微调，无需更改架构或添加上下文标记。在第一人称和第三人称 MIND 上，MemAnchor 都实现了最佳的记忆一致性，将 PSNR 比最强的已发布基线分别提高了 3.69 dB 和 1.05 dB。
+
+</details>
+
+---
+
+## 9. PhysFauna: World-Grounded 3D Quadruped Motion Across Species / PhysFauna：跨物种的基于世界的 3D 四足动物运动
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39975v1](http://arxiv.org/abs/2612.39975v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39975v1)
+
+**Categories**: cs.CV, cs.GR, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Wildlife footage offers diverse examples of natural quadruped movement that can serve as reference for character animation. However, recovering 3D quadruped motion in a gravity-aligned world frame from monocular video remains challenging and underconstrained. Unlike human motion capture, limited public 3D quadruped mocap exists mostly for dogs and horses. In our experiments, a model trained on these datasets alone struggles to reconstruct some poses in the wild. We introduce PhysFauna, a two-phase framework for recovering world-space 3D quadruped motion from monocular video. In the first phase, an offline optimizer estimates camera motion and bone lengths per clip, solves for rigid-body balance and contacts, and refines limb poses with inverse kinematics. A shared skeleton and simplified dynamics model yield 20,906 quality-scored trajectories across 23 species. In the second phase, we combine these trajectories with motion capture to train a Temporal Transformer, weighting supervision by reconstruction quality and augmenting camera estimates with noise. Without species labels, the network estimates bone lengths separately for each clip and holds them fixed across frames. On 584 paired wildlife clips we characterize paw motion without assuming known contacts. On moving-camera renders of one held-out horse, our sequence model recovers relative foot configuration more accurately than the single-image methods AniMer and 3D-Fauna and reduces pose error relative to the kinematic stage of PhysPony. We demonstrate two uses of the reconstructed motions in character animation: retargeting them to skinned meshes and using them as tracking targets for physics-based control. Project page: https://yuhan-wu.xyz/PhysFauna/.
+
+野生动物镜头提供了自然四足动物运动的各种示例，可以作为角色动画的参考。然而，从单目视频恢复重力对齐世界框架中的 3D 四足动物运动仍然具有挑战性且受到限制。与人类动作捕捉不同，有限的公共 3D 四足动物动作捕捉主要针对狗和马。在我们的实验中，仅在这些数据集上训练的模型很难在野外重建一些姿势。我们介绍 PhysFauna，一个用于从单目视频恢复世界空间 3D 四足动物运动的两阶段框架。在第一阶段，离线优化器估计每个剪辑的相机运动和骨骼长度，解决刚体平衡和接触问题，并通过逆运动学细化肢体姿势。共享骨架和简化的动力学模型产生了 23 个物种的 20,906 个质量评分轨迹。在第二阶段，我们将这些轨迹与运动捕捉相结合来训练时间变换器，通过重建质量来加权监督并通过噪声增强相机估计。如果没有物种标签，网络会分别估计每个剪辑的骨骼长度，并将它们固定在帧之间。在 584 个配对的野生动物片段中，我们在不假设已知接触的情况下描述了爪子运动的特征。在一匹马的移动摄像机渲染上，我们的序列模型比单图像方法 AniMer 和 3D-Fauna 更准确地恢复相对足部配置，并减少了相对于 PhysPony 运动学阶段的姿势误差。我们演示了角色动画中重建运动的两种用途：将它们重新定位到蒙皮网格并将它们用作基于物理的控制的跟踪目标。项目页面：https://yuhan-wu.xyz/PhysFauna/。
+
+</details>
+
+---
+
+## 10. SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller / SSPARC：稳定流并行文本到运动人形机器人控制器
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39819v1](http://arxiv.org/abs/2612.39819v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39819v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across body parts. However, existing generator-tracker approaches still face two key limitations: kinematic motion generators struggle to jointly support streaming and multi-track composition directly in robot space without retargeting artifacts, while whole-body controllers often degrade on unfamiliar generated compositions and lack autonomous recovery from falls. We present Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller (SSPARC), a unified framework that translates online multi-track language timelines directly into physically executable whole-body humanoid motion. Our generator operates natively in humanoid motion space via a part-aware causal autoencoder and an interval-aware rectified-flow denoiser, refined with root-smoothness fine-tuning to suppress token-boundary discontinuities. To close the distribution gap between generated references and physical control, we augment the controller's motion library with streams from the frozen generator and train a single unified whole-body policy through a differentiable world model, integrating hidden-reference fall recovery with a fall-state curriculum. On HumanML3D-G1, our generator approaches ground-truth text alignment (R@3 of 0.866 vs. 0.876) and reduces FID by over $40\times$ relative to the strongest robot-native baseline (0.015 vs. 0.621). In physics simulation, SSPARC achieves 97.1% and 95.2% execution success on HumanML3D-G1 and BABEL-G1 with the lowest root-relative MPJPE (16.8 and 18.0 mm), and transfers zero-shot to a physical Unitree G1 for live streaming multi-track control, autonomous fall recovery, and motion resumption.
+
+自然语言为控制人形机器人提供了直观的界面，但现实世界的交互要求的不仅仅是执行孤立的提示：机器人必须动态合并新到达的指令，同时协调身体各部位的独立动作。然而，现有的生成器-跟踪器方法仍然面临两个关键限制：运动运动生成器很难在机器人空间中直接联合支持流和多轨合成，而无需重新定位伪影，而全身控制器通常会在不熟悉的生成合成上性能下降，并且缺乏从跌倒中自主恢复的功能。我们提出了稳定流并行文本到运动人形机器人控制器（SSPARC），这是一个统一框架，可将在线多轨语言时间线直接转换为物理上可执行的全身人形运动。我们的生成器通过部分感知因果自动编码器和间隔感知整流流降噪器在人形运动空间中本地运行，并通过根平滑度微调进行细化以抑制令牌边界不连续性。为了缩小生成的参考和物理控制之间的分布差距，我们使用来自冻结生成器的流来增强控制器的运动库，并通过可微的世界模型训练单个统一的全身策略，将隐藏参考跌倒恢复与跌倒状态课程相结合。在 HumanML3D-G1 上，我们的生成器接近真实文本对齐（R@3 分别为 0.866 与 0.876），并相对于最强的机器人原生基线（0.015 与 0.621）将 FID 降低了超过 40 美元\倍$。在物理模拟中，SSPARC 在具有最低根相对 MPJPE（16.8 和 18.0 mm）的 HumanML3D-G1 和 BABEL-G1 上实现了 97.1% 和 95.2% 的执行成功率，并将零样本传输到物理 Unitree G1，以实现实时流媒体多轨控制、自主跌倒恢复和运动恢复。
+
+</details>
+
+---
+
+## 11. MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula / MimicNow：世界模型课程，分钟级全覆盖大规模运动追踪
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39768v1](http://arxiv.org/abs/2612.39768v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39768v1)
+
+**Categories**: cs.RO, cs.AI, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.
+
+我们推出了 MimicNow，这是一种人形运动跟踪框架，可在一个消费级 GPU 上进行 15 分钟训练，并在模拟中跟踪所有 129,514 个 BONES-SEED 剪辑，且零故障。虽然最近的跟踪器涵盖了大多数动作，但全面覆盖的成本仍然很高：SuperMimic 需要 19.6 个 GPU 小时才能实现零故障，而训练 15 分钟的现有方法在平均 18 到 496 个剪辑上仍然会失败。在几分钟内关闭这些剩余的故障是很困难的，因为失败的剪辑因随机种子而异，使得重复的全库物理评估太慢，并且因为学习的世界模型在接近自接触时会退化，从而损害基于梯度的策略更新。 MimicNow 使用相同的世界模型解决了这两个瓶颈。世界模型引导的课程对整个库的筛选速度比物理模拟快 10 倍以上，并将汤普森采样与携带状态重置和精确反射等方差配对，以针对重复出现的故障。由机器人碰撞几何体构建的可靠区域屏障会在接触前惩罚近距离接触，从而在模型准确的情况下保持想象的更新。在一台 RTX 5090 上进行 10 次 15 分钟的运行中，MimicNow 实现了 0/129,514 次模拟故障（GPU 小时数比 SuperMimic 少 78.4 倍），并通过多个运动将零样本传输到物理 Unitree G1。
+
+</details>
+
+---
+
+## 12. Interpretable Speaker Verification via a Structured Speaker World Model / 通过结构化说话人世界模型进行可解释的说话人验证
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39660v1](http://arxiv.org/abs/2612.39660v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39660v1)
+
+**Categories**: cs.SD, cs.CL, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.
+
+说话人验证 (SV) 通常将话语压缩为有区别的嵌入，从而提供对表示背后的语音因素和时间结构的有限访问。相反，我们通过结构化的说话者世界模型来制定 SV，其中冻结的自监督语音观察被映射到面向说话者、内容和环境的潜在状态，其时间演化被明确预测。为了在不直接监督潜在语义的情况下提高因素选择性，我们引入了一个受控对目标，该目标可以改变说话者、语言内容或声学条件，同时保持其他因素固定。对 WavLM-large 的分层分析首先揭示了说话人辨别能力的显着变化，第 2 层产生 4.04% 的 EER，而最后一层的 EER 为 13.50%。事后探针显示出特别强大的说话者分离：说话者状态实现了 99.9% 的说话者探针准确度，探针可访问的语音和环境信息几乎为零，而内容和环境仍然部分纠缠。受控对正则化将 LibriSpeech EER 从 1.18% 降低至 0.55%。此外，学习到的说话人状态预测残差转移到零样本说话人变化检测 (SCD)，在具有 0.5 s 项圈的 AMI 测试集上实现了 0.451 F1，而匹配的基于嵌入的信号的 F1 为 0.340。这些结果表明，具有受控因素变化的结构化预测模型可以揭示差异化的潜在结构，改进说话人验证，并提供可重复使用的说话人动态。
+
+</details>
+
+---
+
+## 13. The Geometry of Action-Induced Change in World Models / 世界模型中行动引发变化的几何学
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39633v1](http://arxiv.org/abs/2612.39633v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39633v1)
+
+**Categories**: cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rotate across physical configurations. Motivated by this geometry, we introduce the Locally Linear WM (L$^2$WM), which preserves the full latent state through a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This separation lets candidate actions be encoded in parallel without discarding recurrent state updates. Across four benchmarks, L$^2$WM reaches 93.3% average planning success across three seeds, improving on LeWM by 10.0 percentage points while cutting mean planning latency by a factor of 9.66. Holding the learned update subspace fixed along a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking. The local geometry of action-induced change thus offers a practical principle for designing fast, accurate WMs.
+
+用于视觉规划的世界模型 (WM) 必须保留丰富的状态信息，以区分物理配置，同时有效预测数千个候选动作的效果。我们证明这两个要求不需要共享相同的维度。跨四个视觉控制基准的反事实模拟器探测表明，即使状态是高维的，即时动作引起的潜在响应也是局部低维的，并且主导响应子空间在物理配置上旋转。受这种几何结构的启发，我们引入了局部线性 WM (L$^2$WM)，它通过残差连接保留完整的潜在状态，同时将每个转换分解为历史条件的低秩更新子空间和依赖于动作的坐标混合器。这种分离使得候选动作可以并行编码，而不会丢弃经常性的状态更新。在四个基准中，L$^2$WM 在三个种子中达到 93.3% 的平均规划成功率，比 LeWM 提高了 10.0 个百分点，同时将平均规划延迟缩短了 9.66 倍。在部署过程中保持学习的更新子空间固定会使计划成功率降低 5.9 个百分点，并降低多步骤操作排名。因此，动作引起的变化的局部几何形状为设计快速、准确的 WM 提供了实用原则。
+
+</details>
+
+---
+
+## 14. FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation / FastWhirl：加速和稳定手动操作的策略学习
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39492v1](http://arxiv.org/abs/2612.39492v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39492v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Dexterous in-hand manipulation policies enable robots to reorient objects without setting them down, a skill needed in everyday tasks such as flipping a pencil to use its eraser. Many existing methods rely on model-free reinforcement learning, but training a policy this way can take hours even for a single object. We present FastWhirl, a pipeline for fast and stable policy learning that uses a differentiable hand-object world model to trace how finger commands affect object motion over several steps. Rapid changes in contact can cause gradients to explode, so we recompute finger positions and velocities relative to the object's surface and clip gradients at each predicted step. To improve generalization to unseen objects, we train the policy with two world models and give more weight to the lower predicted return. On a single NVIDIA RTX 5090, FastWhirl reaches a 90% goal success rate in simulation after 28.7 minutes of single-object training and 3.09 hours of multi-object training. Our universal policy transfers zero-shot from simulation to a physical robotic hand and reliably reorients objects of different shapes.
+
+灵巧的手动操作策略使机器人能够在不放下物体的情况下重新调整物体的方向，这是日常任务中所需的技能，例如翻转铅笔以使用橡皮擦。许多现有方法依赖于无模型强化学习，但即使对于单个对象，以这种方式训练策略也可能需要数小时。我们提出了 FastWhirl，这是一种用于快速稳定的策略学习的管道，它使用可微分的手部对象世界模型来跟踪手指命令如何在多个步骤中影响对象运动。接触的快速变化可能会导致梯度爆炸，因此我们重新计算手指相对于物体表面的位置和速度，并在每个预测步骤中剪切梯度。为了提高对未见过物体的泛化能力，我们使用两个世界模型来训练策略，并对较低的预测回报给予更多的权重。在单个 NVIDIA RTX 5090 上，FastWhirl 经过 28.7 分钟的单目标训练和 3.09 小时的多目标训练后，模拟目标成功率达到 90%。我们的通用策略将零射击从模拟转移到物理机器人手，并可靠地重新定向不同形状的物体。
+
+</details>
+
+---
+
+## 15. MV-JEPA: A World Model for Planning across Observation Conditions / MV-JEPA：跨观测条件规划的世界模型
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39254v1](http://arxiv.org/abs/2612.39254v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39254v1)
+
+**Categories**: cs.LG, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchronized views of a trajectory, MV-JEPA makes a single action-conditioned prediction per view at each time step and matches it to the latent representations of the next world state across all views. We show that the resulting prediction loss decomposes exactly into a consensus prediction term and a pairwise alignment term, explaining how cross-view prediction encourages invariance to observation conditions. At planning time, MV-JEPA requires only a single current view and one goal image. Across three simulated environments, mean planning success under mismatched observation conditions is 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. With the same paired training data, MV-JEPA outperforms this baseline under mismatched conditions in all 18 combinations of environment, model capacity and training seed. Its mean success rate reaches 28.6% under mismatched conditions, close to its 27.4% under matched conditions.
+
+当当前观察和目标图像的相机姿态或背景不同时，目标条件规划可能会失败，即使世界模型在训练期间遇到了这两种观察条件。我们提出了多视图联合嵌入预测架构（MV-JEPA），这是一种用于跨观测条件进行规划的潜在世界模型。关键思想是跨视图预测。给定轨迹的同步视图，MV-JEPA 在每个时间步对每个视图进行单个动作条件预测，并将其与所有视图中下一个世界状态的潜在表示相匹配。我们表明，由此产生的预测损失完全分解为共识预测项和成对对齐项，解释了跨视图预测如何促进观察条件的不变性。在规划时，MV-JEPA 仅需要一个当前视图和一个目标图像。在三个模拟环境中，原始 LeWorldModel 在不匹配的观察条件下的平均规划成功率为 1.2%，而在没有跨视图预测的情况下在两个视图上训练的基线为 0.6%。使用相同的配对训练数据，MV-JEPA 在所有 18 种环境、模型容量和训练种子组合的不匹配条件下都优于该基线。不匹配条件下其平均成功率达到28.6%，接近匹配条件下的27.4%。
+
+</details>
+
+---
+
+## 16. DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models / DreamTamer：从幸运样本到行动条件世界模型中的可靠未来
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39173v2](http://arxiv.org/abs/2612.39173v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.39173v2)
+
+**Categories**: cs.RO, cs.CV
+
+**Code**: https://github.com/robbyant-research/DreamTamer.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploited: the model learns to suppress hard-to-predict arm motion, which raises the reward while contradicting the given actions. Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides \emph{where} to learn, by concentrating optimization on the outcome-determining early steps, and \emph{what} to learn, by combining visual similarity with a motion reward and penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves both mean and worst-of-four prediction quality and substantially reduces variance across seeds. Ablations show that each component contributes and that DreamTamer outperforms Flow-GRPO-fast with fewer training steps. Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\% (Ctrl-World) and 81.3\% (PersistWorld) to 90.6\%. All training and evaluation code and model checkpoints are publicly available at https://github.com/robbyant-research/DreamTamer.
+
+动作条件世界模型（ACWM）根据过去的框架和机器人动作预测未来的观察结果，并且越来越多地用于代替现实世界的交互来进行政策学习、规划和评估。在这些情况下，预测只有在忠实反映给定操作的后果时才有用。我们观察到预训练的 ACWM 经常违反这一要求：在相同的观察和操作下，仅改变采样种子就可以改变预测的交互结果。通过对去噪轨迹进行分支，我们发现这种变化主要源于早期的去噪步骤，这些步骤决定了交互作用，而后期的步骤主要影响视觉细节。我们进一步发现，可以单独利用图像相似性奖励的后训练：模型学习抑制难以预测的手臂运动，这在与给定动作相矛盾的同时提高了奖励。受这些发现的启发，我们提出了 DreamTamer，一种强化学习 (RL) 训练后方法，通过集中优化决定结果的早期步骤来决定 emph{在哪里} 学习，并通过将视觉相似性与运动奖励相结合并惩罚低质量样本来决定 emph{学习什么}。在 Ctrl-World、DreamDojo 和 Genie Envisioner 上，DreamTamer 提高了平均值和最差四预测质量，并大大减少了种子之间的方差。消融显示每个组件都有贡献，并且 DreamTamer 的性能优于 Flow-GRPO-fast，且训练步骤更少。 RoboArena 对真实机器人轨迹的实验表明，其预测更频繁地保留了真实执行的结果，将成功召回率从 72.7%（Ctrl-World）和 81.3%（PersistWorld）提高到 90.6%。所有训练和评估代码以及模型检查点均可在 https://github.com/robbyant-research/DreamTamer 上公开获取。
+
+</details>
+
+---
+
+## 17. DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics / DCC-WM：医疗机器人中图像引导行动规划的揭秘因果构建
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38998v1](http://arxiv.org/abs/2612.38998v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38998v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that actively reshapes execution conditions through preparatory actions to unlock the causal efficacy of subsequent target actions. To plan this process, DCC employs an action-conditioned world model that forecasts complete preparation-and-execution trajectories. Through paired comparisons against fixed subsequent actions and a no-execution baseline, the framework isolates the direct contribution of preparation from its downstream leverage on target action effectiveness. Under equal step or time budgets, DCC jointly optimizes preparation sequences and conditional execution policies, evaluating them directly against immediate execution. At runtime, a stage controller integrates observations, inferred action effects, and global constraints to govern the transition from preparation to execution---forming a closed loop of Active Causal Construction, verification, and timely commitment. By grounding planning in reachable interaction conditions, DCC moves beyond deciding what to do to determining how to make each action effective, yielding interpretable plans under practical constraints. On the PushT H1 and H2 benchmarks, DCC achieves success rates of 83.33% and 78.79%, respectively, surpassing the strongest external baselines by 10.41 and 3.03 percentage points. Furthermore, in offline evaluations on real-world Grasp--Lift--Touch (GLT) trajectories, DCC reduces the normalized mean absolute error of action targets by 51.6%, 71.4%, and 68.2% at horizons of 1.2 s, 4 s, and 6 s, respectively, relative to the best external baseline at each horizon.
+
+操作对任务进度的影响在很大程度上取决于执行该操作的条件。我们没有将不利条件视为固定约束，而是提出了去屏蔽因果构建（DCC），这是一个通过准备行动主动重塑执行条件的框架，以释放后续目标行动的因果效力。为了规划这个过程，DCC 采用了一个动作条件世界模型来预测完整的准备和执行轨迹。通过与固定的后续行动和不执行基线的配对比较，该框架将准备的直接贡献与其下游对目标行动有效性的影响隔离开来。在相同的步骤或时间预算下，DCC 联合优化准备序列和条件执行策略，直接根据立即执行对其进行评估。在运行时，阶段控制器集成观察、推断的动作效果和全局约束来控制从准备到执行的过渡——形成主动因果构建、验证和及时承诺的闭环。通过将规划建立在可达到的交互条件下，DCC 不仅决定要做什么，还决定如何使每个行动有效，从而在实际约束下产生可解释的计划。在 PushT H1 和 H2 基准上，DCC 的成功率分别达到 83.33% 和 78.79%，比最强的外部基准高出 10.41 和 3.03 个百分点。此外，在现实世界的抓取-举起-触摸（GLT）轨迹的离线评估中，相对于每个水平线的最佳外部基线，DCC 在 1.2 s、4 s 和 6 s 的水平线上分别将动作目标的归一化平均绝对误差降低了 51.6%、71.4% 和 68.2%。
+
+</details>
+
+---
+
+## 18. Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model / 与计划脱钩，与控制重新耦合：使用世界模型实现长期目标
+
+**Date**: 2026-12-22 | **arXiv**: [2612.37544v2](http://arxiv.org/abs/2612.37544v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.37544v2)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control. Combining the two is not trivial: the planner does not know the dynamics, and the actions can move the learned state in only a few directions at a time. We address this with two signals computed while acting. How much the planner's paths disagree tells the controller which parts of a path to follow closely. The world model tells which part of the gap to the path the actions can close within their limits, which sets how far ahead to aim and which path the system is on. On four simulated tasks with goals a full demonstration away and a DROID 3D robotic manipulation benchmark in Isaac Lab, the method reaches the highest average success, recovers from mid-episode perturbations, gains further from a better world model, and runs faster than searching over actions.
+
+世界模型可以规划几步之外的目标，但遥远的目标需要知道整个距离该去哪里以及一路上如何行动。现有方法通过训练额外的模型来解决这两个问题。我们证明两个组件就足够了。扩散规划器经过观察而不采取行动的训练，提出了实现目标的多种路径，而冻结的世界模型通过标准模型预测控制将它们转化为行动。将两者结合起来并非易事：规划者不知道动态，并且动作一次只能将学习到的状态移动到几个方向。我们通过在行动时计算的两个信号来解决这个问题。规划器的路径不一致的程度告诉控制器要密切遵循路径的哪些部分。世界模型告诉我们行动可以在其限度内缩小与路径的差距的哪一部分，这决定了目标的前进距离以及系统所处的路径。在 Isaac 实验室的四个模拟任务中，目标是全面演示，并且有 DROID 3D 机器人操作基准，该方法达到了最高的平均成功率，从中间的扰动中恢复，从更好的世界模型中获得了更多的收益，并且比搜索动作运行得更快。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-24 (21 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-24
