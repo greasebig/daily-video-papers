@@ -27,6 +27,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-25](papers/2026-12-25.md) - 14 papers
 - [2026-12-24](papers/2026-12-24.md) - 29 papers
 - [2026-12-23](papers/2026-12-23.md) - 22 papers
 - [2026-12-22](papers/2026-12-22.md) - 13 papers
@@ -243,6 +244,244 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-25 (14 papers)</b></summary>
+
+# arXiv Video Papers - 2026-12-25
+
+**Paper Count**: 14
+
+---
+
+## 1. Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning / Hi-H2H：人体运动中期训练，实现数据高效的人形学习
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40758v1](http://arxiv.org/abs/2612.40758v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40758v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visual and motion alignment with target tasks. We propose Hi-H2H, a framework that introduces task-oriented human data as an intermediate training stage between policy pretraining and real-robot post-training. We build a wearable system to synchronously capture egocentric video, whole-body motion, and hand motion during task execution, without requiring a physical robot. We further investigate three motion-supervision interfaces: human-space poses, robot-space joint targets, and simulation-based controller tracking. Our results show that robot-space joint supervision improves motion prediction over human-space poses. Across two policy backbones and five long-horizon tasks, Hi-H2H achieves success rates of \textbf{84\%} with GR00T and 76\% with FasterWAM, matching robot-only training while reducing real-robot demonstration time by up to 66.7\%.
+
+学习长视界全身运动操作需要多样化、时间连贯的演示，而通过人形远程操作收集这些演示的成本很高。虽然互联网数据提供了可扩展的替代方案，但有效的传输需要视觉和动作与目标任务保持一致。我们提出了 Hi-H2H，一个引入面向任务的人类数据作为策略预训练和真实机器人后训练之间的中间训练阶段的框架。我们构建了一个可穿戴系统，可以在任务执行过程中同步捕获以自我为中心的视频、全身运动和手部运动，而无需物理机器人。我们进一步研究了三种运动监督接口：人类空间姿态、机器人空间联合目标和基于仿真的控制器跟踪。我们的结果表明，机器人空间联合监督改善了人类空间姿势的运动预测。在两个策略主干和五个长期任务中，Hi-H2H 使用 GR00T 实现了 \textbf{84\%} 的成功率，使用 FasterWAM 实现了 76\% 的成功率，与纯机器人训练相匹配，同时将真实机器人演示时间缩短了高达 66.7\%。
+
+</details>
+
+---
+
+## 2. Compact and Unified Feed-Forward 4D Gaussian Splatting / 紧凑且统一的前馈 4D 高斯分布
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40687v1](http://arxiv.org/abs/2612.40687v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40687v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+4D Gaussian Splatting (4DGS) enables high-fidelity reconstruction and real-time rendering of dynamic scenes. Despite advances in feed-forward methods that avoid costly per-scene optimization, producing compact, spatiotemporally consistent representations of long multi-view sequences remains challenging. We present a pose-free, feed-forward framework that reconstructs a unified, compact 4D Gaussian representation from unposed videos captured by static, synchronized cameras. First, we introduce an autoregressive reconstruction scheme that combines efficient chunk-wise processing with reference and previous-chunk memories maintained in a key--value (KV) cache. These memories promote spatial and temporal consistency without the computational overhead of global attention across the entire sequence. Second, inspired by the predict-and-correct principle of video compression, we reuse previously reconstructed Gaussians and allocate new ones only where reconstruction errors indicate they are needed, reducing redundancy within and across chunks. Applying this strategy during autoregressive training encourages Gaussians to persist across chunks. Our method achieves higher PSNR than NoPo4D with 93--95% fewer Gaussians on N3DV and ExoRecon and reduces chunk-boundary jitter on N3DV.
+
+4D 高斯溅射 (4DGS) 可实现动态场景的高保真重建和实时渲染。尽管前馈方法的进步避免了昂贵的每场景优化，但生成长多视图序列的紧凑、时空一致的表示仍然具有挑战性。我们提出了一个无姿态的前馈框架，该框架可以根据静态同步摄像机捕获的未摆姿势的视频重建统一的、紧凑的 4D 高斯表示。首先，我们引入了一种自回归重建方案，该方案将高效的分块处理与键值（KV）缓存中维护的参考和先前块存储器相结合。这些记忆促进了空间和时间的一致性，而无需整个序列的全局注意力的计算开销。其次，受视频压缩的预测和纠正原理的启发，我们重用之前重建的高斯分布，并仅在重建错误表明需要它们时分配新的高斯分布，从而减少块内和块间的冗余。在自回归训练过程中应用这种策略可以鼓励高斯模型坚持跨块。我们的方法在 N3DV 和 ExoRecon 上实现了比 NoPo4D 更高的 PSNR，高斯量减少了 93--95%，并减少了 N3DV 上的块边界抖动。
+
+</details>
+
+---
+
+## 3. Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model / 推断异构驾驶风格下的反事实交通世界：多样化的交互式世界模型
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40652v1](http://arxiv.org/abs/2612.40652v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40652v1)
+
+**Categories**: cs.CV, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse Interactive World Model (DIWM), which uses a Paired Recursive Architecture to concurrently evolve factual and counterfactual traffic worlds from a shared prior state. Integrating a dual-pathway spatiotemporal interaction network and a compositional style modulation and control decomposition module, DIWM maps distinct style labels into heterogeneous control adjustments while preserving factual consistency. On the Waymo Open Motion Dataset, DIWM outperforms state-of-the-art baselines in factual accuracy, interaction propagation, and false-response suppression, while more than tripling physically valid style diversity. Across held-out real maneuvers, it achieves the lowest behavioral distribution discrepancy and follower trajectory error and uniquely satisfies physical jerk bounds, eliminating false-safe avoidance illusions. In closed-loop testing, style-diverse traffic uncovers 1.7 to 2.9 times more braking planner defects than homogeneous simulation, and coupled 4D rendering and video diffusion synthesize geometry-aligned counterfactual videos without trajectory drift. Thus, DIWM provides a physically compliant foundation for safety testing and controllable driving video generation.
+
+世界模型可以实现自动驾驶的闭环安全测试，但许多面向视频的方法没有明确地模拟内生多智能体交互和持续的驾驶风格异质性，从而限制了真实的交互多样性。我们提出了多样化交互世界模型（DIWM），它使用配对递归架构从共享的先前状态同时演化事实和反事实的流量世界。 DIWM 集成了双路径时空交互网络和组合风格调制和控制分解模块，将不同的风格标签映射到异构控制调整中，同时保持事实一致性。在 Waymo 开放运动数据集上，DIWM 在事实准确性、交互传播和错误响应抑制方面优于最先进的基线，同时物理有效风格多样性增加了两倍以上。在真实的演习中，它实现了最低的行为分布差异和跟随者轨迹误差，并且独特地满足物理加加速度界限，消除了错误安全回避错觉。在闭环测试中，风格多样化的交通发现的制动规划器缺陷比同类模拟多 1.7 至 2.9 倍，并且耦合 4D 渲染和视频扩散可以合成几何对齐的反事实视频，而不会发生轨迹漂移。因此，DIWM 为安全测试和可控驾驶视频生成提供了物理兼容的基础。
+
+</details>
+
+---
+
+## 4. TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving / TokenBox：重用 Vision 令牌实现快速高效的 VLM 服务
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40534v1](http://arxiv.org/abs/2612.40534v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40534v1)
+
+**Categories**: cs.DC, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Vision-language models (VLMs) are increasingly deployed for video understanding, and the rise of video agents has made efficient VLM serving an important systems problem. With many concurrent users and agents, requests frequently re-read the same video frames, which makes reuse of earlier computation central to efficient serving. Existing serving systems do so with a KV cache, an embedding cache, or both. However, these caches scale poorly to many concurrent users, as they are too large to retain, difficult to reuse across prompts and models, and managed in isolation from each other. Vision tokens, in contrast, are small enough to retain for many users and reusable across prompts and models. We present TokenBox, a system that stores vision tokens alongside KV caches and serves VLM requests from both. TokenBox manages the two together, dividing storage capacity between them as the workload shifts and deciding, for each request, which KV caches to fetch and which to recompute from vision tokens. Integrated into vLLM and evaluated on four video workloads, TokenBox lowers the mean time to first token (TTFT) by up to 45.6% and sustains up to 1.9x the goodput of the best baseline, and it reaches the same hit rate with up to 7x less storage capacity.
+
+视觉语言模型 (VLM) 越来越多地用于视频理解，视频代理的兴起使得高效的 VLM 服务成为一个重要的系统问题。对于许多并发用户和代理，请求经常重新读取相同的视频帧，这使得早期计算的重用成为高效服务的核心。现有的服务系统使用 KV 缓存、嵌入缓存或两者来实现这一点。然而，这些缓存对于许多并发用户的扩展性很差，因为它们太大而无法保留，难以跨提示和模型重用，并且彼此隔离管理。相比之下，视觉令牌足够小，可以为许多用户保留，并且可以在提示和模型中重复使用。我们推出了 TokenBox，这是一个将视觉令牌与 KV 缓存一起存储并为来自两者的 VLM 请求提供服务的系统。 TokenBox 将两者一起管理，随着工作负载的变化在它们之间划分存储容量，并为每个请求决定要获取哪些 KV 缓存以及从视觉令牌中重新计算哪些 KV 缓存。集成到 vLLM 中并在四个视频工作负载上进行评估后，TokenBox 将首次标记的平均时间 (TTFT) 降低了高达 45.6%，并维持了最佳基线高达 1.9 倍的吞吐量，并且在存储容量减少多达 7 倍的情况下达到了相同的命中率。
+
+</details>
+
+---
+
+## 5. DeCache: Decoupled and Damped Memory Purification for Robust Streaming Video Enhancement / DeCache：解耦和阻尼内存净化，实现鲁棒的流视频增强
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40488v1](http://arxiv.org/abs/2612.40488v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40488v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Streaming Video Super-Resolution (VSR) relies on causal Key-Value (KV) memory for constant-memory, low-latency inference, but suffers critically from causal cache contamination, where corrupted frames pollute the historical context, causing irreversible error accumulation and hallucination drift. To address this, we propose DeCache, which introduces a Read-Write Decoupled Routing mechanism to separate the dual roles of each frame: raw degraded inputs anchor current-frame generation for physical fidelity, while model-restored "pseudo-clean" representations update the temporal cache to protect future memory. Through a causal Gauss-Seidel/Jacobi analysis of a draft-anchored recursive schedule, we prove that its online and offline forms reach the same causal fixed point, and find empirically that one decoupling round gives the best trade-off, whereas iterating further lowers fidelity and over-sharpens. We further design an Asymmetric Damped KV scheme, using a convex combination for Values to calibrate the perception-distortion trade-off. Finally, a 1-chunk lookahead asynchronous streaming architecture achieves mathematical equivalence to offline one-step decoupling in single-pass online inference. Experiments show DeCache sets new state-of-the-art results in perceptual quality while maintaining competitive full-reference fidelity and temporal consistency.
+
+流视频超分辨率 (VSR) 依赖于因果键值 (KV) 内存来实现恒定内存、低延迟推理，但严重受到因果缓存污染的影响，其中损坏的帧会污染历史上下文，导致不可逆的错误累积和幻觉漂移。为了解决这个问题，我们提出了 DeCache，它引入了读写解耦路由机制来分离每个帧的双重角色：原始降级输入锚定当前帧生成以实现物理保真度，而模型恢复的“伪干净”表示更新时间缓存以保护未来的内存。通过对草图锚定递归计划的因果 Gauss-Seidel/Jacobi 分析，我们证明其在线和离线形式达到相同的因果固定点，并根据经验发现一轮解耦给出了最佳权衡，而迭代进一步降低了保真度并过度锐化。我们进一步设计了一种非对称阻尼 KV 方案，使用值的凸组合来校准感知失真权衡。最后，1 块前瞻异步流架构实现了单通道在线推理中离线一步解耦的数学等效性。实验表明，DeCache 在感知质量方面创造了新的最先进结果，同时保持有竞争力的全参考保真度和时间一致性。
+
+</details>
+
+---
+
+## 6. HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction / HOI-World：用于手-物体交互的联合视频和 4D 几何生成
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40471v1](http://arxiv.org/abs/2612.40471v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40471v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration over prior HOI motion generators. Starting from the same first frame, different prompts lead to different futures in both video and 3D.
+
+预测 4D 中的手部物体交互 (HOI) 具有挑战性，因为严重的遮挡和有限的 HOI 注释使得仅从特定于任务的数据集学习广泛的交互先验变得困难。同时，大规模视频生成模型编码丰富的语义和运动规律，但由于 2D 视频潜在和显式 3D 交互状态之间的表示差距，这些先验无法直接用于几何感知 HOI 推理。我们提出了 HOI-World，它通过使用点云潜在分支扩展预训练的潜在视频扩散模型，并将视频和几何去噪在统一的潜在空间中，从而弥补了这一差距。我们将几何体表示为规范化的 4D 点云，其中每个点都带有其当前位置、第一帧中的位置以及手/物体身份标记，从而能够联合预测未来的 RGB 视频并通过内置时间对应关系对齐几何状态。轻量级后处理阶段进一步恢复结构化交互参数，包括刚性物体运动和 MANO 手部参数。大量实验表明，与之前的 HOI 运动发生器相比，HOI-World 提高了接触一致性并减少了相互渗透。从相同的第一帧开始，不同的提示会导致视频和 3D 的不同未来。
+
+</details>
+
+---
+
+## 7. Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers / Astra-Attn：通过视频扩散变压器的路由和分配实现自适应稀疏性
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40216v1](http://arxiv.org/abs/2612.40216v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40216v1)
+
+**Categories**: cs.CV, cs.LG
+
+**Code**: https://github.com/yuang-chen/Astra-Attn
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Sparse attention accelerates video diffusion by computing selected blocks exactly and approximating the rest. The same fraction of exact blocks can produce very different errors across heads and across generation requests. We introduce \textbf{Astra-Attn} (Adaptive Sparsity Through Routing and Allocation), a training-free method that uses the final dense warm-up step to estimate how each head's projected error changes with its allocation of exact blocks. Astra-Attn allocates a budget using these measurements and ranks blocks within each query row by pooled attention mass and key variation along the query direction. The allocation is fitted on the current request without an offline head table. At matched reference sparsities near 85\,\%, Astra-Attn improves PSNR to the dense output by 0.30--2.48\,dB over Sol-Attn across Wan2.1-14B, HunyuanVideo-13B and LTX-2.3-22B. It also yields the lowest LPIPS among the evaluated methods at these operating points. The fidelity gain also allows Astra-Attn to use higher sparsity at selected operating points, reducing generation latency while remaining closer to the dense reference than Sol-Attn. Code is available at \url{https://github.com/yuang-chen/Astra-Attn}.
+
+稀疏注意力通过精确计算所选块并近似其余块来加速视频传播。相同比例的精确块可能会在各个磁头和各个代请求之间产生非常不同的错误。我们引入了 \textbf{Astra-Attn} （通过路由和分配的自适应稀疏性），这是一种无需训练的方法，它使用最终的密集预热步骤来估计每个头的预测误差如何随着其精确块的分配而变化。 Astra-Attn 使用这些测量值分配预算，并通过池化注意力质量和沿查询方向的关键变化对每个查询行中的块进行排名。该分配根据当前请求进行调整，无需离线头表。在匹配参考稀疏度接近 85% 时，Astra-Attn 在 Wan2.1-14B、HunyuanVideo-13B 和 LTX-2.3-22B 上比 Sol-Attn 将密集输出的 PSNR 提高了 0.30--2.48dB。在这些工作点的评估方法中，它还产生最低的 LPIPS。保真度增益还允许 Astra-Attn 在选定的操作点使用更高的稀疏性，减少生成延迟，同时比 Sol-Attn 更接近密集参考。代码可在 \url{https://github.com/yuang-chen/Astra-Attn} 获取。
+
+</details>
+
+---
+
+## 8. PhysFauna: World-Grounded 3D Quadruped Motion Across Species / PhysFauna：跨物种的基于世界的 3D 四足动物运动
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39975v1](http://arxiv.org/abs/2612.39975v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39975v1)
+
+**Categories**: cs.CV, cs.GR, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Wildlife footage offers diverse examples of natural quadruped movement that can serve as reference for character animation. However, recovering 3D quadruped motion in a gravity-aligned world frame from monocular video remains challenging and underconstrained. Unlike human motion capture, limited public 3D quadruped mocap exists mostly for dogs and horses. In our experiments, a model trained on these datasets alone struggles to reconstruct some poses in the wild. We introduce PhysFauna, a two-phase framework for recovering world-space 3D quadruped motion from monocular video. In the first phase, an offline optimizer estimates camera motion and bone lengths per clip, solves for rigid-body balance and contacts, and refines limb poses with inverse kinematics. A shared skeleton and simplified dynamics model yield 20,906 quality-scored trajectories across 23 species. In the second phase, we combine these trajectories with motion capture to train a Temporal Transformer, weighting supervision by reconstruction quality and augmenting camera estimates with noise. Without species labels, the network estimates bone lengths separately for each clip and holds them fixed across frames. On 584 paired wildlife clips we characterize paw motion without assuming known contacts. On moving-camera renders of one held-out horse, our sequence model recovers relative foot configuration more accurately than the single-image methods AniMer and 3D-Fauna and reduces pose error relative to the kinematic stage of PhysPony. We demonstrate two uses of the reconstructed motions in character animation: retargeting them to skinned meshes and using them as tracking targets for physics-based control. Project page: https://yuhan-wu.xyz/PhysFauna/.
+
+野生动物镜头提供了自然四足动物运动的各种示例，可以作为角色动画的参考。然而，从单目视频恢复重力对齐世界框架中的 3D 四足动物运动仍然具有挑战性且受到限制。与人类动作捕捉不同，有限的公共 3D 四足动物动作捕捉主要针对狗和马。在我们的实验中，仅在这些数据集上训练的模型很难在野外重建一些姿势。我们介绍 PhysFauna，一个用于从单目视频恢复世界空间 3D 四足动物运动的两阶段框架。在第一阶段，离线优化器估计每个剪辑的相机运动和骨骼长度，解决刚体平衡和接触问题，并通过逆运动学细化肢体姿势。共享骨架和简化的动力学模型产生了 23 个物种的 20,906 个质量评分轨迹。在第二阶段，我们将这些轨迹与运动捕捉相结合来训练时间变换器，通过重建质量来加权监督并通过噪声增强相机估计。如果没有物种标签，网络会分别估计每个剪辑的骨骼长度，并将它们固定在帧之间。在 584 个配对的野生动物片段中，我们在不假设已知接触的情况下描述了爪子运动的特征。在一匹马的移动摄像机渲染上，我们的序列模型比单图像方法 AniMer 和 3D-Fauna 更准确地恢复相对足部配置，并减少了相对于 PhysPony 运动学阶段的姿势误差。我们演示了角色动画中重建运动的两种用途：将它们重新定位到蒙皮网格并将它们用作基于物理的控制的跟踪目标。项目页面：https://yuhan-wu.xyz/PhysFauna/。
+
+</details>
+
+---
+
+## 9. Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs / 视频编辑是一个编码问题：通过 3D 场景程序编辑视频
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39604v1](http://arxiv.org/abs/2612.39604v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39604v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of modern LLM coding agents, this interface unlocks long-horizon planning, geometric computation, and physics simulation with no video-editing training. We build a two-loop editing workflow driven by general coding agents. A reconstruction agent first lifts a source video into a reusable 3D scene program. In the inner loop, an editing agent rapidly tests and refines the 3D scene code and edits the first frame as needed, without costly video generation. In the outer loop, the agent evaluates the generated video against the editing instruction and uses visual feedback to guide further revisions in the inner loop. Ours ranks first among general-purpose video editors on all four public benchmarks, which test instruction following, compositional editing, reasoning, and physical consistency.
+
+指令引导的视频编辑需要修改目标内容，同时保留不相关的结构和跨时间的运动。现有方法直接在像素或潜在空间中进行编辑，将 3D 几何、物理动力学和多步规划隐式打包到神经权重中。因此，他们在视角变化、基于物理的编辑和多指令编辑中陷入困境，并且留下难以检查或修复的错误。相比之下，我们的核心思想是将视频编辑从像素转换为可执行的 3D 场景代码。由于代码是结构化的、计算精确的，并且是现代 LLM 编码代理的母语，因此该界面无需视频编辑培训即可解锁长期规划、几何计算和物理模拟。我们构建了一个由通用编码代理驱动的双循环编辑工作流程。重建代理首先将源视频提升为可重用的 3D 场景程序。在内部循环中，编辑代理快速测试和完善 3D 场景代码，并根据需要编辑第一帧，而无需昂贵的视频生成。在外循环中，代理根据编辑指令评估生成的视频，并使用视觉反馈来指导内循环中的进一步修改。我们的产品在所有四个公共基准测试中均排名第一，这些测试测试了指令遵循、构图编辑、推理和物理一致性。
+
+</details>
+
+---
+
+## 10. Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding / 在问题到来之前：流媒体视频理解的因果证据预算
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39466v2](http://arxiv.org/abs/2612.39466v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.39466v2)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budgets. Existing methods reduce this pressure through visual-token compression or key-value (KV) cache management, but they often fix what to retain at frame arrival, before considering earlier and later evidence together. Such early decisions can discard evidence needed by future questions, and later retrieval cannot recover it. To address this mismatch, we introduce StreamingReTAKE, a training-free framework for causal evidence budgeting that allocates visual-token and KV capacity over time. Visual-token capacity is directed toward informative frames to build a compact evidence pool, from which shared evidence is selected jointly after more frames arrive. Then retrieval combines evidence importance with question relevance to build the answer context. The framework bounds visual-history storage and answer contexts as the stream grows. Extensive experiments show that our proposed method achieves state-of-the-art accuracy of 75.52% and 81.80% on OVO-Bench Real-Time and StreamingBench Real-Time, respectively.
+
+流媒体视频理解对于人工智能系统解释动态环境至关重要，但提供准确、实时的响应仍然具有挑战性。模型必须在有限的上下文和内存预算内处理不断增长的视觉历史。现有方法通过视觉令牌压缩或键值 (KV) 缓存管理来减轻这种压力，但它们通常会在一起考虑早期和后期证据之前修复帧到达时保留的内容。这种早期的决定可能会丢弃未来问题所需的证据，并且以后的检索也无法恢复它。为了解决这种不匹配问题，我们引入了 StreamingReTAKE，这是一种无需培训的因果证据预算框架，可以随着时间的推移分配视觉令牌和 KV 容量。视觉令牌容量针对信息帧来构建紧凑的证据池，在更多帧到达后从中联合选择共享证据。然后检索将证据重要性与问题相关性结合起来以构建答案上下文。随着流的增长，该框架限制了视觉历史存储和答案上下文。大量实验表明，我们提出的方法在 OVO-Bench Real-Time 和 StreamingBench Real-Time 上分别实现了 75.52% 和 81.80% 的最先进准确率。
+
+</details>
+
+---
+
+## 11. CineRef: Cinematic Reference-Guided Video Generation / CineRef：电影参考引导视频生成
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39190v1](http://arxiv.org/abs/2612.39190v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39190v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large camera motions and frequent shot transitions. However, existing open-source methods primarily treat references as passive conditioning signals, making reference following unreliable. Explicitly supervising reference-to-generation correspondence for arbitrary objects remains difficult due to the lack of reliable and standardized identity measures. Our key insight is that human identity, characterized by highly discriminative facial features and supported by well-established recognition models, provides a reliable and measurable supervision signal for learning such correspondence. Building on this insight, we propose \textbf{CineRef}, a unified framework that leverages human identity supervision to establish and maintain strong reference-to-generation connections throughout the generated video. This supervision enables robust reference following for human subjects. More importantly, the learned reference-to-generation correspondence can generalize beyond human identities to non-human objects. Extensive experiments demonstrate that CineRef achieves superior identity preservation under diverse camera motions and frequent shot transitions, while also generalizing to non-human objects.
+
+电影参考引导视频生成在复杂的电影场景下以参考图像和音频为条件合成视频。一个关键的挑战在于在参考和生成的内容之间建立牢固且持久的连接，特别是在大的相机运动和频繁的镜头转换下。然而，现有的开源方法主要将参考视为被动调节信号，使得参考跟随不可靠。由于缺乏可靠和标准化的身份测量，明确监督任意对象的引用到生成对应关系仍然很困难。我们的主要见解是，人类身份以高度辨别性的面部特征为特征，并得到完善的识别模型的支持，为学习此类对应关系提供了可靠且可测量的监督信号。基于这一见解，我们提出了 \textbf{CineRef}，这是一个统一的框架，利用人类身份监督在整个生成的视频中建立和维护强大的参考生成连接。这种监督为人类受试者提供了强有力的参考跟踪。更重要的是，学习到的参考代对应关系可以超越人类身份推广到非人类物体。大量实验表明，CineRef 在不同的摄像机运动和频繁的镜头转换下实现了卓越的身份保留，同时也适用于非人类物体。
+
+</details>
+
+---
+
+## 12. StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render / StreamRender-H3：具有实时流扩散渲染的交互式编码世界
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39090v1](http://arxiv.org/abs/2612.39090v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39090v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics, and persistent map consistency over long play sessions. Conventional game engines enforce executable rules and reliable state, though visual fidelity still relies on bespoke 3D assets and shaders. We present StreamRender-H3, a real-time interactive rendering framework that decouples world simulation from visual synthesis across a flat semantic map interface. A code game engine maintains maps, physics, collisions, and camera poses, sending semantic maps for every frame to a streaming video diffusion renderer fine-tuned from MiniMax-H3 Ref2VA. Visual appearance is controlled independently through a single opening reference image and a structured text prompt held fixed throughout the session. For real-time streaming generation, the renderer denoises each chunk bidirectionally inside a sliding window containing a persistent sink and recent history. We pre-train the model with teacher forcing, Resampling Forcing, and three-branch guidance fitting over text and semantic inputs, then apply streaming distribution matching distillation (DMD) with short-span native bidirectional critics so the deployed generator produces each chunk in two denoising steps. To remove decoding bottlenecks, we build Fast Causal H3 VAE through an automated coding-agent loop and kernel optimization, decoding two latent frames at 720p in 23.8ms on one NVIDIA GB200 GPU, a 13.7x speedup over the released decoder at 33.04dB PSNR. Served on Sol-Engine across eight GB200 GPUs with static-context KV caching, AdaLN projection caching, and Blackwell-tuned FlashAttention-4, the two-step diffusion renderer reaches 218ms per streaming step, achieving a 3.67x speedup over the...
+
+交互式世界必须在用户输入下保持确定性的状态转换，同时实时合成连贯、逼真的视频。纯神经世界模型提供灵活的视觉外观，同时在长时间的游戏过程中努力解决精确的几何、物理和持久的地图一致性问题。传统游戏引擎强制执行可执行规则和可靠状态，但视觉保真度仍然依赖于定制的 3D 资产和着色器。我们推出了 StreamRender-H3，这是一种实时交互式渲染框架，可通过平面语义地图界面将世界模拟与视觉合成分离。代码游戏引擎维护地图、物理、碰撞和相机姿势，将每一帧的语义地图发送到从 MiniMax-H3 Ref2VA 微调的流视频扩散渲染器。通过单个打开的参考图像和在整个会话过程中保持固定的结构化文本提示来独立控制视觉外观。对于实时流生成，渲染器在包含持久接收器和最近历史记录的滑动窗口内对每个块进行双向降噪。我们使用教师强制、重采样强制以及对文本和语义输入的三分支指导拟合来预训练模型，然后应用具有短跨度本地双向批评器的流分布匹配蒸馏（DMD），以便部署的生成器通过两个去噪步骤生成每个块。为了消除解码瓶颈，我们通过自动编码代理循环和内核优化构建了 Fast Causal H3 VAE，在一个 NVIDIA GB200 GPU 上以 23.8 毫秒解码两个 720p 的潜在帧，比已发布的解码器（PSNR 为 33.04dB）加速了 13.7 倍。两步扩散渲染器在 8 个 GB200 GPU 上的 Sol-Engine 上提供服务，具有静态上下文 KV 缓存、AdaLN 投影缓存和 Blackwell 调整的 FlashAttention-4，每流步骤达到 218 毫秒，实现了 3.67 倍的加速。
+
+</details>
+
+---
+
+## 13. TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching / TES-Attn：通过空间细分和矩匹配进行稀疏注意力
+
+**Date**: 2026-12-23 | **arXiv**: [2612.39026v1](http://arxiv.org/abs/2612.39026v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.39026v1)
+
+**Categories**: cs.CV, cs.GR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Diffusion transformers enable detailed 3D and video generation, but long token sequences make dense attention a major inference bottleneck. Training-free sparse attention reduces computation by retaining selected interactions, yet existing methods face a tradeoff between selection cost and granularity, while coarse approximations of discarded tokens lose query-dependent value responses. We introduce TES-Attn, a training-free sparse attention framework that combines spatial token tessellation with joint key-value (KV) moment matching. Spatial tessellation organizes queries and keys into local groups and cells, enabling inexpensive global candidate retrieval followed by fine-grained token selection. For unselected tokens, joint K-V moment matching constructs two paired nodes per cell that capture key variation and its associated value variation, recovering a nonlinear, query-dependent response. Selected tokens and paired nodes share a single softmax, combining exact interactions with compact approximations of the remaining contributions. To reduce search cost, we reuse selected KV indices across denoising steps while recomputing attention weights and paired nodes from current features. Across the evaluated 3D and video generation settings, TES-Attn improves fidelity and reduces denoising latency relative to the compared sparse attention methods, achieving up to $1.61\times$ speedup over dense attention. Integrating block caching increases denoising speedup to $3.31\times$ on the same hardware, while eight-GPU parallel execution reaches up to $17.82\times$ relative to single-GPU dense inference.
+
+扩散变压器可以生成详细的 3D 和视频，但长标记序列使密集注意力成为主要的推理瓶颈。免训练稀疏注意力通过保留选定的交互来减少计算量，但现有方法面临选择成本和粒度之间的权衡，而丢弃令牌的粗略近似会丢失依赖于查询的值响应。我们引入了 TES-Attn，这是一种免训练的稀疏注意力框架，它将空间令牌镶嵌与联合键值 (KV) 矩匹配相结合。空间细分将查询和密钥组织到本地组和单元中，从而实现廉价的全局候选检索，然后进行细粒度的标记选择。对于未选择的标记，联合 K-V 矩匹配为每个单元构造两个配对节点，捕获关键变化及其相关值变化，从而恢复非线性、依赖于查询的响应。选定的令牌和配对节点共享一个 softmax，将精确的交互与剩余贡献的紧凑近似相结合。为了降低搜索成本，我们在去噪步骤中重复使用选定的 KV 索引，同时根据当前特征重新计算注意力权重和配对节点。在评估的 3D 和视频生成设置中，相对于稀疏注意力方法，TES-Attn 提高了保真度并减少了去噪延迟，与密集注意力方法相比，速度提高了 1.61 倍。集成块缓存在相同硬件上将去噪加速提高至 3.31 美元，而八 GPU 并行执行相对于单 GPU 密集推理则高达 17.82 美元。
+
+</details>
+
+---
+
+## 14. LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence / LLaVA-OneVision-2.5：迈向编解码器本机全帧率流智能
+
+**Date**: 2026-12-23 | **arXiv**: [2612.38897v1](http://arxiv.org/abs/2612.38897v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.38897v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qwen3.5-9B's best score with a 2.3--24.1$\times$ reduction in visual token count. For streaming video understanding, OV2.5-9B achieves an overall score of 72.0 on OVO-Bench, outperforming MOSS-VL-11B (70.2). On RefSpatial-Bench, a spatial referring benchmark for robotics, OV2.5-9B surpasses Qwen3.5-9B by 21.4 points (61.4 vs. 40.0). At an input rate of 1 fps, fork-and-commit reduces peak frame delay during 2,048-token responses from 25.2s to 187ms. We release our code, data, and model weights to facilitate future research.
+
+高帧率视觉感知对于计算机使用代理和具体人工智能非常重要。例如，GPT-6.3 Astra 可以直接从视频中感知运动，并以更高的帧速率重温关键时刻。这需要在响应生成期间对密集视觉输入和连续感知进行有效编码。为此，我们推出了 LLaVA-OneVision-2.5 (OV2.5)，这是一个 4B 和 9B 多模态模型系列，它将离线和流媒体视频理解与共享权重统一起来，并通过基于编解码器的标记化支持高达 30 fps 的全帧率流媒体。具体来说，自适应峰值画布（APC）使用视频比特流中的编码成本来选择跨帧的每个空间位置处最活跃的块，从而确保在固定视觉令牌预算内实现完整的空间覆盖。在流推理期间，分叉并提交双工推理架构允许父流连续处理传入帧，同时分叉解码器生成响应，然后将其提交到父流的内存。通过基于编解码器的标记化，OV2.5-9B 在 23 个离线视频基准测试中的 22 个中的统一帧采样上优于 Qwen3.5-9B。在 10 个基准测试中，它匹配或超过了 Qwen3.5-9B 的最佳分数，视觉标记数量减少了 2.3--24.1$\times$。对于流视频理解，OV2.5-9B 在 OVO-Bench 上取得了 72.0 的总分，优于 MOSS-VL-11B (70.2)。在机器人空间参考基准 RefSpatial-Bench 上，OV2.5-9B 超过 Qwen3.5-9B 21.4 分（61.4 比 40.0）。在 1 fps 的输入速率下，分叉并提交将 2,048 个令牌响应期间的峰值帧延迟从 25.2 秒减少到 187 毫秒。我们发布代码、数据和模型权重以促进未来的研究。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-24 (29 papers)</b></summary>
 
 # arXiv Video Papers - 2026-12-24
