@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-26](papers/2026-12-26.md) - 11 papers
 - [2026-12-25](papers/2026-12-25.md) - 18 papers
 - [2026-12-24](papers/2026-12-24.md) - 21 papers
 - [2026-12-23](papers/2026-12-23.md) - 23 papers
@@ -216,6 +217,194 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-26 (11 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-26
+
+**Paper Count**: 11
+
+---
+
+## 1. WorldShop: Training-Free Scene Editing for Interactive World Models / WorldShop：用于交互式世界模型的免培训场景编辑
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41455v1](http://arxiv.org/abs/2612.41455v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41455v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.
+
+自回归世界模型将单个参考图像转化为可探索的环境，在用户导航时逐块生成未见过的内容。然而，虽然这些模型允许用户控制世界的探索方式，但修改已经生成的内容仍然是一项挑战。现有方法要么需要专门的训练，要么依赖于会中断交互式生成的离线编辑管道。我们推出了WorldShop，这是一个无需训练的框架，用于在生成过程中编辑世界，从而能够在持续探索期间对先前生成的内容进行持续修改。我们的关键洞察是将模型的上下文记忆视为编辑界面。WorldShop将重叠的记忆观测结果投射到一个统一的全景中，应用所请求的编辑，并在存储的潜在历史记录中同步更改。随后，更新后的记忆通过模型的现有自回归检索机制来指导后续生成，从而使编辑内容在摄像机移动和再次访问过程中得以持续存在。WorldShop 无需额外训练或架构修改，即可支持在文本或参考图像的引导下进行对象的替换、插入、移除和重新造型。实验表明，与现有基线相比，WorldShop 有显著改进，局部编辑成功率为 97.0%，全局编辑成功率为 99.0%，而最强基线的相应成功率分别为 80.0% 和 38.0%。
+
+</details>
+
+---
+
+## 2. Motion World Models for Robot Control / 用于机器人控制的运动世界模型
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41448v1](http://arxiv.org/abs/2612.41448v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41448v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.
+
+我们推出了运动世界模型（MWM），这是一个用于语言条件机器人控制的框架，它通过仅使用RGB的视觉条件，共同预测未来的RGB帧、密集像素运动和相对深度。MWM 将一个预训练的图像-文本-视频扩散模型适配为 Motion Dreamer。在给定当前RGB观测值和语言指令的情况下，Motion Dreamer使用视图拼接来预测视频，将摄像机视图和所有三种模态组合到每个帧中。预测的运动和几何形状使未来的场景变化变得显而易见，为机器人控制提供了比单纯的RGB更丰富的线索。然后，一个Transformer“动作专家”（Action Expert）在一个前向传播过程中，将“动作梦想家”的内部特征映射到机器人的动作片段。我们的联合训练设计有效利用了预训练的扩散模型，能够在数据有限的情况下通过适度的微调实现自适应。联合运动和深度预测也能提高预测RGB帧的质量。在多个机器人学习基准中，MWM 的任务成功率高于强大的基准模型，包括仅使用 RGB 的世界模型。我们在https://lostxine.github.io/MWMs/上发布了代码和模型。
+
+</details>
+
+---
+
+## 3. Strongly Language-Centric Causal World Models / 高度以语言为中心的因果世界模型
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41447v1](http://arxiv.org/abs/2612.41447v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41447v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.
+
+世界模型可以根据给定的动作、指令或目标来预测场景的演变。这种演进的很大一部分可以通过文本有效地建模，但当今的视频世界模型大多将语言用作浅层的提示，或每个片段只编写一次的计划。我们从两个维度来定义语言中心性：语言粒度（以每帧文本标记数和文本更新频率来衡量）和语言集成（语言模型与视频生成器协作的紧密程度）。我们认为，对于世界模型来说，语言比像素更能有效地处理因果关系，因此我们在两个维度上都推动了语言中心性：每隔几帧，语言模型就会生成下一个密集状态，即一种尽可能多地捕捉信息的精细描述，而流匹配视频生成器仅充当渲染器，负责呈现文本未涵盖的内容。两者对交织的历史共享注意力，并共同接受训练，从而缩小了文本与视频之间的信息鸿沟。我们评估了世界模型的两大核心挑战，即展开稳定性（漂移）和记忆，并发现这种高度以语言为中心的设计大大改善了这两方面。
+
+</details>
+
+---
+
+## 4. Learning to Trade Efficiently with Financial World Models / 利用金融世界模型学习高效交易
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41421v1](http://arxiv.org/abs/2612.41421v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41421v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.
+
+在计算预算固定的情况下，学习预测世界是否比直接学习在世界中采取行动的效果更好？我们在金融市场中研究这个问题，在金融市场中，决策过程可分解为预测市场结果和根据这些知识优化投资组合。尽管下游目标已知且监督信息唾手可得，但信噪比却极低。我们根据局部梯度估计准则，推导出任务无关的预测学习与任务特定的策略学习之间的最优计算资源分配，表明即使不提高任务特定目标函数的信噪比，这种分离也能在计算上带来优势。我们推出了LeJEPA-WM，这是一种金融世界模型，能够自回归地预测预训练的冻结市场表征，随后训练一个轻量级策略头，以最大化扣除交易成本后的投资组合夏普比率。在采用稳健交易成本模型的十年回测中，我们的方法在最大评估计算预算下，以其训练计算的一小部分，实现了比直接监督和收益预测基线更高的样本外夏普比率。
+
+</details>
+
+---
+
+## 5. SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model / SocietyFold：基于社会世界模型的自适应多尺度模拟
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41259v1](http://arxiv.org/abs/2612.41259v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41259v1)
+
+**Categories**: cs.CL, cs.AI, cs.SI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.
+
+大型语言模型（LLM）是否必须对每个个体进行推理，才能准确模拟社会？我们发现，学习预测个体行为可以改善集体预测，但准确的社会模拟并不需要对每个个体进行推理。我们推出了SocietyFold，它在保留个体互动的同时，还能调整预测的规模。我们使用跨尺度社会推理（CSSR）来训练一个统一的社会世界模型，这是一种自下而上的方法，将个体行为聚合为群体和人口计数。在自上而下的推理过程中，集体预测会指导对谁采取行动的选择性推理。我们利用公开的社交媒体记录构建了TRACE-TREE，将10,000个信息传播链与一个由2210万个账户组成的网络关联起来。在所有三个尺度上，联合微调的性能均优于单尺度训练。在个体推理下，与九种通用LLM中最佳的零样本结果相比，我们训练的模型SocietyFold-4B将下一代转发次数的平均绝对误差（MAE）降低了29.4%。在所有11个主题和5个语言组中，SocietyFold的预测误差均低于使用相同模型的两个高效模拟基准。通过从个体推理切换到自适应推理，我们将最终级联规模的MAE降低了61%，将token消耗量降低了93.4%。
+
+</details>
+
+---
+
+## 6. Spatial World Model: Spatially Structured Latent Dynamics and Planning / 空间世界模型：空间结构化潜在动态与规划
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41156v1](http://arxiv.org/abs/2612.41156v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41156v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Latent world models have emerged as a compelling approach to learning environment dynamics through reward-free representation learning. However, their latent dynamics often remain entangled and geometrically unstructured, limiting their interpretability and utility for downstream planning. In this paper, we introduce Spatial World Model (SWM), a framework for learning spatially structured latent dynamics. SWM structures the latent space through two complementary geometric properties: orthogonality and directional ordering. Orthogonality enforces mutually orthogonal latent directions, while directional ordering arranges each latent-transition projection according to its corresponding state-transition component. These properties yield a spatially structured latent space that reflects the spatial organization of the environment. Building on this structure, we construct a goal-directed latent heuristic by projecting the current-to-goal latent displacement onto the learned directions. We incorporate this heuristic into Spatial-Aware Latent Planning (SLP), which guides search over a latent roadmap and composes local world-model predictions into long-horizon plans. Experiments on OGBench PointMaze validate the spatial structure learned by SWM and show that SLP outperforms comparison methods at larger goal offsets and longer execution horizons.
+
+通过无奖励的表征学习来学习环境动态，隐变量世界模型已成为一种引人注目的方法。然而，它们的潜在动态通常仍然纠缠不清，且在几何上缺乏结构，这限制了它们的可解释性以及在下游规划中的实用性。本文介绍了空间世界模型（SWM），这是一个用于学习具有空间结构的潜在动态的框架。SWM 通过两种互补的几何性质（正交性和方向性排序）来构建潜在空间。正交性强制实现相互正交的潜在方向，而方向排序则根据每个潜在-状态转移投影对应的状态-状态转移分量对其进行排列。这些性质形成了一个具有空间结构的潜在空间，反映了环境的空间组织。在此结构的基础上，我们通过将当前到目标的潜在位移投影到所学习的方向上，构建了一种目标导向的潜在启发式方法。我们将这种启发式方法纳入了空间感知隐变量规划（SLP）中，该方法指导在隐变量路线图上的搜索，并将局部世界模型预测组合成长远规划。在OGBench PointMaze上进行的实验验证了SWM所学习的空间结构，并表明在较大的目标偏移和更长的执行时域上，SLP的性能优于对照方法。
+
+</details>
+
+---
+
+## 7. ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents / ForeGuard：面向具身智能体的任务导向型预测性多模态安全
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41074v1](http://arxiv.org/abs/2612.41074v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41074v1)
+
+**Categories**: cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks.
+
+具身智能体通过反复观察周围环境并对其采取行动，来遵循自然语言指令。外部信息可能会扭曲智能体对其任务的理解，并且每次行动都会改变智能体接下来所看到的内容和所做的事情。现有的安全保障措施往往忽视了决定每种风险的模态之间的独特关系。基于固定行动序列的预测也无法反映智能体对未来观察的反应。我们推出了ForeGuard，这是一个基于任务的预测性多模态安全框架。ForeGuard结合了两种互补的文本视角、受行动条件约束的空间查询以及以目标为导向的视觉匹配，以评估提示注入、任务冲突、碰撞和不当停止。为了预测拟议行动的后果，ForeGuard 在预测观察结果的世界模型与选择后续行动的智能体自身策略副本之间交替使用。当前观测结果决定了哪些行动可以继续进行。预测性警告使智能体能够重新考虑其计划。在 UAV-ON 上的四个智能体中，ForeGuard 能够提前检测到一些危险，降低了受到攻击时的平均碰撞率和错误停止率，并在有攻击和无攻击的情况下均提高了平均任务成功率。
+
+</details>
+
+---
+
+## 8. PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models / PhysBarrier-WM：无分区多胞体控制屏障、无状态对立抖动和结构保持在线世界模型
+
+**Date**: 2026-12-24 | **arXiv**: [2612.41052v1](http://arxiv.org/abs/2612.41052v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.41052v1)
+
+**Categories**: cs.LG, cs.RO, eess.SY
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift.   We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0).   On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.
+
+用于接触丰富的操作的GPU并行控制器面临三种耦合的故障模式。规划器利用确定性4位量化阶梯来虚构奖励。QP滤波器在除法和线程发散的情况下会停滞。与此同时，当接触力矩发生变化时，固定模型的屏障防护会锁定。   我们推出了PhysBarrier-WM，一种三层控制和安全屏障架构。无状态减法对消抖动可在不改变RNG状态的情况下消除4位偏差。无除法的原始-KKT多面体离散控制屏障滤波器（DCBF）在一个Triton内核中运行，在400,000个经HiGHS审核的多面体中实现了零除法和零FP64假阴性。其运行速度比torch.compile PGD-64快15.03-15.19倍，比GPU IPM QP快11.3倍，比8核C OSQP快47.7-171.0倍，比8核HiGHS快835.4-3,329.8倍。在 ROCm 和 CUDA 中，1 kHz 图表的 p99 为 0.075-0.115 ms（B=1）；R=1 FP32 控制确认第 2 层 + 第 3 层 VRAM 为 0.0 MiB。一种因果一致的世界模型可适应接触残差，同时使单步物体控制雅可比矩阵始终为零（B_obj = 0）。   在 3D ManiSkill3 留存集上，PhysBarrier-WM 达到 82.3% 的 OOD 安全成功率（0.39% 的穿透率）。一项 10 个种子的审核证实，在 OOD 插销插入任务中，76.6% 的孔位进入成功，67.3% 的安全成功（10/10 成功，而未进行自适应的成功率为 10.3%）。扰动一致的 ISSf 和 4-DoF SE(3) 耦合解决了 3D 收尾锁定问题，将 6.5-12.0 N 的穿透力降低多达 78.3%，并将 1.5 mm 的间隙挽救率提高了 20.6 倍（从 0.94% 提高到 19.27%）。在
+
+</details>
+
+---
+
+## 9. SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation / SplatWorlds：使用 3D 高斯溅射世界模型扩展视觉环境多样性，以实现可泛化的机器人操作
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40948v1](http://arxiv.org/abs/2612.40948v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40948v1)
+
+**Categories**: cs.RO, cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data. Real-world data collection is costly, while existing synthetic data generation approaches often struggle to simultaneously achieve environment diversity, visual realism, scalability, and efficiency. We introduce SplatWorlds, a generative robot data engine built on 3D Gaussian Splatting (3DGS) world model that efficiently scales visual environment diversity. Our key insight is to decouple static visual environments from dynamic robot-object interactions. SplatWorlds automatically generates diverse and visually realistic 3DGS scenes, converts them into robot manipulation environments, collects physics-grounded interaction seeds once, and reuses them across multiple environments through low-cost offline environment recomposition. On a single H20 GPU, offline recomposition takes 3.2 seconds per sample, providing a $2{,}076.8\times$ marginal speedup over the 2D world model Cosmos 3. Moreover, we construct SplatWorlds-1K with 1,116 3DGS manipulation environments for diverse robot data synthesis, and SplatWorlds-Benchmark for policy evaluation across four unseen environment sources. Across these environments, $π_{0.5}$ trained on SplatWorlds data achieves an average success rate of 82.7%, compared with 72.4% for the best RoboSplat setting. When combined with limited real-world data, SplatWorlds further improves the real-world success rate of $π_{0.5}$ from 72.2% to 91.1%. These results demonstrate efficient scaling of environment diversity and improved cross-environment generalization.
+
+视觉-语言-动作（VLA）模型和视觉-运动策略推动了机器人操纵的进步，但由于训练数据中缺乏环境多样性，它们对未见环境的泛化能力仍然有限。现实世界的数据收集成本高昂，而现有的合成数据生成方法往往难以同时实现环境多样性、视觉逼真性、可扩展性和效率。我们推出了SplatWorlds，这是一款基于3D高斯溅射（3DGS）世界模型的生成式机器人数据引擎，能够高效地扩展视觉环境多样性。我们的关键见解是将静态视觉环境与动态的机器人-物体交互解耦。SplatWorlds可自动生成多样化且视觉逼真的3DGS场景，将其转换为机器人操纵环境，一次性收集基于物理的交互种子，并通过低成本的离线环境重构在多个环境中重复使用这些种子。在单块H20 GPU上，离线重构每个样本需要3.2秒，比2D世界模型Cosmos 3的边际加速快$2{,}076.8\times$。此外，我们构建了包含1,116个3DGS操纵环境的SplatWorlds-1K，用于合成多样化的机器人数据，并构建了SplatWorlds-Benchmark，用于在四个未见过的环境源上进行策略评估。在这些环境中，使用SplatWorlds数据训练的$π_{0.5}$的平均成功率为82.7%，而最佳RoboSplat设置的平均成功率为72.4%。当与有限的……相结合时
+
+</details>
+
+---
+
+## 10. Applications of world models in autonomous driving / 世界模型在自动驾驶中的应用
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40879v1](http://arxiv.org/abs/2612.40879v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40879v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning. The requirements for these applications vary considerably. A simulated driving sequence may provide useful training data yet offer little insight into how surrounding traffic would respond to an alternative manoeuvre. In this Review, we examine driving world models in terms of their future-state representations, rollout mechanisms and roles in the driving system. The choice between sensor observations, structured scene states and latent states affects which prediction errors are observable and how readily they can be assessed. How these errors accumulate depends in part on the rollout mechanism, whereas their consequences depend on the intended application. We examine the evidence for action-conditioned prediction and recursive rollout, two capabilities that require separate evaluation. Existing benchmarks reveal discrepancies between visual fidelity, trajectory adherence and closed-loop performance. To assess how long predictions remain useful for a particular task, we propose reporting the credible rollout horizon. We also consider how computational constraints and prediction reliability affect the use of world models in real-time driving systems.
+
+自动驾驶的世界模型可以预测交通场景的演变，并且越来越多地用于数据生成、表征学习、模拟和规划。这些应用的要求差异很大。模拟驾驶序列可能提供有用的训练数据，但对于周围交通如何对替代性操作做出反应，却几乎没有提供任何见解。在本文中，我们从未来状态表示、展开机制以及在驾驶系统中的作用等角度，对驾驶世界模型进行了探讨。在传感器观测、结构化场景状态和潜在状态之间做出选择，会影响哪些预测误差是可观察的，以及这些误差的评估难易程度。这些误差如何累积部分取决于展开机制，而其后果则取决于预期应用。我们研究了行动条件预测和递归展开的证据，这两种能力需要分别进行评估。现有的基准显示，视觉保真度、轨迹遵循度和闭环性能之间存在差异。为了评估预测对于特定任务的有用性持续时间，我们建议报告可信的展开时域。我们还考虑了计算约束和预测可靠性如何影响世界模型在实时驾驶系统中的使用。
+
+</details>
+
+---
+
+## 11. WorldPACE: Physically Aligned Post-Training for Reliable World Modeling / WorldPACE：用于可靠世界建模的物理对齐后训练
+
+**Date**: 2026-12-24 | **arXiv**: [2612.40834v1](http://arxiv.org/abs/2612.40834v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.40834v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models are rapidly emerging as a foundation for embodied intelligence, enabling candidate robot behaviors to be simulated and evaluated. However, perceptually realistic prediction do not guarantee physically fidelity: current models frequently hallucinate contact dynamics, object state transitions, and task execution boundaries. Existing methods provide limited supervision of how real dynamics evolve and insufficiently constrain physical consistency. Therefore, we present WorldPACE, a post-training framework for reliable world models to align future prediction with consistent and physically feasible dynamics. Specifically, to ensure effective enhancement on physical consistency, WorldPACE perform value-guided calibration, which steers a frozen policy toward different interactions to calibrate corresponding physical outcomes. Furthermore, we train the world model via aligned self-forcing to eliminate prediction bias, while grounded feature alignment anchors spatial structure and movement to real observations. By coupling guided physical experiences with grounded self-forcing training, WorldPACE preserves physical fidelity across long-horizon predictions effectively. Evaluations on WorldArena 2.0 and real-world manipulation scenarios demonstrate superior physical and perceptual prediction quality, achieving a 38% higher score overall and 50% in out-of-distribution settings.
+
+世界模型正在迅速崛起，成为具身智能的基础，使候选机器人行为能够得到模拟和评估。然而，感知上逼真的预测并不能保证物理上的保真性：当前的模型经常在接触动力学、物体状态转换和任务执行边界方面出现幻觉。现有方法对真实动态的演变过程提供有限的监督，且对物理一致性的约束不足。因此，我们推出了WorldPACE，这是一个用于可靠世界模型的后训练框架，旨在使未来预测与一致且物理上可行的动力学保持一致。具体而言，为了确保有效提升物理一致性，WorldPACE执行价值导向的校准，将冻结的策略引导至不同的交互，以校准相应的物理结果。此外，我们通过对齐的自强制训练世界模型，以消除预测偏差，同时基于现实的特征对齐将空间结构和运动锚定到真实观测结果。通过将引导式物理经验与基于现实的自强制训练相结合，WorldPACE能够在长视距预测中有效保持物理保真度。对WorldArena 2.0和真实世界操纵场景的评估表明，物理和感知预测质量优越，总体得分提高了38%，在分布外场景中提高了50%。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-25 (18 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-25
