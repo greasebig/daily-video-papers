@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-29](papers/2026-12-29.md) - 2 papers
 - [2026-12-28](papers/2026-12-28.md) - 1 papers
 - [2026-12-27](papers/2026-12-27.md) - 1 papers
 - [2026-12-25](papers/2026-12-25.md) - 1 papers
@@ -158,6 +159,52 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-29 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-29
+
+**Paper Count**: 2
+
+---
+
+## 1. AskLight: Grounding Active-Light Reasoning for Multi-Illuminant White Balance / AskLight：多光源白平衡的主动光推理基础
+
+**Date**: 2026-12-26 | **arXiv**: [2612.42526v1](http://arxiv.org/abs/2612.42526v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.42526v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/YangCheng58/AskLight.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Multi-illuminant white balance requires a spatially varying illumination estimate, but visible light sources poorly indicate the actual illumination: they may be switched off, miss sources outside the view, or share a region with other sources. We present AskLight, which connects semantic source reasoning to continuous illumination decomposition through an explicit source-to-region representation. A shared vision-language model (VLM) classifies detected proposals, then revises the active inventory by removing false actives, adding missed-visible or hidden hypotheses, and associating every retained hypothesis with a dominant illumination region. These relations initialize a variable-cardinality set of illuminant colors and spatial priors, which a recurrent decomposition backend refines into mixture weights and candidate chromaticities through differentiable physical composition. A central obstacle is that no real dataset provides per-source supervision of which sources are active, which are visible, and where each one casts light. We therefore introduce Infinigen-Light, a procedurally rendered multi-illuminant dataset with per-source annotations of activity, visibility, and region influence, which makes active-light reasoning both learnable and separately evaluable from final white balance accuracy. By grounding each illuminant candidate in an explicit source hypothesis rather than an unstructured slot or a global estimate, our method achieves the lowest mean illumination error on Infinigen-Light, LSMI, and MIIW, reducing the LSMI illumination error by 16.8% over the strongest baseline. The source code could be soon released in https://github.com/YangCheng58/AskLight.
+
+多光源白平衡需要空间变化的照明估计，但可见光源很难指示实际照明：它们可能会被关闭、错过视图之外的光源或与其他光源共享一个区域。我们提出了 AskLight，它通过显式的源到区域表示将语义源推理与连续照明分解连接起来。共享视觉语言模型（VLM）对检测到的建议进行分类，然后通过删除错误的活动、添加错过的可见或隐藏的假设以及将每个保留的假设与主要照明区域相关联来修改活动库存。这些关系初始化一组可变基数的光源颜色和空间先验，循环分解后端通过可微分的物理组合将其细化为混合权重和候选色度。一个主要障碍是，没有真正的数据集提供每个光源的监控，包括哪些光源处于活动状态、哪些光源可见以及每个光源在何处投射光线。因此，我们引入了 Infinigen-Light，这是一个程序渲染的多光源数据集，具有活动、可见性和区域影响的每个源注释，这使得主动光推理既可学习，又可根据最终白平衡精度单独评估。通过将每个候选光源建立在明确的源假设而不是非结构化槽或全局估计中，我们的方法在 Infinigen-Light、LSMI 和 MIIW 上实现了最低的平均照明误差，将 LSMI 照明误差比最强基线降低了 16.8%。源代码可能很快会在 https://github.com/YangCheng58/AskLight 发布。
+
+</details>
+
+---
+
+## 2. Calibrated Spectral Rendering for Quantitative Underwater Color Restoration / 用于定量水下颜色恢复的校准光谱渲染
+
+**Date**: 2026-12-08 | **arXiv**: [2612.12895v1](http://arxiv.org/abs/2612.12895v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.12895v1)
+
+**Categories**: cs.CV, eess.IV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Underwater image restoration lacks ground truth: the water-free scene cannot be observed, and the fidelity of synthetic data to real scenes is difficult to establish. A tool to quantitatively establish when algorithms and their assumptions succeed and fail, and why, has been missing. We fitted a 3D spectral renderer to six scenes of diverse optical conditions, with multiple color charts. It predicts held-out real charts in linear camera RGB with 5-18% error, the closest estimate of ground truth now attainable underwater. We asked: What can one image and depth map recover? What should a benchmark score? Which metrics are suitable? An RGBD image determines water-free chromaticity within 1.2%, but not absolute brightness (-1 to +11%). Forward scatter, omitted by current image formation models, makes up 1-57% of the object signal. A benchmark should score chromaticity, not RGB, against a white-balanced raw image. On real charts, 12 restoration algorithms win 11 of 168 comparisons, are significantly worse in 140; a concurrent benchmark's opposite verdict reverses under this baseline. Only Sea-thru beats it, and on renders without forward scatter its error halves. PSNR rankings are unrelated to chromaticity, and no-reference scores select outputs worse in color than no correction. The test can be passed: backscatter subtraction, and a U-Net trained on our renders do well, but not when trained on per-channel synthesis. We release the pipeline and 1,000 rendered scenes.
+
+水下图像恢复缺乏真实性：无法观察无水场景，并且难以建立合成数据对真实场景的保真度。一直缺少一种能够定量确定算法及其假设何时成功和失败以及原因的工具。我们为六个不同光学条件的场景安装了 3D 光谱渲染器，并带有多个颜色图表。它预测线性相机 RGB 中保留的真实图表，误差为 5-18%，这是目前水下可实现的最接近的地面实况估计。我们问：一张图像和深度图可以恢复什么？基准分数应该是多少？哪些指标合适？ RGBD 图像可确定 1.2% 以内的无水色度，但不能确定绝对亮度（-1 至 +11%）。当前成像模型忽略的前向散射占物体信号的 1-57%。基准测试应该针对白平衡原始图像对色度而不是 RGB 进行评分。在真实图表上，12 种恢复算法在 168 次比较中赢得了 11 次，在 140 次比较中明显较差；在此基线下，并发基准的相反判决会发生逆转。只有 Sea-thru 能打败它，并且在没有前向散射的渲染上，它的误差减半。 PSNR 排名与色度无关，无参考分数选择颜色比未校正更差的输出。测试可以通过：反向散射减法，并且在我们的渲染上训练的 U-Net 表现良好，但在每通道合成上训练时则不然。我们发布了管道和 1,000 个渲染场景。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-28 (1 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-28
