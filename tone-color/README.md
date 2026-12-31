@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-31](papers/2026-12-31.md) - 2 papers
 - [2026-12-30](papers/2026-12-30.md) - 1 papers
 - [2026-12-29](papers/2026-12-29.md) - 2 papers
 - [2026-12-28](papers/2026-12-28.md) - 1 papers
@@ -160,6 +161,52 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-31 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2026-12-31
+
+**Paper Count**: 2
+
+---
+
+## 1. Empowering Video Generators with High Dynamic Range via Decoupled Diffusion / 通过解耦扩散为视频生成器提供高动态范围
+
+**Date**: 2026-12-30 | **arXiv**: [2612.47711v1](http://arxiv.org/abs/2612.47711v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47711v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+While standard-dynamic-range (SDR) video generation has achieved remarkable success, high-dynamic-range (HDR) video generation remains largely unexplored. Adapting pretrained SDR generators to the HDR domain poses a fundamental dilemma: direct fine-tuning on scarce HDR data corrupts generative priors by entangling content synthesis with dynamic range expansion, while cascaded SDR-to-HDR pipelines suffer from irreversible highlight clipping and temporal flickering. In this paper, we propose a decoupled diffusion framework that empowers pretrained SDR video generators with HDR capabilities by decomposing generation into SDR content and gain-map synthesis. This dual-branch design preserves original generative priors while enabling flexible dynamic range expansion. To ensure cross-branch structural fidelity and computational efficiency, we devise two tailored mechanisms: Shared-Latent Coupling, which enforces spatiotemporal synchronization across branches by sharing early-stage latent trajectories; and Token Cache, which exploits the spatiotemporal sparsity of gain maps via selective token updates, achieving a $2.5\times$ real-world speedup in gain-map synthesis while preserving visual fidelity. Finally, to facilitate research in this direction, we curate HDRVid-18K, a high-quality dataset comprising over 18K text-annotated SDR-HDR video pairs. Extensive experiments demonstrate that our framework significantly outperforms baselines in both quality and efficiency, while transferring seamlessly across diverse video generation and editing workflows within a shared latent space without task-specific optimization.
+
+虽然标准动态范围 (SDR) 视频生成取得了巨大成功，但高动态范围 (HDR) 视频生成在很大程度上仍未得到探索。将预训练的 SDR 生成器适应 HDR 领域会带来一个根本性的困境：对稀缺 HDR 数据的直接微调会通过将内容合成与动态范围扩展纠缠在一起而破坏生成先验，而级联的 SDR 到 HDR 管道会遭受不可逆的高光剪切和时间闪烁。在本文中，我们提出了一种解耦扩散框架，通过将生成分解为 SDR 内容和增益图合成，为预训练的 SDR 视频生成器提供 HDR 功能。这种双分支设计保留了原始的生成先验，同时实现了灵活的动态范围扩展。为了确保跨分支的结构保真度和计算效率，我们设计了两种定制机制：共享潜在耦合，通过共享早期潜在轨迹来强制跨分支的时空同步；令牌缓存，它通过选择性令牌更新利用增益图的时空稀疏性，在增益图合成中实现 $2.5\times$ 的现实世界加速，同时保持视觉保真度。最后，为了促进这一方向的研究，我们策划了 HDRVid-18K，这是一个包含超过 18K 文本注释的 SDR-HDR 视频对的高质量数据集。大量的实验表明，我们的框架在质量和效率方面都显着优于基准，同时在共享潜在空间内的不同视频生成和编辑工作流程之间无缝传输，而无需针对特定任务进行优化。
+
+</details>
+
+---
+
+## 2. One Step, Many Colors: Pixel Mean Flows for Diverse Image Colorization / 一步，多种颜色：用于多样化图像着色的像素平均流
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46793v1](http://arxiv.org/abs/2612.46793v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46793v1)
+
+**Categories**: cs.CV
+
+**Code**: https://github.com/AdelZakirov/ColorMF
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A gray image admits many plausible colorings, yet the strongest fast colorizers are deterministic regressors, and colorizers that sample need tens of network evaluations or a large text-to-image prior. ColorMF is a conditional pixel mean-flow model: a transformer trained from scratch that maps a luminance image and noise to chrominance in one forward pass. On ImageNet, with a frozen DINOv3 input, the base model samples a colorization in 2.5 ms and is level with DDColor in CLIP features (FD 6.09 vs. 6.15) and 0.42 behind in Inception FID (5.32 vs. 4.90), while its samples differ from each other; the large model is ahead in CLIP features (5.76) and 0.08 behind in FID at 7.8 ms. The diffusion colorizers we run in the same pipeline take two to three orders of magnitude longer. In a blind study, 358 participants preferred the post-trained base model to DDColor in 55% of 3867 pairs (p=0.004). On genuine black-and-white photographs DDColor leaves 40% of the images essentially gray, and our model colorizes all but 0.15%. We report four findings from controlled experiments. (i) One step matches, in FID, integrating the learned flow to convergence, and more steps do not help. (ii) Guidance should contrast with a partially masked luminance through a projected direction; against an empty image it lowers FID only by over- or desaturating colors. (iii) Without pretrained features, FID improves with every model size from 4M to 410M parameters, and a frozen self-supervised encoder lowers it by 1.4 at fixed size. (iv) Diversity can be traded for accuracy at inference and by post-training; about half of the difference between two samples is a global tint, partly set by the low frequencies of the noise. Code and models: https://github.com/AdelZakirov/ColorMF
+
+灰色图像允许许多看似合理的着色，但最强的快速着色器是确定性回归器，并且采样的着色器需要数十次网络评估或大型文本到图像先验。 ColorMF 是一种条件像素平均流模型：一种从头开始训练的变换器，可在一次前向传递中将亮度图像和噪声映射到色度。在 ImageNet 上，使用冻结的 DINOv3 输入，基本模型在 2.5 毫秒内对着色进行采样，并且在 CLIP 特征中与 DDColor 持平（FD 6.09 与 6.15），在 Inception FID 中落后 0.42（5.32 与 4.90），但其样本彼此不同；大模型在 CLIP 特征上领先 (5.76)，在 FID 上落后 0.08，为 7.8 毫秒。我们在同一管道中运行的扩散着色器需要比原来长两到三个数量级的时间。在一项盲法研究中，3867 对参与者中有 55% 的 358 名参与者更喜欢训练后的基础模型而不是 DDColor (p=0.004)。在真正的黑白照片上，DDColor 使 40% 的图像本质上是灰色的，而我们的模型只对 0.15% 的图像进行着色。我们报告了对照实验的四项发现。 (i) 在 FID 中，一步匹配将学习到的流程整合到收敛，更多步骤没有帮助。 (ii) 指导应与投影方向的部分遮蔽亮度形成对比；对于空图像，它仅通过颜色过度或去饱和来降低 FID。 (iii) 在没有预训练特征的情况下，FID 随着从 4M 到 410M 参数的每个模型大小的提高而提高，并且冻结的自监督编码器在固定大小下将其降低 1.4。 (iv) 可以用多样性来换取推理和训练后的准确性；两个样本之间大约一半的差异是全局色调，部分是由噪声的低频决定的。代码和模型：https://github.com/AdelZakirov/ColorMF
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-30 (1 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-30
