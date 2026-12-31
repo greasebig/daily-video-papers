@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2026-12-31](papers/2026-12-31.md) - 21 papers
 - [2026-12-30](papers/2026-12-30.md) - 15 papers
 - [2026-12-29](papers/2026-12-29.md) - 2 papers
 - [2026-12-26](papers/2026-12-26.md) - 11 papers
@@ -219,6 +220,358 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2026-12-31 (21 papers)</b></summary>
+
+# arXiv World Model Papers - 2026-12-31
+
+**Paper Count**: 21
+
+---
+
+## 1. Test-Time Morphology Adaptation for Shared Model-Based Control / 用于基于共享模型的控制的测试时形态自适应
+
+**Date**: 2026-12-30 | **arXiv**: [2612.48252v1](http://arxiv.org/abs/2612.48252v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.48252v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+An agent that controls many robot bodies with one learned model must eventually act in a body it was not trained on. Controllers conditioned on a body description are usually deployed zero-shot, and outside the training range their performance can drop sharply even with a correct description. We study a model-based alternative that keeps all networks fixed at deployment and adapts only the body embedding. One agent with a latent world model and a planner is trained jointly on ten walker and humanoid bodies from the DeepMind Control Suite, conditioned on graph-encoder embeddings of their body descriptions. On a new body, test-time morphology adaptation (TTMA) uses 1,000 control steps of interaction: starting from the graph-encoder embedding of the new body and from the default body's embedding, it refines each by gradient descent on the world model's one-step prediction error and keeps the one whose rollout earns the higher return. On eighteen held-out bodies, TTMA raises the average return of zero-shot conditioning from 557 to 761 for walkers and from 319 to 395 for humanoids, and it improves on the default body's embedding in every seed. It outperforms model-free morphology-aware policies given the same training budget, a specialist trained on the default body, and, on humanoid bodies, reward-driven fine-tuning of that specialist with the same interaction. An analysis of the protocol shows that the two starting embeddings and the choice between them account for most of the gain, and that choosing among candidate embeddings by prediction error alone, without reward, performs comparably.
+
+使用一个学习模型控制多个机器人本体的智能体最终必须在一个未经过训练的本体上执行操作。以机体描述为条件的控制器通常以零样本方式部署，在训练范围之外，即使描述正确，其性能也可能急剧下降。我们研究了一种基于模型的替代方案，该方案在部署时保持所有网络不变，仅对本体嵌入进行调整。一个具有潜在世界模型和规划器的智能体在DeepMind Control Suite的十个步行体和人形体上联合训练，其条件是其体型描述的图编码器嵌入。对于一个新的躯体，测试时形态适应（TTMA）使用1,000个控制步的交互：从新躯体的图编码器嵌入和默认躯体的嵌入开始，通过对世界模型的一步预测误差进行梯度下降来优化每个嵌入，并保留其展开获得更高回报的嵌入。在十八个留存体上，TTMA 将零样本条件化的平均回报从 557 提高到 761（对于步行体），从 319 提高到 395（对于人形体），并且在每个种子中都改进了默认体的嵌入。在相同的训练预算下，它优于无模型形态感知策略、在默认身体上训练的专家策略，以及在人形身体上通过相同交互对该专家进行奖励驱动的微调。对该协议的分析表明，两个初始嵌入以及在它们之间进行的选择占了大部分的
+
+</details>
+
+---
+
+## 2. CodeDrive: An Agentic Code World Model for Autonomous Driving / CodeDrive：一种用于自动驾驶的智能代码世界模型
+
+**Date**: 2026-12-30 | **arXiv**: [2612.48247v1](http://arxiv.org/abs/2612.48247v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.48247v1)
+
+**Categories**: cs.CV, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Autonomous driving simulation requires changing the camera viewpoint or scene layout within a recorded driving scenario and generating realistic videos consistent with those interventions. Existing generative world models often lack a directly editable 3D world state, making it difficult to preserve spatial relationships as the viewpoint changes. Conventional 3D simulators support precise editing, but building realistic road scenes is costly. We introduce CodeDrive, an editable driving world model that decouples 3D world representation from pixel rendering. Executable scene code describes the positions, shapes, and motion of objects, while a generative model synthesizes their appearance. This division removes the need to recover photorealistic detail during reconstruction. A multimodal large language model extracts semantic observations from real driving logs. We use projection errors across views to select views for further inspection, collect additional observations, and refine the 3D layout. By explicitly editing the scene code, we construct counterfactual world states with different object layouts, motion trajectories, and viewpoints. These states provide structural conditions that guide a generative world renderer in synthesizing realistic driving videos consistent with the interventions. Across two driving datasets, CodeDrive reconstructs scenes more accurately and uses fewer tokens than direct layout editing by the same multimodal model. Fine-tuned solely on public data, CodeDrive achieves the lowest FVD-16 among the methods evaluated across both 6-second and 10-second evaluations on nuScenes. We will release our code, model weights, and data. Our project page is available at https://wzm206.github.io/CodeDrive.
+
+自动驾驶模拟需要改变记录的驾驶场景中的摄像机视角或场景布局，并生成与这些干预措施相一致的逼真视频。现有的生成式世界模型通常缺乏可直接编辑的 3D 世界状态，因此在视点发生变化时难以保持空间关系。传统的 3D 模拟器支持精确编辑，但构建逼真的道路场景成本高昂。我们推出了 CodeDrive，这是一种可编辑的驾驶世界模型，将 3D 世界表示与像素渲染解耦。可执行的场景代码描述了对象的位置、形状和运动，而生成模型则合成它们的外观。这种划分消除了在重建过程中恢复逼真细节的需要。一种多模态大语言模型从真实驾驶日志中提取语义观测。我们利用不同视图之间的投影误差来选择需要进一步检查的视图，收集更多观测数据，并优化 3D 布局。通过显式编辑场景代码，我们构建了具有不同对象布局、运动轨迹和视角的反事实世界状态。这些状态提供了结构性条件，可指导生成式世界渲染器合成与干预措施相一致的逼真驾驶视频。在两个驾驶数据集上，与同一多模态模型直接编辑布局相比，CodeDrive 能够更准确地重建场景，并且使用的 token 更少。仅在公开数据集上进行微调，
+
+</details>
+
+---
+
+## 3. ESD: Beyond Data and Model Scaling for Embodied Self-Driving / ESD：超越数据和模型扩展的具身自动驾驶
+
+**Date**: 2026-12-30 | **arXiv**: [2612.48132v1](http://arxiv.org/abs/2612.48132v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.48132v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Scaling end-to-end (E2E) autonomous driving typically relies on expanding dataset volume or online model capacity. Under standard trajectory imitation, however, each logged scene is supervised primarily by a single executed ego trajectory, leaving spatial context, short-horizon traffic dynamics, and multi-objective behavioral constraints under-exploited. We formulate supervision efficiency--maximizing decision-relevant learning signals extracted per recorded frame under a fixed dataset, perception interface, and onboard budget--and instantiate it in ESD (Embodied Self-Driving), a compact BEV-to-trajectory planner built around a 64-token scene bottleneck. ESD couples three offline-concentrated mechanisms: (i) an asymmetric Global + Navigation Query bottleneck (32G+32N) separating route-agnostic global context from route-anchored corridor retrieval; (ii) a lightweight, training-only residual world model that trains global queries to predict short-horizon dynamic-foreground evolution atop detached current geometry at zero runtime cost; and (iii) DriveOptimizer, a post-training gradient coordinator that decomposes auxiliary kinematic, safety, and comfort objectives around the primary imitation anchor to prevent trajectory drift. Trained on 7.31M planning frames and evaluated on a clip-disjoint 7,510-frame benchmark, ESD reduces five-second displacement errors ($\mathrm{ADE}_5$/$\mathrm{FDE}_5$) by 21.85%/23.47% and raises the collision-free rate (NC) by 5.62 percentage points (to 96.74%) over a homogeneous 64-token baseline, within 10.21M active parameters and 18.23 ms FP32 latency on a single A100 GPU. Structured spatial, temporal, and gradient-level supervision thus markedly improves E2E planning accuracy and safety under a fixed corpus and nearly unchanged online footprint.
+
+端到端（E2E）自动驾驶的扩展通常依赖于增加数据集规模或提升在线模型容量。然而，在标准轨迹模仿中，每个记录的场景主要由一条已执行的本车轨迹进行监督，导致空间环境、短视距交通动态和多目标行为约束未得到充分利用。我们制定了监督效率——在固定的数据集、感知接口和车载预算下，最大化从每个记录帧中提取的与决策相关的学习信号——并在ESD（具身自动驾驶）中实例化，ESD是一种紧凑的BEV到轨迹规划器，围绕64个标记的场景瓶颈构建。ESD结合了三种离线集中机制：(i) 非对称的全局 + 导航查询瓶颈（32G+32N），将与路线无关的全局上下文与以路线为锚点的走廊检索分开；(ii) 一种轻量级的、仅用于训练的残差世界模型，该模型训练全局查询，以便在分离的当前几何体之上预测短时动态前景演变，且运行时成本为零；以及 (iii) DriveOptimizer，这是一种训练后梯度协调器，围绕主要模仿锚点分解辅助运动、安全和舒适性目标，以防止轨迹漂移。ESD在731万个规划帧上进行训练，并在一个不相交的7,510帧基准上进行评估，将五秒位移误差（$\mathrm{ADE}_5$/$\mathrm{FDE}_5$）降低了21.85%/23.47%，并将无碰撞率（NC）提高了5.62个百分点。
+
+</details>
+
+---
+
+## 4. LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models / LaGym：通过与潜在世界模型的闭环交互优化自动驾驶
+
+**Date**: 2026-12-30 | **arXiv**: [2612.48061v1](http://arxiv.org/abs/2612.48061v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.48061v1)
+
+**Categories**: cs.RO, cs.AI
+
+**Code**: https://github.com/ChengenXie/LaGym.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Latent world models offer an efficient way to anticipate the consequences of driving actions. However, existing methods on real-world driving data use these predictions for planning, without closed-loop interaction for policy learning. To close this gap, we introduce LaGym, the first latent world model framework that supports end-to-end policy learning and closed-loop interaction in real-world driving scenes. Starting from sensor observations and ego state, an end-to-end policy repeatedly plans from imagined states. To train the framework, we construct LaGym-Data through targeted trajectory sampling in reconstructed real driving scenes, providing action-conditioned sensor sequences and offline reward supervision. Latent rollouts avoid image synthesis, enabling efficient model-based RL and test-time optimization (TTO). Both use learned dynamics and rewards without further simulator interaction or externally computed rewards. LaGym achieves state-of-the-art closed-loop performance with an HD-Score of 42.1 on HUGSIM and a scene score of 91.04 on AlpaSim nuPlan. It also delivers leading safety-critical performance with a driving score of 68.98 on NavSafe-$\infty$ and competitive open-loop performance with a PDMS of 90.9 on NAVSIM v1. Code is available at https://github.com/ChengenXie/LaGym.
+
+潜在世界模型提供了一种有效的方法来预测驾驶行为的后果。然而，现有的基于真实世界驾驶数据的方法使用这些预测来进行规划，而没有进行用于策略学习的闭环交互。为了弥补这一缺陷，我们推出了LaGym，这是首个支持在真实驾驶场景中进行端到端策略学习和闭环交互的隐变量世界模型框架。从传感器观测和本车状态开始，端到端策略会根据想象的状态反复进行规划。为了训练该框架，我们在重建的真实驾驶场景中通过有针对性的轨迹采样构建了LaGym-Data，提供了动作条件下的传感器序列和离线奖励监督。潜在展开避免了图像合成，实现了高效的模型式强化学习（RL）和测试时优化（TTO）。两者都使用所学习的动态和奖励，无需进一步的模拟器交互或外部计算的奖励。LaGym实现了最先进的闭环性能，在HUGSIM上的HD-Score为42.1，在AlpaSim nuPlan上的场景分数为91.04。它还在NavSafe-$\infty$上实现了68.98的驾驶得分，展现出领先的安全关键性能，并在NAVSIM v1上实现了90.9的PDMS，展现出有竞争力的开环性能。代码可在https://github.com/ChengenXie/LaGym上查阅。
+
+</details>
+
+---
+
+## 5. Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning / 通过潜在动态进行实体中心探索，以实现视觉强化学习
+
+**Date**: 2026-12-30 | **arXiv**: [2612.47771v1](http://arxiv.org/abs/2612.47771v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47771v1)
+
+**Categories**: cs.AI, cs.LG
+
+**Project**: https://sites.google.com/view/eclair-rl.  <details><summary><b>Abstract / 摘要</b></summary>
+
+Exploration is central to reinforcement learning, but it remains challenging in long-horizon tasks with high-dimensional visual inputs. In many such tasks, important structure is not captured at the level of raw pixels or full states, but at the level of entities and their interactions. In this work, we explore how entity structure can be leveraged to make exploration more efficient under visual observations. Through a theoretical connection between dynamics-prediction error and count-based exploration via information gain, we show that exploiting entity structure can reduce exploration complexity, which motivates our entity-centric approach to exploration. Inspired by this, we introduce ECLAIR, an entity-centric exploration method that learns unsupervised, entity-centric representations online and uses a latent dynamics model to estimate entity-level novelty. By training online, ECLAIR allows the entity abstraction to improve as the agent encounters new states. We evaluate ECLAIR on challenging sparse-reward visual RL tasks and demonstrate that its exploration efficiency outperforms prior exploration baselines across skill-based navigation, dynamic control, and robotic manipulation. Additional visualizations and video rollouts are available on our website: https://sites.google.com/view/eclair-rl.
+
+探索是强化学习的核心，但在具有高维视觉输入的长时程任务中，探索仍然具有挑战性。在许多此类任务中，重要结构并非在原始像素或完整状态的层面上被捕捉到，而是在实体及其相互作用的层面上被捕捉到。在本文中，我们探讨了如何利用实体结构，在视觉观测下提高探索的效率。通过动态预测误差与基于信息增益的计数式探索之间的理论联系，我们表明，利用实体结构可以降低探索的复杂性，这促使我们采用以实体为中心的探索方法。受此启发，我们推出了ECLAIR，这是一种以实体为中心的探索方法，它在线学习无监督的、以实体为中心的表征，并使用潜在动态模型来估计实体层面的新颖性。通过在线训练，ECLAIR使实体抽象能够在智能体遇到新状态时得到改进。我们在具有挑战性的稀疏奖励视觉强化学习任务上对ECLAIR进行了评估，并证明其探索效率在基于技能的导航、动态控制和机器人操作方面均优于先前的探索基准。更多可视化内容和视频演示可在我们的网站上查看：https://sites.google.com/view/eclair-rl。
+
+</details>
+
+---
+
+## 6. IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner / IRL4IDM：用于视频生成式机器人规划器的逆动力学模型的逆强化学习
+
+**Date**: 2026-12-30 | **arXiv**: [2612.47745v1](http://arxiv.org/abs/2612.47745v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47745v1)
+
+**Categories**: cs.RO, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on demonstrations with action labels, intermediate representations like optical flow and depth as a bridge, or random exploration with hindsight relabeling to learn goal-conditioned policies online. However, despite being complemented with heuristic design, such as grasp contact points and object-gripper distances, for grasping primitive, they still struggle with fine-grained behaviors. In this work, we propose IRL4IDM, which uses inverse reinforcement learning to learn an inverse dynamics model from video demonstrations that are originally used to train or finetune video generation models, without relying on any action labels or heuristic design for robot behaviors. We first learn a dense reward function from videos using temporal alignment. Then, we learn the inverse dynamics model by sampling pseudo-subgoals from video demonstrations and training a goal-conditioned policy with learned rewards using online reinforcement learning. Finally, we substitute sampled pseudo-subgoals with model-generated videos for fine-tuning to bridge the domain shift between pseudo-subgoals and synthesized subgoals. We demonstrate the efficacy of our approach in robot manipulation benchmarks, including 5 tasks in Meta-World and 4 tasks in LIBERO, substantially improving the success rates, especially for precise manipulation.
+
+视频生成模型正在成为可扩展的机器人规划器，它们可以在互联网规模的视频数据上进行预训练，以捕捉广泛的物理先验知识。然而，将生成的视频与可执行的机器人动作联系起来的逆动力学仍然是一个难题。目前的研究工作通过以下方式来解决这个问题：对带有动作标签的演示进行监督学习；以光流和深度等中间表示作为桥梁；或通过事后重新标注的随机探索来在线学习目标条件策略。然而，尽管采用了启发式设计（例如抓取接触点和物体与夹具之间的距离）来辅助抓取基元，但它们在精细行为方面仍然存在困难。在本文中，我们提出了IRL4IDM，它使用逆强化学习从最初用于训练或微调视频生成模型的视频演示中学习逆动力学模型，而无需依赖任何动作标签或针对机器人行为的启发式设计。我们首先使用时间对齐从视频中学习一个密集奖励函数。然后，我们通过从视频演示中采样伪子目标，并使用在线强化学习，利用所学奖励训练目标条件策略，从而学习逆动力学模型。最后，我们用模型生成的视频替代抽样的伪子目标进行微调，以弥合伪子目标和合成子目标之间的域偏移。我们展示了我们的方法在机器人操作方面的有效性。
+
+</details>
+
+---
+
+## 7. Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation / Dobot Robotics：用于全身人形机器人运动操纵的精简视觉-语言流匹配
+
+**Date**: 2026-12-30 | **arXiv**: [2612.47654v1](http://arxiv.org/abs/2612.47654v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47654v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Whole-body humanoid loco-manipulation from head-only egocentric RGB requires coordinating bipedal balance, bimanual reaching, and multi-finger contact over 180 s (50 Hz) without wrist cameras or privileged poses. Frontier humanoid VLAs often rely on large-scale external robot pretraining (e.g., >100,000 h in Xiaomi-Robotics-1) or auxiliary world-model bridges, leaving open how far a single-GPU policy with zero external robot pretraining can reach. We present Dobot Robotics, a standalone vision-language flow-matching policy initialized solely from general-purpose Qwen3.5-4B (0 h external robot pretraining) and fine-tuned on official HumanoidDojo demonstrations (50 demos/task; Main-44: 3.37M frames = 18.74 h, ~5,336x or ~3.7 orders of magnitude fewer robot hours than >100,000 h pretraining; both fine-tune on the same 50 official sim demos/task). Dobot Robotics pairs Qwen3.5-4B (unfrozen ViT, LoRA r=32, cross-layer fusion) with a 14-layer FP32 OT-CFM Action-Chunk DiT (d=768, H=32, 629.9M trainable / 4.84B total). Training-only Roll-JEPA (4x8 BPTT + dual-end action anchor) and ProgressHead add zero inference cost, while ContactGatedTacEncoder guarantees exact 0.0 zero-contact drift with WujiDex20SynergyHead. Deployment uses K=4 geometric-medoid 8-step Heun ODE sampling, a SONIC slew guard (r=4.2/s), and a strict-past ring buffer. On the complete official Main-40 800-episode protocol (40x20 at 180 s), one checkpoint (56.3 h on 1xB300) reaches 38.34% PS (95% CI [36.22, 40.58]) and 23.25% SR (186/800, [20.88, 25.62]), exceeding Fast-WAM PS (38.1%) and pi_0.5 (36.0% / 21.5%), leading Industry (46.12%), with 40/40 nonzero tasks (26/40 solved) and 0/800 falls (0/1,432 total). On Wuji-8 Tac-4, it reaches 30.44% PS / 25.0% SR (0.00 pp tactile drop). Six ablations quantify mono-bridge pruning, >60 s solves (32.3%), medoid K=4, soup collapse (-10.52 pp), and length reweighting.
+
+仅使用头部视角的自我中心RGB图像进行全身人形机器人行走与操作，需要在180秒（50 Hz）内协调双足平衡、双手抓取和多指接触，且不使用腕部摄像头或特权姿势。前沿人形机器人 VLA 通常依赖于大规模的外部机器人预训练（例如，Xiaomi-Robotics-1 中 >100,000 小时）或辅助世界模型桥接，因此尚不清楚在没有外部机器人预训练的情况下，单 GPU 策略能够达到何种水平。我们推出了 Dobot Robotics，这是一种独立的视觉-语言流匹配策略，仅使用通用 Qwen3.5-4B（0 小时外部机器人预训练）进行初始化，并在官方 HumanoidDojo 演示上进行微调（50 个演示/任务；Main-44：337 万帧 = 18.74 小时，比 >100,000 小时预训练的机器人小时数少约 5,336 倍或约 3.7 个数量级；两者均在相同的 50 个官方模拟演示/任务上进行微调）。Dobot Robotics 将 Qwen3.5-4B（未冻结的 ViT、LoRA r=32、跨层融合）与 14 层 FP32 OT-CFM Action-Chunk DiT（d=768、H=32、6.299 亿个可训练参数/总计 48.4 亿个参数）相结合。仅用于训练的 Roll-JEPA（4x8 BPTT + 双端动作锚点）和 ProgressHead 不增加推理成本，而 ContactGatedTacEncoder 则配合 WujiDex20SynergyHead 确保精确的 0.0 零接触漂移。部署使用 K=4 几何中位数 8 步 Heun ODE 采样、SONIC 摆动保护（r=4.2/s）以及严格过去环形缓冲区。在完整的官方 Main-40 800 集协议（40x20，180 秒）上，一个检查点（1 张 B300 上 56.3 小时）达到 38.34% PS（95% CI [36.22, 40.58]），并且
+
+</details>
+
+---
+
+## 8. Learning the dynamics of clinical trajectories during hospitalization / 了解住院期间的临床轨迹动态
+
+**Date**: 2026-12-30 | **arXiv**: [2612.47620v1](http://arxiv.org/abs/2612.47620v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47620v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the generalizability of these patient representations, we evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts. Frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization. Beyond clinical prediction, we demonstrate the potential of LYNIC as a clinical search engine for identifying patients with similar clinical trajectories and retrieving candidate cohorts based on free-text eligibility criteria. By learning transferable patient representations from longitudinal clinical records, LYNIC provides a foundation for advancing clinical prediction and data-driven medical research.
+
+现代医疗保健会产生大量异构临床数据，但将这些数据整合为可跨临床任务进行泛化的统一患者表征仍然是一项基本挑战。在住院期间，由于各种临床观察和治疗干预的时间密度高且时间不规律，这一挑战变得更加严峻。在此，我们介绍LYNIC，这是一种医学世界模型，用于学习住院患者临床轨迹的动态。我们收集了一个包含 5.064 亿个临床事件的语料库，并使用 149 万名患者的 209 万次住院数据对 LYNIC 进行了预训练。LYNIC 学习了一个统一的表示空间，其中包含超过 53,000 个标准化临床概念，涵盖诊断、药物、实验室检查、检查和手术，以及自由文本的临床叙述。通过自监督学习，LYNIC 预测下一个临床事件的时间及其在该共享空间中的表示。在推理时，LYNIC将观察到的事件嵌入与预测的事件嵌入相结合，形成统一的患者表征。为了评估这些患者表征的普适性，我们在10个临床任务族群的606项预测和检索任务上对LYNIC进行了评估，这些任务涉及来自两个医院队列的37,074名患者。冻结的LYNIC表征支持广泛的临床应用，包括患者表型分析、临床风险评估以及住院期间和住院后的结局预测。除了临床预测之外，
+
+</details>
+
+---
+
+## 9. SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models / SHSE：在分层世界模型中进行短期规划，并提供长期指导
+
+**Date**: 2026-12-30 | **arXiv**: [2612.47561v1](http://arxiv.org/abs/2612.47561v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47561v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In long-horizon tasks, an overarching goal can remain stable while the path toward it is revised during execution. An action with limited immediate progress may prepare a later step, yet replanning can replace the continuation on which its value depends. We study how intermediate planning should coordinate its reliance on predicted continuations with selecting the next executable action in hierarchical world models. We propose Short-Horizon Subgoal Execution (SHSE), a training-free method that focuses intermediate search on the next executable segment while preserving upper-level goal guidance. SHSE optimizes one latent macro-action, scores its predicted endpoint against a high-level subgoal via dense upper-level projection, and delegates physical execution to the existing low-level controller. Planning length and goal updating are specified separately, supporting persistent and refreshed targets within one interface. Using frozen H-JEPA models, SHSE achieves positive success-rate gains over the locally reproduced native baseline on two visual navigation benchmarks: persistent SHSE improves success by 4.67 percentage points on Visual AntMaze and 4.00 points on FourRoom, while refreshed SHSE improves success by 4.00 and 5.33 points, respectively. These results highlight the importance of coordinating short-horizon execution with long-horizon guidance in hierarchical world models.
+
+在长远任务中，总体目标可以保持不变，而在执行过程中，通往该目标的路径可能会被修订。即时进展有限的行动可能会为后续步骤做好准备，但重新规划可能会取代其价值所依赖的后续行动。我们研究了在分层世界模型中，中间规划应如何协调其对预测延续的依赖性与选择下一个可执行动作。我们提出了短视界子目标执行（SHSE），这是一种无需训练的方法，它将中间搜索的重点放在下一个可执行片段上，同时保留上级目标的指导。SHSE优化一个潜在的宏观动作，通过密集的高层投影，将其预测的终点与高层子目标进行比较并评分，然后将物理执行委托给现有的低层控制器。规划长度和目标更新分别指定，在一个界面内支持持久目标和刷新目标。使用冻结的H-JEPA模型，SHSE在两个视觉导航基准上实现了优于本地重现的原生基线的正向成功率提升：持久性SHSE在Visual AntMaze上的成功率提高了4.67个百分点，在FourRoom上提高了4.00个百分点；而刷新型SHSE的成功率分别提高了4.00和5.33个百分点。这些结果凸显了在分层世界模型中协调短期执行与长期指导的重要性。
+
+</details>
+
+---
+
+## 10. Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO / 成功的世界模型部署能否经受住行动重播的考验？对LIBERO中视觉-语言-动作策略的配对分析
+
+**Date**: 2026-12-29 | **arXiv**: [2612.47436v1](http://arxiv.org/abs/2612.47436v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47436v1)
+
+**Categories**: cs.RO, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+When a world model depicts successful task completion, will the recorded actions succeed if replayed from the same initial state? We evaluate 4,500 action sequences selected by a vision-language-action policy under visual feedback from WoVR. We replay each sequence in LIBERO and independently evaluate the same policy with simulator feedback. Among sequences classified as successful by a visual reward model, 27.0% failed on replay (95% scene bootstrap CI, 25.2%-28.8%). From the starting states of these failed replays, the policy succeeded in 71.3% of trials when allowed to respond to simulator observations. We also observed replay failures among visually accepted OpenSora rollouts. Human observers often predicted success for sequences that failed, even when they could subsequently identify discrepancies in paired videos. We therefore tested whether prior executions of the same task provide additional evidence before replay. On LIBERO-Goal, task-specific logistic regression and nearest-neighbor voting with 60 historical trials per task detected more failures at held-out initial states, at the cost of rejecting some successful sequences. Evidence of improvement was weaker on LIBERO-Spatial. These findings distinguish the reliability of a recorded action sequence from the ability of a policy to complete a task under feedback.
+
+当世界模型描述任务成功完成时，如果从相同的初始状态重播，记录的操作是否会成功？我们评估了由视觉-语言-动作策略在WoVR的视觉反馈下选出的4,500个动作序列。我们在LIBERO中重播每个序列，并使用模拟器反馈独立评估同一策略。在视觉奖励模型归类为成功的序列中，27.0% 的序列在重播时失败（95% 场景自举置信区间，25.2%-28.8%）。从这些失败重放的初始状态来看，当允许策略对模拟器的观测结果做出反应时，其在71.3%的试验中取得了成功。我们还在视觉上被接受的OpenSora rollout中观察到了重播失败的情况。人类观察者通常会预测失败的序列会成功，即使他们随后能够识别出成对视频中的差异。因此，我们测试了先前对同一任务的执行是否在重播前提供了额外证据。在LIBERO-Goal上，针对特定任务的逻辑回归和最近邻投票（每个任务有60次历史试验）在留出的初始状态下检测到了更多失败，但代价是拒绝了一些成功的序列。在LIBERO-Spatial上，改进的证据较弱。这些发现将记录的动作序列的可靠性与策略在反馈下完成任务的能力区分开来。
+
+</details>
+
+---
+
+## 11. Outcome Testing and Grounding for Action-Conditioned Video World Models / 用于行动条件视频世界模型的成果测试和奠基
+
+**Date**: 2026-12-29 | **arXiv**: [2612.47408v1](http://arxiv.org/abs/2612.47408v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47408v1)
+
+**Categories**: cs.CV, cs.LG, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A robot can check an action by watching the future that a video world model imagines. This works only if the outcome, such as a dropped object, shows in the video. Current tests score how frames look or compare loosely matched cases. However, no test checks whether an imagined video shows the outcome of one specific cause. We introduce hazard twins. Each twin is two simulated clips from one saved state that differ only in the action dimensions causing a drop, slip or push. A model that ignores the cause cannot score above the random level. Four video world models, three fine-tuned by us with LoRA and one run zero-shot, place the object no better than random. Eight times more training of one model gives no clear gain, and FVD barely changes when the outcome is reversed. As a probe, outcome grounding feeds the video model an object path predicted by a contact model. A track-based critic then reads the outcome at AUROC up to 0.81, against 0.87 on real clips. Giving each clip its twin's path reverses the outcome. For drops the gain holds on unseen tasks. It does not hold for slips. The predicted path alone also reads better than the video.
+
+机器人可以通过观察视频世界模型想象的未来来检查一个动作。只有当结果（例如掉落的物体）在视频中显示时，这种方法才有效。当前的测试会根据帧的显示情况进行评分，或者比较松散匹配的案例。然而，没有一项测试会检查想象中的视频是否显示了某个特定原因的结果。我们引入了“危险双胞胎”。每个孪生体都是来自一个保存状态的两个模拟片段，它们仅在导致掉落、滑倒或推挤的动作维度上有所不同。忽略原因的模型得分无法高于随机水平。四个视频世界模型，其中三个由我们使用LoRA进行微调，一个以零样本方式运行，它们对物体的定位效果并不比随机好。对一个模型进行八倍的训练并没有带来明显的收益，当结果发生逆转时，FVD几乎没有变化。作为一种探查方法，结果锚定将接触模型预测的物体路径输入视频模型。然后，基于轨迹的评判器读取结果，AUROC最高可达0.81，而真实片段的AUROC为0.87。为每个片段提供其孪生片段的路径会使结果发生逆转。对于掉落，增益在未见过的任务上得以保持。对于失误，则不成立。仅预测路径的读取效果也优于视频。
+
+</details>
+
+---
+
+## 12. MixWorld: Sim-and-Real Co-Training for Robotic World Models / MixWorld：用于机器人世界模型的模拟与现实联合训练
+
+**Date**: 2026-12-29 | **arXiv**: [2612.47093v1](http://arxiv.org/abs/2612.47093v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47093v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated robot trajectories, where real-world data ground predictions in the deployment domain while simulation data expand coverage of off-nominal interactions and camera viewpoints. Across three real-world datasets, MixWorld improves video prediction quality, achieves higher overall WorldArena scores, and receives higher human preference scores than Ctrl-World. The most pronounced gains in human preference occur on the evaluation set featuring missed grasps, inter-object contacts, and randomized camera viewpoints. Compared with the base world model, MixWorld increases Spearman correlation in policy evaluation from 0.196 to 0.475 and increases average success rates under Best-of-N test-time search by 16.7 percentage points across four tasks.
+
+动作条件世界模型需要涵盖多样化交互和摄像头视角的训练数据，才能实现可靠的泛化，但在现实世界中大规模收集此类数据具有挑战性。物理模拟器提供了一种可扩展的替代方案，能够从不同的摄像头视角生成非标称交互，例如重试和物体间接触。在本文中，我们研究了大规模模拟数据是否可以补充有限的真实世界数据，用于训练机器人世界模型。我们推出了MixWorld，这是一个在真实世界和模拟机器人轨迹上联合训练的世界模型系列。其中，真实世界数据为部署域的预测提供依据，而模拟数据则扩大了对非标称交互和摄像头视角的覆盖范围。在三个真实世界数据集中，MixWorld提高了视频预测质量，实现了更高的WorldArena总分，并获得了比Ctrl-World更高的人类偏好得分。在包含抓取失败、物体间接触和随机摄像头视角的评估集中，人类偏好得分的提升最为显著。与基准世界模型相比，MixWorld在策略评估中的斯皮尔曼相关系数从0.196提高到0.475，并且在四项任务中，Best-of-N测试时搜索的平均成功率提高了16.7个百分点。
+
+</details>
+
+---
+
+## 13. Discovering Efficient Formulas from Code World Models / 从代码世界模型中发现有效的公式
+
+**Date**: 2026-12-29 | **arXiv**: [2612.47064v1](http://arxiv.org/abs/2612.47064v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.47064v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.
+
+Frontier 编码代理越来越多地使用 Three.js、WebGL2 和 OpenGL 着色语言 (GLSL) 将交互式三维世界、游戏和程序视频构建为独立的单文件 HTML 程序。无需外部资产文件或预先计算的查找纹理，这些世界建模代码可以在运行时直接模拟经典、量子和相对论物理定律。然而，当单精度着色器中的闭合形式表达式未知或不稳定时，编码模型会退回到粗数值循环，例如牛顿迭代、黎曼求积和固定步长轨迹积分。这些运行时循环增加了算术成本。他们还引入了离散化带、地平线阶梯和长期轨迹漂移。我们研究从可执行的世界建模代码中自动发现封闭式分析定律。我们的自主神经符号代理从开源世界中挖掘物理模拟循环，并合成融合的连续参考求解器。它通过最近邻充分性测试验证无量纲坐标缩减，主动对弯曲奇异边界进行采样，并将符号回归与区间算术极点认证配对。通过对 8 个领域的 3,183 个独立单 HTML 存储库和 32 个物理内核进行评估，我们发现的公式将算术成本降低了一个数量级以上，同时在一半以上的所有任务上超过了原始有限步循环的连续精度。将经过认证的公式放回到完全独立的世界中可以大幅提高运行时间并消除视觉离散化缺陷。
+
+</details>
+
+---
+
+## 14. Neural Network Programming Across Architectures and Modalities / 跨架构和模式的神经网络编程
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46933v1](http://arxiv.org/abs/2612.46933v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46933v1)
+
+**Categories**: cs.LG, cs.AI, cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do.   In robotics, a model trained only on individual skills used this method to perform two composite tasks unseen during training with a 94% success rate and no parameter updates. We discovered and invoked high-level functions within a world model, including one that determines whether a gripper is holding an object. When scenes changed, we used auxiliary visual observations to modify internal propositions, raising task success on LIBERO-Plus from 45.69% to 77.32%. In physical dynamics, simply combining a high-level function with binary search gave the model a new ability to compute the minimum force required to tip an object over. We also obtained promising results in audio, financial time series, and other domains.   Building on these findings, we implemented NFunc, a neural network programming system that provides a common programming interface and runtime for describing, encapsulating, invoking, and composing neural functions. People can independently extract, invoke, and combine high-level functions within neural networks to give them capabilities beyond their training objectives. This opens a line of research into how AI capabilities can grow beyond increases in model scale.
+
+经过训练的神经网络包含许多人类难以通过传统编程来实现的高级函数。长期以来一直缺乏一种供人们直接理解、提取和调用这些函数的通用机制。我们提出了一种神经网络编程方法，该方法使用包括无监督概念发现和不成对语义对齐在内的技术来帮助人们理解网络的内部计算、构建新程序并扩展网络的功能。   在机器人技术中，仅针对个人技能进行训练的模型使用此方法执行训练期间未见的两项复合任务，成功率高达 94%，且无需更新参数。我们发现并调用了世界模型中的高级函数，包括确定抓手是否握住物体的函数。当场景发生变化时，我们使用辅助视觉观察来修改内部命题，将 LIBERO-Plus 上的任务成功率从 45.69% 提高到 77.32%。在物理动力学中，简单地将高级函数与二分搜索相结合，使模型能够计算翻倒物体所需的最小力。我们还在音频、金融时间序列和其他领域取得了有希望的结果。   基于这些发现，我们实现了 NFunc，一个神经网络编程系统，它提供了一个通用的编程接口和运行时来描述、封装、调用和组合神经函数。人们可以独立提取、调用和组合神经网络中的高级功能，从而赋予他们超出训练目标的能力。这开启了一系列关于人工智能功能如何超越模型规模增长的研究。
+
+</details>
+
+---
+
+## 15. When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models / 当行动变得重要时：世界模型中长期信用分配的因果可供性
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46760v1](http://arxiv.org/abs/2612.46760v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46760v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Long-horizon tasks require identifying which past decisions actually mattered for distant outcomes. In deep achievement chains, a single early decision can determine success hundreds of steps later, far beyond the reach of short-horizon imagination. We introduce WHAM, a world model agent for causal credit assignment in long-horizon tasks. WHAM ascends Pearl's causal hierarchy within a learned world model to identify decision-critical bottleneck states, prioritizes replay and imagination around them, and propagates value through sparse bottleneck chains using replay-derived returns. A hierarchical bottleneck critic bridges credit across hundreds of timesteps with provably controlled error. On Crafter, WHAM achieves 68.9% (+9.6 points over a state-of-the-art baseline), with gains concentrated on the deepest links of the achievement chain: diamond collection rises from 0.3% to 12.2% with the central estimate exceeding the reported human expert rate (12.0%). Long-horizon credit flows where actions shape distant outcomes.
+
+长期任务需要确定过去的哪些决策对于遥远的结果实际上很重要。在深层的成就链中，一个早期的决定可以决定数百步之后的成功，这远远超出了短期想象的范围。我们介绍 WHAM，这是一种用于长期任务中因果信用分配的世界模型代理。 WHAM 在学习世界模型中提升 Pearl 的因果层次结构，以识别关键决策瓶颈状态，优先考虑围绕它们的重放和想象，并使用重放衍生的回报通过稀疏瓶颈链传播价值。分层瓶颈批评家通过可证明的受控错误在数百个时间步之间建立了信用桥梁。在 Crafter 上，WHAM 达到了 68.9%（比最先进的基线高出 9.6 个点），收益集中在成就链的最深层环节：钻石收集率从 0.3% 上升到 12.2%，中央估计超过了报告的人类专家率 (12.0%)。长期信贷流动，行动决定遥远的结果。
+
+</details>
+
+---
+
+## 16. Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling / 用于高效 Web 代理世界建模的结构内容解耦图神经网络
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46670v1](http://arxiv.org/abs/2612.46670v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46670v1)
+
+**Categories**: cs.AI, cs.CL
+
+**Code**: https://github.com/theignorantt/WebGNN.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple structure and content prediction using two heads of a single lightweight, action-conditioned graph neural network (GNN). A structural head labels each existing node as kept, modified, or deleted (which elements change), and a parallel, non-autoregressive content head predicts the updated attributes of modified nodes (what they become). Without language model fine-tuning, our GNN achieves a structural F1 of 0.843 on RLVR-World, close to the 0.847 achieved by a generative expert fine-tuned with reinforcement learning. On the same inputs, median latency per action is 16.1 ms for our GNN to locate changes and 2.92 s for the expert to generate edits, a roughly 180-fold difference. In a matched ablation with the same GNN backbone, separating change localization from attribute prediction raises mean full F1 from 0.591 to 0.612. These results show that separating change localization from content prediction enables web agents to efficiently compare multiple candidate actions. We release our code at https://github.com/theignorantt/WebGNN.
+
+基于世界模型的 Web 代理通过预测操作引起的网页状态变化来增强其操作策略。最近基于大语言模型 (LLM) 的世界模型采用自回归生成来预测网页变化，从而导致每次操作延迟严重，从而限制了 Web 交互期间的多候选前瞻。我们观察到，对某个操作进行评分通常更多地取决于它将更改或删除哪些文档对象模型 (DOM) 元素，而不是所修改元素的确切内容。在本文中，我们将网络世界建模重新表述为节点级 DOM 突变预测。我们使用单个轻量级、动作条件图神经网络（GNN）的两个头来解耦结构和内容预测。结构头将每个现有节点标记为保留、修改或删除（哪些元素发生变化），并行的非自回归内容头预测修改后的节点的更新属性（它们变成什么）。在没有语言模型微调的情况下，我们的 GNN 在 RLVR-World 上实现了 0.843 的结构 F1，接近通过强化学习微调的生成专家所达到的 0.847。在相同的输入上，我们的 GNN 定位更改的每个操作的平均延迟时间为 16.1 毫秒，而专家生成编辑的平均延迟时间为 2.92 秒，大约是 180 倍的差异。在具有相同 GNN 主干的匹配消融中，将变化本地化与属性预测分开，将平均完整 F1 从 0.591 提高到 0.612。这些结果表明，将更改本地化与内容预测分开使 Web 代理能够有效地比较多个候选操作。我们在 https://github.com/theignorantt/WebGNN 发布了我们的代码。
+
+</details>
+
+---
+
+## 17. VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds / VividWorld：可探索和动态 3D 世界的代理生成
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46643v1](http://arxiv.org/abs/2612.46643v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46643v1)
+
+**Categories**: cs.AI, cs.CV, cs.GR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single text prompt. A planner agent first conducts subject-specific research and develops a shared world specification encompassing scene composition, navigable regions, visual quality requirements, and dynamic behaviors. To promote visual completeness throughout the navigable space, the framework allocates modeling detail according to asset visibility from reachable viewpoints. Guided by this specification and predefined reference designs, builder agents model and animate assets to promote spatial and temporal coherence. Independent reviewer agents evaluate rendered views, traversal sequences, and motion clips sampled throughout the navigable space, while a supervisor agent oversees the construction process and directs revisions based on their feedback. The resulting worlds can be freely explored, edited, and extended.
+
+从文本生成可自由探索的动态世界需要长期的时空一致性。视频世界模型直接合成视觉观察结果，使得在长时间探索和反复重访时很难保持这种一致性。显式 3D 表示通过持久的几何图形和运动自然地支持跨视点和时间的一致性，同时保持可编辑和可扩展。尽管空间布局、资产建模和动画传统上需要大量的手动工作，但大型多模式模型的最新进展使代理能够通过操作 3D 工具和检查渲染结果来自动化这些过程。在本文中，我们提出了 VividWorld，一个多智能体框架，用于根据单个文本提示构建可自由探索的动态 3D 世界。规划代理首先进行特定主题的研究，并开发一个共享的世界规范，包括场景构成、可导航区域、视觉质量要求和动态行为。为了提高整个可导航空间的视觉完整性，该框架根据可到达视点的资产可见性来分配建模细节。在此规范和预定义参考设计的指导下，构建器代理对资产进行建模和动画处理，以促进空间和时间的一致性。独立审阅代理评估渲染视图、遍历序列和在整个可导航空间中采样的运动剪辑，而主管代理则监督构建过程并根据他们的反馈指导修改。由此产生的世界可以自由探索、编辑和扩展。
+
+</details>
+
+---
+
+## 18. A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results / 用于高光谱图像分析的自学习逻辑世界模型：系统设计和初始结果
+
+**Date**: 2026-12-29 | **arXiv**: [2612.46500v1](http://arxiv.org/abs/2612.46500v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.46500v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are hand-written or mined. It also holds a Markov logic network (MLN), a Bayesian memory for each region and a spectral knowledge bank. For each new detection, a language model answers one closed multiple-choice question instead of rewriting the state. Rules are checked only around changed facts. Conflicts stay in the state as weighted cases. Queries are designed to return a proof trace, or "unknown" with a window to inspect next. A root-cause-guided agent and recursive self-improvement rounds are designed to repair rules, the ontology and the graph parser. We tested the system on nine pre-registered streams from three public scenes. Deciding instead of rewriting left fewer wrong regions in the state (6.1 vs. 8.8 on average). This held in every scene in all six runs. Deciding also needed about 4 output tokens per window instead of 752. Rule checks kept the state consistent but did not make it correct. About 90% of the remaining wrong regions triggered no consistency rule. Preliminary experiments suggest that checks against the observed spectrum find far more of these errors (60% vs. 9% at matched false alarms, in two of three scenes). Consistency is therefore not correctness. A self-learning world model needs checks grounded in evidence and actions that repair errors.
+
+高光谱数据稀缺且标记成本高昂。因此，为每个新场景构建端到端模型的成本很高。本报告描述了用于高光谱图像分析的自学习逻辑世界模型的设计和初步实现。该模型保留了清晰的、可修改的场景图片。高光谱视觉语言模型 (VLM) 读取每个图像窗口并写入一个小场景图。代码将图表转换为真、假或未知的命题，并带有概率。知识层存储手写或挖掘的土地覆盖本体和一阶规则。它还拥有马尔可夫逻辑网络（MLN）、每个区域的贝叶斯存储器和光谱知识库。对于每一个新的检测，语言模型都会回答一个封闭的多项选择问题，而不是重写状态。仅围绕已更改的事实检查规则。冲突作为加权案例保留在该州。查询旨在返回证明跟踪，或“未知”并带有下一步检查的窗口。根本原因引导代理和递归自我改进回合旨在修复规则、本体和图解析器。我们在来自三个公共场景的九个预注册流上测试了该系统。决定而不是重写会减少该州的错误区域（平均 6.1 对 8.8）。这在所有六次运行中的每个场景中都存在。每个窗口还需要大约 4 个输出令牌（而不是 752 个）进行决策。规则检查保持状态一致，但并未使其正确。剩余的错误区域中大约 90% 没有触发一致性规则。初步实验表明，对观察到的频谱进行检查会发现更多的此类错误（在三个场景中的两个场景中，匹配误报时为 60% 对 9%）。因此，一致性并不等于正确性。自学习的世界模型需要基于证据和修复错误的行动进行检查。
+
+</details>
+
+---
+
+## 19. MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes / MimicDuo：共同设计的可微分物理和策略学习，可在几分钟内实现一般人形运动跟踪
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45358v2](http://arxiv.org/abs/2612.45358v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.45358v2)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives accurate gradients but cannot see such drift, so existing methods screen the library with a learned world model. Finding drift needs only full-clip forward rollouts, and correcting it only short-window gradients: the state the policy reaches, not the gradient, should cross the long horizon. The simulator must sweep the library repeatedly and backpropagate through short windows in little memory, on the same dynamics, so algorithm and engine must be co-designed. We present MimicDuo, which co-designs policy optimization with MotrixGrad, a differentiable solver for a fixed rigid-body topology, and trains on two horizons in one physics simulation without a world model. On a single RTX 5090, evaluated in independent MuJoCo-Warp with self-collision forces on all 129,514 BONES-SEED motions, MimicDuo at 85 seconds surpasses the fastest world-model baseline at equal time in return, failures, global error, and self-contact. After about 15 minutes, all three seeds reach zero failures, with 30% lower global error and the highest zero-shot return on an unseen library.
+
+对十万个动作训练一个全身人形跟踪策略涉及两个时间尺度：姿势错误是局部的并且可以纠正，而跌倒通常源于几秒钟前开始的偏航或步态相位漂移。短窗可微分模拟可以提供准确的梯度，但无法看到这种漂移，因此现有方法使用学习的世界模型来筛选库。发现漂移只需要全剪辑前向推出，并且仅纠正短窗口梯度：策略达到的状态，而不是梯度，应该跨越长视野。模拟器必须在相同的动态条件下重复扫描库并通过小内存中的短窗口进行反向传播，因此算法和引擎必须共同设计。我们展示了 MimicDuo，它与 MotrixGrad 共同设计策略优化，MotrixGrad 是一种用于固定刚体拓扑的可微分求解器，并且在没有世界模型的情况下在一个物理模拟中在两个视野上进行训练。在单个 RTX 5090 上，在独立 MuJoCo-Warp 中对所有 129,514 个 BONES-SEED 运动的自碰撞力进行评估，MimicDuo 在 85 秒内超越了返回、故障、全局错误和自接触相同时间的最快世界模型基线。大约 15 分钟后，所有三个种子都达到了零失败，全局错误降低了 30%，并且在未见过的库上获得了最高的零样本回报。
+
+</details>
+
+---
+
+## 20. Gamification Is All You Need / 游戏化就是你所需要的
+
+**Date**: 2026-12-28 | **arXiv**: [2612.45075v2](http://arxiv.org/abs/2612.45075v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.45075v2)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We propose a cloud robotics architecture based on a persistent multiplayer world shared by human teachers and AI agents. HARIX Cloud Brain maintains the digital-twin world model. The super-agent plays the game as the robot apprentice and controls the robot's digital twin. The human teacher acts as mentor and can take over the same avatar to demonstrate or correct a motion. The cloud computing platform runs the world and configures groups of large models to work together. The Robot Connect Unit (RCU) maintains an onboard digital twin, checks requests and maps approved motions to reference trajectories for the physical robot. The Central Control Unit (CCU) runs the Body OS, which controls motion locally and can reject a request. Joint measurements and contact events flow back to correct the twin. This two-way synchronization closes the loop from play to physical motion and back. The architecture optimizes compute allocation by pooling simulation and model inference in the cloud and keeping fast feedback on the robot. Operators can review fleet actions and take over tasks, and demonstrations and execution records can be used to train skills. Safety governance uses access permissions, independent protection and verification before skill release. The evidence reported here comes from analysis and simulation.
+
+我们提出了一种基于人类教师和人工智能代理共享的持久多人游戏世界的云机器人架构。 HARIX云大脑维护数字孪生世界模型。超级代理作为机器人学徒玩游戏并控制机器人的数字双胞胎。人类老师充当导师，可以接管同一个化身来演示或纠正动作。云计算平台运行着世界，并配置成组的大型模型来协同工作。机器人连接单元 (RCU) 维护机载数字孪生，检查请求并将批准的运动映射到物理机器人的参考轨迹。中央控制单元 (CCU) 运行 Body OS，该操作系统在本地控制运动并可以拒绝请求。联合测量和接触事件会回流以纠正双胞胎。这种双向同步闭合了从游戏到物理运动再返回的循环。该架构通过在云中汇集模拟和模型推理并保持机器人的快速反馈来优化计算分配。操作员可以回顾车队动作并接管任务，演示和执行记录可用于培训技能。安全治理采用访问权限、独立保护以及技能发布前的验证。这里报告的证据来自分析和模拟。
+
+</details>
+
+---
+
+## 21. MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents / MXI-Heft：来自不完整意图的结果驱动的灵巧控制
+
+**Date**: 2026-12-28 | **arXiv**: [2612.44851v2](http://arxiv.org/abs/2612.44851v2) | **PDF**: [Link](http://arxiv.org/pdf/2612.44851v2)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an object state that is refreshed intermittently and with error. We argue that a dexterous controller should be trained and judged by what happens to the object, so that it completes what the intent leaves out. We present Heft, a single tactile policy that encodes a hand-object intent as a discrete action code and closes the feedback loop at every control step using proprioception and touch. Heft is trained through a learned world model that predicts per-link contact forces, with a return defined on the object that extends beyond the end of the intent. Across 939 held-out references on the 22-joint Sharpa Wave hand in simulation, Heft completes 53.6% of the intents, compared with 31.3% for Dexify, the strongest of three generalist trackers, and 33.9% versus 4.1% on in-hand reorientation, although Dexify scores higher on a coarse tracking criterion. Without finger trajectories, Heft still completes 38.6%, exceeding Dexify with full intents. When the object state is refreshed only every 16 to 50 steps and corrupted by noise, Heft-C, a variant trained on such states, completes 31.4%, compared with 8.2% for Heft. These results indicate that completion requires allowing the fingers to deviate from the command and training the controller on the state it receives at deployment.
+
+灵巧意图从不指定手指应该如何接触对象，常常省略手指运动，并且伴随着间歇性且错误地刷新的对象状态。我们认为，灵巧的控制器应该根据对象发生的情况进行训练和判断，以便它完成意图遗漏的内容。我们提出了 Heft，一种单一的触觉策略，它将手部对象意图编码为离散的动作代码，并使用本体感觉和触摸在每个控制步骤上关闭反馈循环。 Heft 通过学习的世界模型进行训练，该模型可预测每个链接的接触力，并在超出意图末端的对象上定义返回值。在模拟中 22 关节 Sharpa Wave 手部的 939 个参考文献中，Heft 完成了 53.6% 的意图，而三个通用跟踪器中最强的 Dexify 完成了 31.3% 的意图，而在手部重新定向方面，Heft 完成了 33.9% 对 4.1% 的意图，尽管 Dexify 在粗略跟踪标准上得分更高。在没有手指轨迹的情况下，Heft 仍然完成了 38.6%，完全超过了 Dexify。当对象状态仅每 16 到 50 步刷新一次并受到噪声破坏时，在此类状态上训练的变体 Heft-C 完成了 31.4%，而 Heft 为 8.2%。这些结果表明，完成任务需要允许手指偏离命令并根据部署时接收到的状态训练控制器。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-30 (15 papers)</b></summary>
 
 # arXiv World Model Papers - 2026-12-30
