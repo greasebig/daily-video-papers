@@ -7,6 +7,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2027-01-01](papers/2027-01-01.md) - 2 papers
 - [2026-12-31](papers/2026-12-31.md) - 2 papers
 - [2026-12-30](papers/2026-12-30.md) - 1 papers
 - [2026-12-29](papers/2026-12-29.md) - 2 papers
@@ -161,6 +162,50 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2027-01-01 (2 papers)</b></summary>
+
+# arXiv Tone & Color Papers - 2027-01-01
+
+**Paper Count**: 2
+
+---
+
+## 1. Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback / 通过视觉语言模型反馈发现机器地图阅读的顺序颜色编码
+
+**Date**: 2026-12-31 | **arXiv**: [2612.49971v1](http://arxiv.org/abs/2612.49971v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.49971v1)
+
+**Categories**: cs.CV, cs.AI, cs.HC
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Cartographic color design has traditionally been guided by human visual perception, but as machines increasingly become map readers, whether they can guide color design for themselves remains unclear. Moving beyond evaluating predefined encodings, we develop a closed-loop framework using vision-language model (VLM) reading feedback to optimize sequential choropleth palettes. We employ Bayesian optimization guided by four VLMs to refine four-class lightness configurations across three hues with fixed chroma. Final Top-25 palettes outperform initial Top-25 palettes by 7.74-8.01 percentage points (pp), with median lightness spans covering 95.9-97.5% of feasible ranges and contrast allocation varying across hues and models. On 100 independent maps, learned palettes achieve accuracy differences of +1.01, -1.14, and -3.74 pp relative to ColorBrewer Purples, YlGn, and GnBu, respectively, despite distinct lightness configurations and task-specific performance profiles. These findings demonstrate the potential of machine-reading feedback to discover alternative cartographic color encodings beyond human-oriented designs.
+
+地图色彩设计传统上以人类视觉感知为指导，但随着机器越来越多地成为地图阅读器，它们是否能够自行指导色彩设计仍不清楚。除了评估预定义编码之外，我们还开发了一个闭环框架，使用视觉语言模型（VLM）阅读反馈来优化顺序分区图调色板。我们采用由四个 VLM 引导的贝叶斯优化来细化具有固定色度的三种色调的四级亮度配置。最终的 Top-25 调色板比最初的 Top-25 调色板高出 7.74-8.01 个百分点 (pp)，中位亮度跨度覆盖了 95.9-97.5% 的可行范围，并且对比度分配因色调和型号而异。在 100 个独立贴图上，尽管亮度配置和特定于任务的性能配置文件不同，但学习调色板相对于 ColorBrewer Purples、YlGn 和 GnBu 的准确度差异分别为 +1.01、-1.14 和 -3.74 pp。这些发现证明了机器阅读反馈在发现以人为本的设计之外的替代地图颜色编码方面的潜力。
+
+</details>
+
+---
+
+## 2. Monotone Camera Response Calibration for HDR 3D Reconstruction / 用于 HDR 3D 重建的单调相机响应校准
+
+**Date**: 2026-12-30 | **arXiv**: [2612.49401v1](http://arxiv.org/abs/2612.49401v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.49401v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+In high dynamic range (HDR) 3D reconstruction, the camera response function (CRF) plays a central role in mapping exposure-scaled scene radiance to low dynamic range (LDR) pixel intensities. However, an inaccurate CRF can compensate for errors in the estimated HDR radiance, yielding high-quality LDR novel views despite physically inaccurate radiance recovery. Despite this ambiguity, little attention has been paid to how CRF modeling affects HDR radiance recovery. Existing methods typically parameterize CRFs using neural networks (\textit{e.g.}, MLPs) without explicitly enforcing monotonicity. Some even apply the CRF before radiance compositing, violating the physical image formation process. We therefore propose \textbf{CalCRF}, which guarantees monotonicity by modeling each channel's log-slope with a spline and jointly calibrates white balance and exposure and apply it to each pixel after compositing. To our knowledge, this paper is the first systematic study of how CRF parameterization and placement affect HDR radiance recovery across various scene representations. Our controlled $3\times4$ study evaluates three CRFs (including CalCRF) on four backbones, both before and after compositing where CalCRF achieves the best HDR recovery on every backbone. Source code will be publicly released.
+
+在高动态范围 (HDR) 3D 重建中，相机响应函数 (CRF) 在将曝光缩放场景辐射亮度映射到低动态范围 (LDR) 像素强度方面发挥着核心作用。然而，不准确的 CRF 可以补偿估计的 HDR 辐射亮度中的错误，尽管辐射恢复在物理上不准确，但仍能产生高质量的 LDR 新颖视图。尽管存在这种模糊性，但很少有人关注 CRF 建模如何影响 HDR 辐射恢复。现有方法通常使用神经网络（\textit{例如}，MLP）对 CRF 进行参数化，而不明确强制单调性。有些甚至在辐射合成之前应用CRF，违反了物理图像形成过程。因此，我们提出 \textbf{CalCRF}，它通过用样条线对每个通道的对数斜率进行建模来保证单调性，并联合校准白平衡和曝光，并将其应用于合成后的每个像素。据我们所知，本文是第一篇关于 CRF 参数化和放置如何影响各种场景表示的 HDR 辐射恢复的系统研究。我们的对照 $3\times4$ 研究评估了四个主干上的三个 CRF（包括 CalCRF），在合成之前和之后，其中 CalCRF 在每个主干上实现了最佳 HDR 恢复。源代码将公开发布。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2026-12-31 (2 papers)</b></summary>
 
 # arXiv Tone & Color Papers - 2026-12-31
