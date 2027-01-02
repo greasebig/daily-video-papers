@@ -5,6 +5,7 @@ Daily updates of world model related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2027-01-02](papers/2027-01-02.md) - 6 papers
 - [2027-01-01](papers/2027-01-01.md) - 16 papers
 - [2026-12-31](papers/2026-12-31.md) - 21 papers
 - [2026-12-30](papers/2026-12-30.md) - 15 papers
@@ -221,6 +222,116 @@ Daily updates of world model related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2027-01-02 (6 papers)</b></summary>
+
+# arXiv World Model Papers - 2027-01-02
+
+**Paper Count**: 6
+
+---
+
+## 1. LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models / LaFree 世界模型：针对动作条件 JEPA 世界模型的无标签预训练
+
+**Date**: 2026-12-31 | **arXiv**: [2612.51122v1](http://arxiv.org/abs/2612.51122v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.51122v1)
+
+**Categories**: cs.CV, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.
+
+根据图像进行规划的世界模型通常需要为每个情节的每个步骤提供一个动作标签。 LaFreeWM 仅需要少数标签：它在未标记的视频上端到端训练紧凑编码器和潜在动态模型，然后学习真实动作。逆模型用离散代码命名两帧之间的变化，它代替动作并教导编码器跟踪代理。通过为 1% 的剧集添加标签，LaFreeWM 解决了四个基准中 75% 的规划任务。仅针对标记事件进行训练的 LeWM 基线达到 64% 至 66%，即使所有事件都已标记。在代理规模较小的 PushT 上，LaFreeWM 的成功率提高了一倍以上。当每一集都有自己的背景照片时，此类模型会学习照片而不是代理，并且规划会失败。第二个无标签目标，即两帧之间的可见变化，解决了这个问题：在三个基准上，平均成功率接近没有照片的水平。该模型与 LeWM 一样紧凑，并且规划速度至少比 DINO-WM 快 70 倍。
+
+</details>
+
+---
+
+## 2. Modeling Longitudinal Patient States with an EHR World Model / 使用 EHR 世界模型对纵向患者状态进行建模
+
+**Date**: 2026-12-31 | **arXiv**: [2612.51114v1](http://arxiv.org/abs/2612.51114v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.51114v1)
+
+**Categories**: cs.LG, cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.
+
+医学世界模型提供了一个框架来表示不断变化的患者状态和预测未来的临床结果。纵向电子健康记录 (EHR) 为这一目标提供了丰富的基础，但其较长、不规则的事件序列和异构测量使患者状态建模变得复杂。在这里，我们介绍 EHR-State，这是一个具有超过 1B 个参数的 EHR 世界模型，可以从纵向临床事件序列中学习可转移的患者状态表示。 EHR-State 将语义感知事件标记器与因果 Transformer 相结合，将纵向干预和观察整合到潜在的患者状态中。我们分两个阶段在 MIMIC-IV 和 eICU 上训练模型，从自我监督轨迹建模开始，然后进行多任务预测学习。我们通过线性探测对跨五个数据源的 150 项临床任务评估 EHR-State。 EHR-State 在 110 项任务 (73.3%) 上实现了最高 AUROC，在 141 项任务 (94.0%) 上与最佳比较器匹配或在 0.05 AUROC 范围内。它在 MIMIC-IV 和 eICU 的临床结果预测方面处于领先地位，并且在 MIMIC-IV 的常规监测期间和用药后预测后续临床测量方面处于领先地位。学习到的表示还可以推广到三种外部设置，在 14 项 EHRSHOT 任务中实现平均 AUROC 为 0.739（对比 0.683），在 19 项儿科肝移植标记物中实现 0.805（对比 0.773），在 9 项肿瘤试验中实现严重不良事件预测 0.691（对比 0.684），每个模型都与第二最佳模型进行比较。
+
+</details>
+
+---
+
+## 3. Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms / 通过代理群的下一帧预测来发展物理模拟器
+
+**Date**: 2026-12-31 | **arXiv**: [2612.51061v1](http://arxiv.org/abs/2612.51061v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.51061v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/
+
+人类通过可解释的理论开发物理世界的机械模型，并使用科学方法用数据改进它们。视频世界模型也随着数据而改进，但将其知识存储在权重而不是可验证的符号定律中。用代码表达这些定律的物理模拟器如何也从数据中学习？我们证明，可以通过最小化现实世界机器人视频的下一帧预测误差来进化物理模拟器，并用代理群代替梯度下降。这些代理根据过去的帧重建 3D 世界，展开机器人的下一步动作，并重写模拟器的源代码，包括物理原理。经过近 10,000 个代理小时后，改进的模拟器及其真实到模拟代码库在保留验证集、像素指标和 AI 判断偏好方面显着优于 Cosmos 3 Super (64B)。这些代理构建了 MuJoCo 和 Newton 之外的新物理解算器，并且模拟器在验证集和 20 个已发布的实验室实验中的 16 个上均表现出色。最后，在我们进化的模拟器中的 40 个机器人任务中，包括人形全身控制，前沿法学硕士在无模型控制方面已经超越了视觉语言动作 (VLA) 和世界动作模型 (WAM)，在基于模型的控制方面甚至更胜一筹。从像素到物理再到控制，下一帧预测可以演化出科学可以验证、机器人可以使用的机械世界模型。网站：https://www.cs.toronto.edu/~lunjun/evolving-physicals-simulators/
+
+</details>
+
+---
+
+## 4. When Does Prediction Help Planning? A Survey of World Models for Language Agents / 预测何时有助于规划？语言智能体世界模型综述
+
+**Date**: 2026-12-31 | **arXiv**: [2612.51004v1](http://arxiv.org/abs/2612.51004v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.51004v1)
+
+**Categories**: cs.CL, cs.AI, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an exploratory synthesis of 1,431 pairwise comparisons from 41 studies. After excluding pairs in which exactly one variant is the study's proposed method, we find that predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average across 26 studies (95% CI: 66-84%). Mean concordance falls to 70% when averaged over eligible metric combinations. For prediction gaps below ten percentage points, it is 57% across 17 studies (95% CI: 45-69%). In a separate analysis of 14 studies with at least three eligible variants, selecting the variant with the best prediction score identifies the best-performing variant in 46% of cases, compared with 26% under random selection. Drawing on these findings and intervention studies, we propose four hypotheses about when forecasts improve decisions and six recommendations for evaluation and reporting. The results suggest that model selection should account for which prediction errors change the agent's actions and how those changes affect downstream performance.
+
+语言代理使用世界模型来预测行动、计划和学习政策的后果。目前尚不清楚预测保真度如何可靠地指导模型选择。我们按照世界模型构建、利用和应用领域对 126 项研究进行了分类。我们检查预测指标并对 41 项研究中的 1,431 项成对比较进行探索性综合。在排除其中恰好有一种变体是研究提出的方法的对后，我们发现在 26 项研究中平均 75% 的不相关比较中，预测保真度和下游性能有利于相同的变体（95% CI：66-84%）。对符合条件的指标组合进行平均时，平均一致性降至 70%。对于低于 10 个百分点的预测差距，17 项研究中的预测差距为 57%（95% CI：45-69%）。在对至少 3 个合格变体的 14 项研究进行的单独分析中，选择具有最佳预测得分的变体可在 46% 的病例中识别出表现最佳的变体，而随机选择的这一比例为 26%。根据这些发现和干预研究，我们提出了关于预测何时改善决策的四种假设，以及评估和报告的六项建议。结果表明，模型选择应考虑哪些预测误差会改变代理的行为以及这些变化如何影响下游性能。
+
+</details>
+
+---
+
+## 5. PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies / PolarFlow：通过吸引和排斥进行世界引导的强化学习，实现一步驱动策略
+
+**Date**: 2026-12-31 | **arXiv**: [2612.50734v1](http://arxiv.org/abs/2612.50734v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.50734v1)
+
+**Categories**: cs.RO
+
+**Code**: https://github.com/wyh-autonomy/PolarFlow.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these world representations into action generation via asymmetric joint attention and adaptive layer normalization. During training, ExploreNet queries the same registers to guide joint sampling of longitudinal acceleration and yaw rate sequences, generating a group of candidate trajectories per scene for RL. One-step reinforcement flow distillation maps signed advantages derived from intra-group reward differences to a single velocity target. This target jointly updates the world model and planner, steering the policy toward higher-reward maneuvers and away from lower-reward ones. Trained solely on NAVSIM, PolarFlow generates a single trajectory in one step, scoring 93.76 PDMS and 93.00 EPDMS on navtest. It also sets the state of the art in zero-shot planning on nuScenes and in closed-loop driving on HUGSIM and WorldEngine. Code is available at https://github.com/wyh-autonomy/PolarFlow.
+
+世界动作模型 (WAM) 利用场景预测为流量匹配动作专家提供丰富的时空先验，以实现端到端自动驾驶。然而，现有的 WAM 将场景调节和策略探索与动作级噪声和随机转换纠缠在一起，产生冗余、对噪声敏感的世界特征，并为一步规划器提供有限、低效的探索。我们使用结合了控制空间中的吸引和排斥的世界引导强化学习来训练 PolarFlow，这是一种一步式规划器。它将多视图动态聚合到紧凑的场景寄存器中，并通过不对称联合注意力和自适应层归一化将这些世界表示注入到动作生成中。在训练期间，ExploreNet 查询相同的寄存器来指导纵向加速度和偏航率序列的联合采样，为每个场景生成一组用于 RL 的候选轨迹。一步强化流蒸馏将来自组内奖励差异的符号优势映射到单个速度目标。该目标共同更新了世界模型和规划器，将政策转向更高回报的策略，而不是低回报的策略。仅在 NAVSIM 上进行训练后，PolarFlow 一步生成单一轨迹，在 navtest 上得分为 93.76 PDMS 和 93.00 EPDMS。它还在 nuScenes 上的零次规划以及 HUGSIM 和 WorldEngine 上的闭环驱动方面树立了最先进的技术。代码可在 https://github.com/wyh-autonomy/PolarFlow 获取。
+
+</details>
+
+---
+
+## 6. Ontology World Models / 本体世界模型
+
+**Date**: 2026-12-31 | **arXiv**: [2612.50332v1](http://arxiv.org/abs/2612.50332v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.50332v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit.   We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessible world explicit, providing a structured basis for determining both what an agent can do and what falls outside its operational scope.   Building on this representation, we develop an OWM-native Agent architecture in which the OWM specifies the operating environment and a dedicated Harness grounds this specification in concrete resources, maintains runtime state, and constrains execution. We further present a framework for automated OWM construction, validation, grounding, continual evolution, and recursive self-improvement. Finally, we extend OWM with a predictive world model for outcome prediction, impact prediction, and trajectory simulation and evaluation, instantiated in economic environments via Economic World Models (EWMs) to generate counterfactual rollouts for decision making before real-world execution.
+
+大型语言模型（LLM）代理的推理、工具使用和多步骤任务执行的能力越来越强，但由于缺乏对其运行所在世界的明确、统一的表示，它们在外部环境中的可靠性仍然受到限制。现有的方法通过提示、工具描述、检索、协议和经验来暴露环境信息，而全局结构、操作约束和代理可访问世界的边界在很大程度上是隐含的。   我们引入本体世界模型（OWM），这是一个框架，它将本体从数据和知识的语义层重新定位为代理可访问世界的显式模型。 OWM 将世界知识组织为三个互补的层：世界词汇、世界语法和世界语义，描述现有实体和资源、允许的操作和转换以及管理其使用的约束和含义。特别是，OWM 明确了代理可访问世界的边界，为确定代理可以做什么以及超出其操作范围的操作提供了结构化基础。   在此表示的基础上，我们开发了一个 OWM 原生代理架构，其中 OWM 指定操作环境，专用的 Harness 将该规范基于具体资源，维护运行时状态并约束执行。我们进一步提出了一个自动化 OWM 构建、验证、基础、持续进化和递归自我改进的框架。最后，我们用预测世界模型扩展了 OWM，用于结果预测、影响预测以及轨迹模拟和评估，通过经济世界模型 (EWM) 在经济环境中实例化，以在现实世界执行之前生成用于决策的反事实部署。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2027-01-01 (16 papers)</b></summary>
 
 # arXiv World Model Papers - 2027-01-01
