@@ -5,6 +5,7 @@ Daily updates of agent-related arXiv papers.
 ## Papers Index
 
 <!-- PAPERS_INDEX_START -->
+- [2027-01-02](papers/2027-01-02.md) - 4 papers
 - [2027-01-01](papers/2027-01-01.md) - 27 papers
 - [2026-12-31](papers/2026-12-31.md) - 37 papers
 - [2026-12-30](papers/2026-12-30.md) - 45 papers
@@ -235,6 +236,84 @@ Daily updates of agent-related arXiv papers.
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2027-01-02 (4 papers)</b></summary>
+
+# arXiv Agent Papers - 2027-01-02
+
+**Paper Count**: 4
+
+---
+
+## 1. OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning / OmniPlex-RL：原生全模态代理强化学习的上下文压缩
+
+**Date**: 2026-12-31 | **arXiv**: [2612.50992v1](http://arxiv.org/abs/2612.50992v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.50992v1)
+
+**Categories**: cs.LG, cs.AI
+
+**Code**: https://github.com/LHRLAB/OmniPlex-RL.
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.
+
+全模式代理回答来自文本语料库、知识库、长文档和音频视频流的问题，以像素、页面、框架和声音的形式本地读取其证据。现有的方法改善了这些智能体通过主动感知和强化学习（RL）所看到的内容以及它们通过上下文压缩所保留的内容，但仍然面临着呼叫预算之前的窗口饱和、压缩中丢失的证据以及跨折叠的信用分配等方面的挑战。为了应对这些挑战，我们提出了 OmniPlex-RL，这是一种由单推出 RL 训练的本机全模式代理。它引入了在上下文窗口填充之前压缩上下文的片段，将每个观察结果存储在全模态超图存储器中，并调用重新打开其原始媒体，并在每个模态移动批基线下将每个片段训练为自己的样本。在 12 项文本、多模式和全模式基准测试中，其中 5 项未经过训练，OmniPlex-RL 在所有 12 项测试中以 27.0 的平均 F1 领先，比 8 项中最强的基线高 4.5 F1 分。我们的软件和数据可在 https://github.com/LHRLAB/OmniPlex-RL 上公开获取。
+
+</details>
+
+---
+
+## 2. Arena-OM: Agent Harness for Ontology Matching Evaluation / Arena-OM：用于本体匹配评估的代理线束
+
+**Date**: 2026-12-31 | **arXiv**: [2612.50420v1](http://arxiv.org/abs/2612.50420v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.50420v1)
+
+**Categories**: cs.AI, cs.CL, cs.IR
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM adopts harness engineering for large language models (LLMs) and builds an autonomous LLM agent for OM evaluation. The agent uses function calling to access internal datasets and criteria, uses the model context protocol (MCP) to access different types of OM systems, and uses skills to guide the evaluation workflow. Reproducing the results of the Ontology Alignment Evaluation Initiative (OAEI) 2025 campaign demonstrates its effectiveness in automating unified OM evaluation for real-world applications.
+
+本体匹配（OM）是实现本体互操作的关键技术。尽管多年来已经开发了许多 OM 系统，但 OM 评估已变得至关重要。 OM系统种类繁多，编程语言不同，自定义设置也不同，因此很难进行公平的比较。在本文中，我们提出了 Arena-OM，一个用于 OM 评估的代理平台。 Arena-OM 采用大型语言模型 (LLM) 的利用工程，并构建了用于 OM 评估的自主 LLM 代理。代理使用函数调用来访问内部数据集和标准，使用模型上下文协议（MCP）来访问不同类型的 OM 系统，并使用技能来指导评估工作流程。重现本体一致性评估计划 (OAEI) 2025 活动的结果证明了其在针对实际应用程序自动化统一 OM 评估方面的有效性。
+
+</details>
+
+---
+
+## 3. Ontology World Models / 本体世界模型
+
+**Date**: 2026-12-31 | **arXiv**: [2612.50332v1](http://arxiv.org/abs/2612.50332v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.50332v1)
+
+**Categories**: cs.AI
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit.   We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessible world explicit, providing a structured basis for determining both what an agent can do and what falls outside its operational scope.   Building on this representation, we develop an OWM-native Agent architecture in which the OWM specifies the operating environment and a dedicated Harness grounds this specification in concrete resources, maintains runtime state, and constrains execution. We further present a framework for automated OWM construction, validation, grounding, continual evolution, and recursive self-improvement. Finally, we extend OWM with a predictive world model for outcome prediction, impact prediction, and trajectory simulation and evaluation, instantiated in economic environments via Economic World Models (EWMs) to generate counterfactual rollouts for decision making before real-world execution.
+
+大型语言模型（LLM）代理的推理、工具使用和多步骤任务执行的能力越来越强，但由于缺乏对其运行所在世界的明确、统一的表示，它们在外部环境中的可靠性仍然受到限制。现有的方法通过提示、工具描述、检索、协议和经验来暴露环境信息，而全局结构、操作约束和代理可访问世界的边界在很大程度上是隐含的。   我们引入本体世界模型（OWM），这是一个框架，它将本体从数据和知识的语义层重新定位为代理可访问世界的显式模型。 OWM 将世界知识组织为三个互补的层：世界词汇、世界语法和世界语义，描述现有实体和资源、允许的操作和转换以及管理其使用的约束和含义。特别是，OWM 明确了代理可访问世界的边界，为确定代理可以做什么以及超出其操作范围的操作提供了结构化基础。   在此表示的基础上，我们开发了一个 OWM 原生代理架构，其中 OWM 指定操作环境，专用的 Harness 将该规范基于具体资源，维护运行时状态并约束执行。我们进一步提出了一个自动化 OWM 构建、验证、基础、持续进化和递归自我改进的框架。最后，我们用预测世界模型扩展了 OWM，用于结果预测、影响预测以及轨迹模拟和评估，通过经济世界模型 (EWM) 在经济环境中实例化，以在现实世界执行之前生成用于决策的反事实部署。
+
+</details>
+
+---
+
+## 4. Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots / 机器人测量学：通用人形机器人的人类能力基准测试
+
+**Date**: 2026-12-31 | **arXiv**: [2612.50307v1](http://arxiv.org/abs/2612.50307v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.50307v1)
+
+**Categories**: cs.RO, cs.LG
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills. However, existing humanoid benchmarks focus mostly on motor skills, and their tasks are hand-crafted without a principled account of the abilities that a generalist should have. We introduce \textbf{Robometrics}, a benchmark that is grounded in a well-established assessment of early human development. Our benchmark comprises 150 tasks for a simulated humanoid robot, which cover 50 capabilities in five domains: cognition, receptive and expressive communication, and fine and gross motor skill. Each task is scored with a partial-credit rubric, which yields a diagnostic profile over capabilities alongside an overall score. Beyond instruction following, the tasks include situated tests in which an embodied administrator demonstrates an action in the robot's own scene or a partner interacts with the robot. We evaluate different agentic systems on our benchmark in real time. Experimental results show that even a frontier model achieves a score of only 54.0\%, indicating that a substantial gap remains for existing robots to acquire the diverse physical and cognitive capabilities of humans.
+
+最近的代理系统通过视觉语言模型和全身控制器来操作人形机器人，它们正在成为通向通用人形机器人的一条有前途的道路，这些机器人可以处理超出一组固定技能的开放式任务。然而，现有的人形基准测试主要关注运动技能，它们的任务是手工制定的，没有对通才应具备的能力进行原则性的考虑。我们引入 \textbf{Robometrics}，这是一个基于对早期人类发展的完善评估的基准。我们的基准测试包括模拟人形机器人的 150 项任务，涵盖五个领域的 50 项功能：认知、接受和表达沟通以及精细和粗大运动技能。每项任务均采用部分计分评分标准进行评分，从而产生能力诊断概况以及总体评分。除了遵循指令之外，这些任务还包括情境测试，其中具体管理员在机器人自己的场景中演示动作或合作伙伴与机器人交互。我们根据我们的基准实时评估不同的代理系统。实验结果表明，即使是前沿模型，得分也仅为 54.0%，这表明现有机器人在获得人类多样化的身体和认知能力方面仍存在很大差距。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2027-01-01 (27 papers)</b></summary>
 
 # arXiv Agent Papers - 2027-01-01
