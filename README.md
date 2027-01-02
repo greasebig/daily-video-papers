@@ -27,6 +27,7 @@
 ## 📚 论文索引
 
 <!-- PAPERS_INDEX_START -->
+- [2027-01-02](papers/2027-01-02.md) - 2 papers
 - [2027-01-01](papers/2027-01-01.md) - 21 papers
 - [2026-12-31](papers/2026-12-31.md) - 20 papers
 - [2026-12-30](papers/2026-12-30.md) - 32 papers
@@ -249,6 +250,50 @@
 ## Daily Papers
 
 <!-- PAPERS_CONTENT_START -->
+<details><summary><b>2027-01-02 (2 papers)</b></summary>
+
+# arXiv Video Papers - 2027-01-02
+
+**Paper Count**: 2
+
+---
+
+## 1. DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models / DreamOne：仅视频梦想可以实现自我改进的统一世界行动模型
+
+**Date**: 2026-12-31 | **arXiv**: [2612.51192v1](http://arxiv.org/abs/2612.51192v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.51192v1)
+
+**Categories**: cs.RO
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.
+
+我们的目标是释放世界动作模型（WAM）的全部潜力，将其丰富的物理交互和语言基础视频知识转移到机器人动作中，特别是泛化到看不见的任务。我们的方法基于两个见解：(1) 采用 WAM 来想象成功的视频未来也可以改善其动作预测，(2) 想象的视频的正确性比动作的正确性更容易评估，因为它可以通过多模态理解直接评估，而无需物理执行。基于这些见解，我们提出了 DreamOne，这是一个测试时的自我改进框架，它利用统一 WAM 的视频生成和理解功能来实现自我奖励的视频梦想。具体来说，DreamOne 为未见过的任务生成想象的未来轨迹，并使用视频理解来评估和选择成功的部署。然后将这些选定的视频纳入测试时微调，无需额外的动作演示或物理交互。模拟和现实世界 Franka 操作的大量实验表明，DreamOne 极大地提高了对未见过的任务的泛化能力，同时保留了现有功能，并通过迭代自我改进获得了进一步的收益。我们进一步表明，纯视频训练表现出良好的缩放行为，并且无需动作标签即可实现高效适应，这为训练 WAM 之外的通用多模态模型提供了一个有前途的方向。
+
+</details>
+
+---
+
+## 2. Clio: Long Video Generation with Memory Caching / Clio：使用内存缓存生成长视频
+
+**Date**: 2026-12-31 | **arXiv**: [2612.51179v1](http://arxiv.org/abs/2612.51179v1) | **PDF**: [Link](http://arxiv.org/pdf/2612.51179v1)
+
+**Categories**: cs.CV
+
+<details><summary><b>Abstract / 摘要</b></summary>
+
+Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. Clio caches compact representations of video context at segment boundaries and retrieves relevant cached memories when generating segments. By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens. Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.
+
+长视频生成需要模型在许多场景中保持视觉保真度、时间连贯性和语义一致性。扩散变压器提供了强大的生成骨干，但将它们扩展到较长的持续时间仍然很困难，因为对整个视频历史的充分关注成本高昂。最近基于神经记忆的方法提供了一种更具可扩展性的替代方案，但它们仍然难以保留和重用早期视频片段中的相关信息，从而导致长期的连贯性下降。受这一差距的启发，我们推出了 Clio，这是一个用于长视频生成的可扩展框架，可通过缓存机制增强神经记忆。 Clio 在片段边界处缓存视频上下文的紧凑表示，并在生成片段时检索相关的缓存内存。通过将这些检索到的记忆与在线记忆状态相集成，该模型可以重用远程信息，而无需关注所有过去的标记。 Clio 将短距离视觉细节的局部自注意力与长距离一致性的缓存神经记忆相结合，能够实现高效的长视频生成，同时更好地保持远处场景的时间和语义一致性。
+
+</details>
+
+---
+
+
+
+</details>
+
 <details><summary><b>2027-01-01 (21 papers)</b></summary>
 
 # arXiv Video Papers - 2027-01-01
